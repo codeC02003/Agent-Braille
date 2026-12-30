@@ -1,0 +1,189 @@
+[
+ {
+  "task": "unit_temp",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 6093,
+  "outTok": 305,
+  "obsMs": 491.65487499999995,
+  "obsBytes": 1355,
+  "log": [
+   "{\"click\":[172,358]}",
+   "{\"type\":\"25\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1043x1239 000\n+2 box 50,145 900x64 fff \"📢 [Google AdSense Ad Space - Add your ad code here]\"=6\n+3 \"⚡ Unit Converter\" 292,60\n+4 box 659,23 48x48 fff \"🌙\"\n+7 box 50,239 287x369 fff\n+8 box 75,475 237x53 f5f5f5 \"-\"=18\n+9 \"🌡 Temperature\" 75,286\n+10 \"From\" 75,328\n+11 box 76,338 192x40 fff \"Enter value\"\n+13 box 280,337 119x41 fff\n+14 \"Celsius\" 297,363\n+15 \"To\" 75,409\n+16 box 76,418 119x41 fff \"Fahrenheit\"\n+19 box 75,538 237x45 667eea \"📋 Copy\"\n+21 box 357,239 286x369 fff\n+22 box 382,475 236x53 f5f5f5 \"-\"=32\n+23 \"📏 Length\" 382,286\n+24 \"From\" 382,328\n+25 box 383,338 192x40 fff\n+26 \"Enter value\" 396,363\n+27 box 587,337 121x41 fff\n+28 \"Meter\" 604,363\n+29 \"To\" 382,409\n+30 box 383,418 121x41 fff \"Kilometer\"\n+33 box 382,538 236x45 667eea \"📋 Copy\"\n+35 box 663,239 287x369 fff\n+36 box 688,475 237x53 f5f5f5 \"-\"=46\n+37 \"⚖ Weight\" 688,286\n+38 \"From\" 688,328\n+39 box 689,338 192x40 fff\n+40 \"Enter value\" 702,363\n+41 box 893,337 116x41 fff \"Kilogram\"\n+43 \"To\" 688,409\n+44 box 689,418 116x41 fff \"Gram\"\n+47 box 688,538 237x45 667eea \"📋 Copy\"\n+49 box 50,628 287x369 fff\n+50 \"🧃 Volume\" 75,675\n+51 box 357,628 286x369 fff\n+52 \"📐 Area\" 382,675\n+53 box 663,628 287x369 fff\n+54 \"🚀 Speed\" 688,675\n+55 \"Fast, Free, and Accurate Conversions\" 357,101",
+   "move 7-20 +0,-5\n+56 box 244,353 11x9 f1f1f1\n11 border 667eea",
+   "gone 12,18\n+57 \"25\" 89,358\n+58 \"77.00°\" 166,504"
+  ],
+  "cost": 0.0006329200000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 6.1342550000000005
+ },
+ {
+  "task": "timer_pause",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 5337,
+  "outTok": 518,
+  "obsMs": 653.7000000000005,
+  "obsBytes": 962,
+  "log": [
+   "{\"click\":[434,306]}",
+   "{\"click\":[434,306]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "+1 box 0,0 1000x708 1a1a1a\n+2 box 0,8 1000x700 1a1a1a\n+3 \"Timer\" 465,32\n+4 \"Easy-to-use timer\" 450,63\n+5 \"H\" 206,277\n+6 \"M\" 473,277\n+7 \"S\" 749,277\n+8 box 374,286 120x40 3d6bb8 \"START\"\n+10 box 344,344 40x34 1a1a1a \"0\"\n+12 \"H\" 388,366\n+13 box 406,344 40x34 1a1a1a \"5\"\n+15 \"M\" 450,366\n+16 box 468,344 42x34 1a1a1a \"0\"\n+18 \"S\" 514,366\n+19 box 534,342 118x40 3d6bb8 \"SET\"\n+21 \"© Crue Chan\" 438,406\n+22 \"|\" 497,406\n+23 \"Report Issues\" 502,406 underlined\n+24 \"00\" 96,226\n+25 \"05\" 367,226\n+26 \"00\" 637,226\n+27 box 506,286 120x40 808080 \"RESET\"\n+29 box 744,24 26x28 3d6bb8 \"EN\"\n+31 box 786,24 28x28 3d6bb8 \"☀\"\n+33 box 828,30 16x16 000\n+34 box 829,31 14x14 14306b\n+35 box 858,30 14x16 7b3ff2\n+36 box 886,30 16x16 27ae60\n+37 box 914,30 16x16 e67e22\n+38 box 944,30 14x16 e74c3c\n+39 box 972,30 16x16 1abc9c",
+   "move 9 +4,+0\n9=\"STOP\"\n25=\"04\"\n26=\"59\"\n8 color 5a8fd4\n10,13,16,19 color 808080\n27 color 3d6bb8\nfocus 8",
+   "move 9 -4,+0\n9=\"START\"\n26=\"57\"\n10,13,16 color 1a1a1a\n19 color 3d6bb8"
+  ],
+  "cost": 0.00069861,
+  "end": "done",
+  "warn": [],
+  "sec": 8.666990749999998
+ },
+ {
+  "task": "timer_set",
+  "mode": "ab",
+  "ok": false,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 5303,
+  "outTok": 771,
+  "obsMs": 580.1918760000003,
+  "obsBytes": 864,
+  "log": [
+   "{\"click\":[489,361]}",
+   "{\"type\":\"30\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "+1 box 0,0 1000x708 1a1a1a\n+2 box 0,8 1000x700 1a1a1a\n+3 \"Timer\" 465,32\n+4 \"Easy-to-use timer\" 450,63\n+5 \"H\" 206,277\n+6 \"M\" 473,277\n+7 \"S\" 749,277\n+8 box 374,286 120x40 3d6bb8 \"START\"\n+10 box 344,344 40x34 1a1a1a \"0\"\n+12 \"H\" 388,366\n+13 box 406,344 40x34 1a1a1a \"5\"\n+15 \"M\" 450,366\n+16 box 468,344 42x34 1a1a1a \"0\"\n+18 \"S\" 514,366\n+19 box 534,342 118x40 3d6bb8 \"SET\"\n+21 \"© Crue Chan\" 438,406\n+22 \"|\" 497,406\n+23 \"Report Issues\" 502,406 underlined\n+24 \"00\" 96,226\n+25 \"05\" 367,226\n+26 \"00\" 637,226\n+27 box 506,286 120x40 808080 \"RESET\"\n+29 box 744,24 26x28 3d6bb8 \"EN\"\n+31 box 786,24 28x28 3d6bb8 \"☀\"\n+33 box 828,30 16x16 000\n+34 box 829,31 14x14 14306b\n+35 box 858,30 14x16 7b3ff2\n+36 box 886,30 16x16 27ae60\n+37 box 914,30 16x16 e67e22\n+38 box 944,30 14x16 e74c3c\n+39 box 972,30 16x16 1abc9c",
+   "+40 box 496,361 9x8 f1f1f1\n16 border fff\nfocus 16",
+   "move 17 -8,+0\n17=\"030\""
+  ],
+  "cost": 0.00079532,
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "end": "done",
+  "warn": [],
+  "sec": 9.500310583
+ },
+ {
+  "task": "life_row",
+  "mode": "ab",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 11102,
+  "outTok": 573,
+  "obsMs": 844.8422079999993,
+  "obsBytes": 804,
+  "log": [
+   "{\"click\":[454,165]}",
+   "{\"click\":[454,165]}",
+   "{\"click\":[218,374]}",
+   "{\"click\":[236,370]}",
+   "{\"click\":[252,370]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x2162 0f0f23\n+2 box 20,40 960x45 000 \"Conway's Game of Life\"\n+4 box 49,205 902x602 - border 333\n+5 \"Generation:\" 167,119\n+6 \"0\" 265,119\n+7 \"Population:\" 308,119\n+8 \"0\" 403,119\n+9 \"Cell Size:\" 446,119\n+10 \"16\" 528,119\n+11 \"px\" 556,119\n+12 \"Speed:\" 597,119\n+13 box 655,111 98x8 0075ff\n+14 box 690,108 16x14 0075ff\n+15 \"8\" 771,119\n+16 \"gen/s\" 790,119\n+17 box 96,146 121x38 667eea \"Play/Pause\"\n+19 box 232,146 81x38 667eea \"Reset\"\n+21 box 328,146 73x38 667eea \"Step\"\n+23 box 415,146 79x38 667eea \"Clear\"\n+25 box 508,146 99x38 667eea \"Zoom In\"\n+27 box 621,146 111x38 667eea \"Zoom Out\"\n+29 box 747,145 157x39 667eea \"Select Pattern\"\n+31 box 50,206 900x600 0f0f23",
+   "23 color 764ba2",
+   "no change",
+   "+32 box 213,363 14x14 0f8\n8=\"1\"\n23 color 667eea",
+   "+33 box 229,363 14x14 0f8\n8=\"2\"",
+   "+34 box 245,363 14x14 0f8\n8=\"3\""
+  ],
+  "cost": 0.0008274300000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 9.986859125
+ },
+ {
+  "task": "life_block",
+  "mode": "ab",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 11414,
+  "outTok": 557,
+  "obsMs": 692.5274990000016,
+  "obsBytes": 826,
+  "log": [
+   "{\"click\":[454,165]}",
+   "{\"click\":[400,400]}",
+   "{\"click\":[416,400]}",
+   "{\"click\":[400,416]}",
+   "{\"click\":[416,416]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x2162 0f0f23\n+2 box 20,40 960x45 000 \"Conway's Game of Life\"\n+4 box 49,205 902x602 - border 333\n+5 \"Generation:\" 167,119\n+6 \"0\" 265,119\n+7 \"Population:\" 308,119\n+8 \"0\" 403,119\n+9 \"Cell Size:\" 446,119\n+10 \"16\" 528,119\n+11 \"px\" 556,119\n+12 \"Speed:\" 597,119\n+13 box 655,111 98x8 0075ff\n+14 box 690,108 16x14 0075ff\n+15 \"8\" 771,119\n+16 \"gen/s\" 790,119\n+17 box 96,146 121x38 667eea \"Play/Pause\"\n+19 box 232,146 81x38 667eea \"Reset\"\n+21 box 328,146 73x38 667eea \"Step\"\n+23 box 415,146 79x38 667eea \"Clear\"\n+25 box 508,146 99x38 667eea \"Zoom In\"\n+27 box 621,146 111x38 667eea \"Zoom Out\"\n+29 box 747,145 157x39 667eea \"Select Pattern\"\n+31 box 50,206 900x600 0f0f23",
+   "23 color 764ba2",
+   "+32 box 389,395 14x14 0f8\n8=\"1\"\n23 color 667eea",
+   "+33 box 405,395 14x14 0f8\n8=\"2\"",
+   "+34 box 389,411 14x14 0f8\n8=\"3\"",
+   "+35 box 405,411 14x14 0f8\n8=\"4\""
+  ],
+  "cost": 0.00080317,
+  "end": "done",
+  "warn": [],
+  "sec": 10.791552459
+ },
+ {
+  "task": "unit_length",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 16699,
+  "outTok": 544,
+  "obsMs": 1062.8788319999996,
+  "obsBytes": 1496,
+  "log": [
+   "{\"click\":[479,358]}",
+   "{\"type\":\"2\"}",
+   "{\"click\":[647,357]}",
+   "{\"type\":\"Kilometer\"}",
+   "{\"click\":[443,438]}",
+   "{\"type\":\"Meter\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1043x1239 000\n+2 box 50,145 900x64 fff \"📢 [Google AdSense Ad Space - Add your ad code here]\"=6\n+3 \"⚡ Unit Converter\" 292,60\n+4 box 659,23 48x48 fff \"🌙\"\n+7 box 50,239 287x369 fff\n+8 box 75,475 237x53 f5f5f5 \"-\"=18\n+9 \"🌡 Temperature\" 75,286\n+10 \"From\" 75,328\n+11 box 76,338 192x40 fff \"Enter value\"\n+13 box 280,337 119x41 fff\n+14 \"Celsius\" 297,363\n+15 \"To\" 75,409\n+16 box 76,418 119x41 fff \"Fahrenheit\"\n+19 box 75,538 237x45 667eea \"📋 Copy\"\n+21 box 357,239 286x369 fff\n+22 box 382,475 236x53 f5f5f5 \"-\"=32\n+23 \"📏 Length\" 382,286\n+24 \"From\" 382,328\n+25 box 383,338 192x40 fff\n+26 \"Enter value\" 396,363\n+27 box 587,337 121x41 fff\n+28 \"Meter\" 604,363\n+29 \"To\" 382,409\n+30 box 383,418 121x41 fff \"Kilometer\"\n+33 box 382,538 236x45 667eea \"📋 Copy\"\n+35 box 663,239 287x369 fff\n+36 box 688,475 237x53 f5f5f5 \"-\"=46\n+37 \"⚖ Weight\" 688,286\n+38 \"From\" 688,328\n+39 box 689,338 192x40 fff\n+40 \"Enter value\" 702,363\n+41 box 893,337 116x41 fff \"Kilogram\"\n+43 \"To\" 688,409\n+44 box 689,418 116x41 fff \"Gram\"\n+47 box 688,538 237x45 667eea \"📋 Copy\"\n+49 box 50,628 287x369 fff\n+50 \"🧃 Volume\" 75,675\n+51 box 357,628 286x369 fff\n+52 \"📐 Area\" 382,675\n+53 box 663,628 287x369 fff\n+54 \"🚀 Speed\" 688,675\n+55 \"Fast, Free, and Accurate Conversions\" 357,101",
+   "move 21-34 +0,-5\n+56 box 551,353 11x9 f1f1f1\n25 border 667eea",
+   "gone 26,32\n+57 \"2\" 396,358\n+58 \"0.0020\" 471,504",
+   "gone 56\n25 border e0e0e0\n27 border 667eea",
+   "28=\"Kilometer\"\n58=\"2.0000\"",
+   "27 border e0e0e0\n30 border 667eea",
+   "move 58 -16,+0\n31=\"Meter\"\n58=\"2000.0000\""
+  ],
+  "cost": 0.0009515400000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 10.813680375
+ }
+]

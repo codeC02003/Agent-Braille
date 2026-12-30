@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter - Free Online Converter Tool</title>
+    <meta name="description" content="Free online unit converter. Convert temperature, length, weight, volume, area, speed, and energy instantly. No signup required.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>⚡ Unit Converter</h1>
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">🌙</button>
+            </div>
+            <p>Fast, Free, and Accurate Conversions</p>
+        </header>
+        
+        <!-- AD SPACE - Replace with your Google AdSense code -->
+        <div class="ad-space-top">
+            📢 [Google AdSense Ad Space - Add your ad code here]
+        </div>
+        
+        <div class="converter-grid">
+            <!-- Temperature Converter -->
+            <div class="converter-card">
+                <h2>🌡️ Temperature</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="tempFrom" placeholder="Enter value" oninput="convertTemperature()">
+                        <select id="tempFromUnit" onchange="convertTemperature()">
+                            <option value="celsius">Celsius</option>
+                            <option value="fahrenheit">Fahrenheit</option>
+                            <option value="kelvin">Kelvin</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="tempToUnit" onchange="convertTemperature()">
+                        <option value="fahrenheit">Fahrenheit</option>
+                        <option value="celsius">Celsius</option>
+                        <option value="kelvin">Kelvin</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="tempResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('tempResult')" title="Copy result">📋 Copy</button>
+            </div>
+            
+            <!-- Length Converter -->
+            <div class="converter-card">
+                <h2>📏 Length</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="lengthFrom" placeholder="Enter value" oninput="convertLength()">
+                        <select id="lengthFromUnit" onchange="convertLength()">
+                            <option value="meter">Meter</option>
+                            <option value="kilometer">Kilometer</option>
+                            <option value="centimeter">Centimeter</option>
+                            <option value="mile">Mile</option>
+                            <option value="yard">Yard</option>
+                            <option value="foot">Foot</option>
+                            <option value="inch">Inch</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="lengthToUnit" onchange="convertLength()">
+                        <option value="kilometer">Kilometer</option>
+                        <option value="meter">Meter</option>
+                        <option value="centimeter">Centimeter</option>
+                        <option value="mile">Mile</option>
+                        <option value="yard">Yard</option>
+                        <option value="foot">Foot</option>
+                        <option value="inch">Inch</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="lengthResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('lengthResult')" title="Copy result">📋 Copy</button>
+            </div>
+            
+            <!-- Weight Converter -->
+            <div class="converter-card">
+                <h2>⚖️ Weight</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="weightFrom" placeholder="Enter value" oninput="convertWeight()">
+                        <select id="weightFromUnit" onchange="convertWeight()">
+                            <option value="kilogram">Kilogram</option>
+                            <option value="gram">Gram</option>
+                            <option value="milligram">Milligram</option>
+                            <option value="pound">Pound</option>
+                            <option value="ounce">Ounce</option>
+                            <option value="ton">Metric Ton</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="weightToUnit" onchange="convertWeight()">
+                        <option value="gram">Gram</option>
+                        <option value="kilogram">Kilogram</option>
+                        <option value="milligram">Milligram</option>
+                        <option value="pound">Pound</option>
+                        <option value="ounce">Ounce</option>
+                        <option value="ton">Metric Ton</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="weightResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('weightResult')" title="Copy result">📋 Copy</button>
+            </div>
+            
+            <!-- Volume Converter -->
+            <div class="converter-card">
+                <h2>🧃 Volume</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="volumeFrom" placeholder="Enter value" oninput="convertVolume()">
+                        <select id="volumeFromUnit" onchange="convertVolume()">
+                            <option value="liter">Liter</option>
+                            <option value="milliliter">Milliliter</option>
+                            <option value="gallon">US Gallon</option>
+                            <option value="quart">US Quart</option>
+                            <option value="pint">US Pint</option>
+                            <option value="cup">US Cup</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="volumeToUnit" onchange="convertVolume()">
+                        <option value="milliliter">Milliliter</option>
+                        <option value="liter">Liter</option>
+                        <option value="gallon">US Gallon</option>
+                        <option value="quart">US Quart</option>
+                        <option value="pint">US Pint</option>
+                        <option value="cup">US Cup</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="volumeResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('volumeResult')" title="Copy result">📋 Copy</button>
+            </div>
+
+            <!-- Area Converter -->
+            <div class="converter-card">
+                <h2>📐 Area</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="areaFrom" placeholder="Enter value" oninput="convertArea()">
+                        <select id="areaFromUnit" onchange="convertArea()">
+                            <option value="square-meter">Square Meter</option>
+                            <option value="square-kilometer">Square Kilometer</option>
+                            <option value="square-centimeter">Square Centimeter</option>
+                            <option value="square-mile">Square Mile</option>
+                            <option value="hectare">Hectare</option>
+                            <option value="acre">Acre</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="areaToUnit" onchange="convertArea()">
+                        <option value="square-kilometer">Square Kilometer</option>
+                        <option value="square-meter">Square Meter</option>
+                        <option value="square-centimeter">Square Centimeter</option>
+                        <option value="square-mile">Square Mile</option>
+                        <option value="hectare">Hectare</option>
+                        <option value="acre">Acre</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="areaResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('areaResult')" title="Copy result">📋 Copy</button>
+            </div>
+
+            <!-- Speed Converter -->
+            <div class="converter-card">
+                <h2>🚀 Speed</h2>
+                
+                <div class="input-group">
+                    <label>From</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="speedFrom" placeholder="Enter value" oninput="convertSpeed()">
+                        <select id="speedFromUnit" onchange="convertSpeed()">
+                            <option value="mps">Meter/Second</option>
+                            <option value="kph">Kilometer/Hour</option>
+                            <option value="mph">Mile/Hour</option>
+                            <option value="knot">Knot</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>To</label>
+                    <select id="speedToUnit" onchange="convertSpeed()">
+                        <option value="kph">Kilometer/Hour</option>
+                        <option value="mps">Meter/Second</option>
+                        <option value="mph">Mile/Hour</option>
+                        <option value="knot">Knot</option>
+                    </select>
+                </div>
+                
+                <div class="result" id="speedResult">-</div>
+                <button class="copy-btn" onclick="copyToClipboard('speedResult')" title="Copy result">📋 Copy</button>
+            </div>
+            
+            <!-- AD SPACE - Replace with your Google AdSense code -->
+            <div class="ad-space-sidebar">
+                📢 [Google AdSense Ad Space - Add your ad code here]
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2024 Unit Converter. Free & Easy to Use.</p>
+            <div>
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#contact">Contact</a>
+                <a href="https://github.com/Alamin1735/unit-converter" target="_blank">GitHub</a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

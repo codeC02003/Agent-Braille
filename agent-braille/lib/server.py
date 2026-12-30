@@ -1,0 +1,154 @@
+"""stdin JSON {lists,canvas} -> stdout {signals,...}. M8: compact signal language, grouped changes, self-checking reader."""
+import sys,json,re,pathlib;H=pathlib.Path(__file__).parent;sys.path.insert(0,str(H));
+from decode import decode
+import track,grid
+from collections import defaultdict
+class Tracker(track.Tracker):
+    def update(s,objs):
+        key=lambda o:(o['kind'],round(o['x']),round(o['y']),round(o['w']),round(o['h']),o['text']);at=defaultdict(list)
+        for j,o in enumerate(objs):at[key(o)].append(j)
+        pin={}
+        for k,o in s.live.items():
+            l=at.get(key(o))
+            if l:j=l.pop(0);pin[k]=objs[j];objs[j]=None
+        s.live={k:o for k,o in s.live.items() if k not in pin};rest=[o for o in objs if o];un=set()
+        if not s.live or not rest or max(len(s.live),len(rest))>250:
+            s.live={}
+            for o in rest:s.n+=1;s.live[s.n]=o
+        else:un={int(m[1]) for l in super().update(rest) if (m:=re.match(r'MOVE #(\d+).*UNCERTAIN',l))}
+        s.live.update(pin);s.live=dict(sorted(s.live.items()));return un
+T=Tracker(rich=True)
+def conv(cs):
+    out={}
+    for c in cs:
+        v=c['c'];col=(0,0,0,255)
+        if v[0]=='#':col=tuple(int(v[i:i+2],16) for i in(1,3,5))+(255,)
+        elif v.startswith('rgba'):z=v[5:-1].split(',');col=tuple(int(q) for q in z[:3])+(round(float(z[3])*255),)
+        if not col[3]:continue
+        if 't' in c:out['t',c['x'],c['y'],c['t']]=dict(kind='text',x=c['x'],y=c['y'],w=c['w'],h=c['h'],text=c['t'],style=(col,14));continue
+        b=(c['x'],c['y'],c['w'],c['h']);k=tuple(round(z) for z in b)
+        if k in out:out[k]['style']+=((col,c['s']),)
+        else:out[k]=dict(kind='rect',x=b[0],y=b[1],w=b[2],h=b[3],box=b,text=None,round=False,style=((col,c['s']),))
+    return list(out.values())
+edge=lambda o,r:(r['x']-o['x'],r['y']-o['y'],o['x']+o['w']-r['x']-r['w'],o['y']+o['h']-r['y']-r['h'])
+RING=((0,95,204,255),(16,16,16,255)) # Chrome's default focus ring colours
+def tidy(O):
+    """Drop drop-shadows, fold outlines into their box, attach lines to text; returns objects and the focused box."""
+    out=[];focus=None
+    for i,o in enumerate(O):
+        if o['kind']=='rect':
+            line=all(s==1 for _,s in o['style'])
+            if not line and any(p['kind']=='rect' and abs(p['w']-o['w'])<=1 and abs(p['h']-o['h'])<=1 and .9<abs(p['x']-o['x'])+abs(p['y']-o['y'])<=14 for p in O[i+1:i+3]):continue # shadow
+            if line:
+                r=next((r for r in reversed(out) if r['kind']=='rect' and all(-1.5<=z<=6 for z in edge(o,r)) and max(edge(o,r))<=6),None)
+                if r:
+                    ring=max(edge(o,r))>=1.2 or any(c in RING for c,_ in o['style'])
+                    if ring:focus=r
+                    else:r['style']+=o['style']
+                    continue
+                if any(c in RING for c,_ in o['style']):continue
+            elif any(c==RING[0] and s==1 for c,s in o['style']):
+                focus=o;o['style']=tuple(z for z in o['style'] if not(z[1]==1 and (z[0]==RING[0] or z[0]==(255,255,255,255)))) or o['style']
+            if o['h']<=3 and o['w']>=4:
+                t=next((t for t in O if t['kind']=='text' and abs(o['x']-t['x'])<=3 and o['w']<=t['w']+4 and -.35*(t['style'][1] or 14)<=t['y']-(o['y']+o['h']/2)<=.55*(t['style'][1] or 14)),None)
+                if t:t['mark']='struck' if t['y']-(o['y']+o['h']/2)>.12*(t['style'][1] or 14) else 'underlined';continue
+        out.append(o)
+    return out,focus
+def hx(c):h='%02x%02x%02x'%c[:3];return h[::2] if h[0]==h[1] and h[2]==h[3] and h[4]==h[5] else h
+def snap(o):
+    """Exactly what the agent is told about one object."""
+    X,Y=round(o['x']),round(o['y'])
+    if o['kind']=='text':return dict(k='t',x=X,y=Y,t=re.sub(r'\s+',' ',o['text']).strip(),c=hx(o['style'][0]),m=o.get('mark') or 'plain')
+    fill=[c for c,s in o['style'] if s!=1];line=[c for c,s in o['style'] if s==1]
+    return dict(k='b',x=X,y=Y,w=round(o['x']+o['w'])-X,h=round(o['y']+o['h'])-Y,c=hx(fill[-1]) if fill else '-',b=hx(line[-1]) if line else '-')
+def ids(v):
+    v=sorted(v);out=[];i=0
+    while i<len(v):
+        j=i
+        while j+1<len(v) and v[j+1]==v[j]+1:j+=1
+        out.append(f'{v[i]}-{v[j]}' if j>i+1 else ','.join(map(str,v[i:j+1])));i=j+1
+    return ','.join(out)
+q=lambda t:'"'+t.replace('"','”')+'"'
+def say(old,new,un):
+    L=[];gone=[i for i in old if i not in new]
+    if gone:L.append('gone '+ids(gone))
+    mv=defaultdict(list)
+    for i,b in new.items():
+        a=old.get(i)
+        if not a:continue
+        if b['k']=='b' and (a['w'],a['h'])!=(b['w'],b['h']):L.append(f'{i} box {b["x"]},{b["y"]} {b["w"]}x{b["h"]}')
+        elif (a['x'],a['y'])!=(b['x'],b['y']):mv[b['x']-a['x'],b['y']-a['y']].append(i)
+    for (dx,dy),v in mv.items():L.append(f'move {ids(v)} {dx:+d},{dy:+d}'+(' uncertain' if set(v)&un else ''))
+    fresh={i:b for i,b in new.items() if i not in old};boxes={i:b for i,b in fresh.items() if b['k']=='b'};inside=defaultdict(list);home={}
+    for i,b in new.items():
+        if b['k']!='t':continue
+        c=[(z['w']*z['h'],j) for j,z in new.items() if z['k']=='b' and z['x']-1<=b['x']<=z['x']+z['w'] and z['y']<=b['y']-4<=z['y']+z['h']]
+        if c:j=min(c)[1];inside[j].append(i)
+    for j,v in inside.items(): # one text alone in a control-sized box: say it with the box
+        if len(v)==1 and v[0] in fresh and j in boxes and boxes[j]['h']<=64:home[v[0]]=j
+    text={j:i for i,j in home.items()}
+    for i,b in fresh.items():
+        if i in home:continue
+        if b['k']=='b':
+            s=f'+{i} box {b["x"]},{b["y"]} {b["w"]}x{b["h"]} {b["c"]}'+(f' border {b["b"]}' if b['b']!='-' and b['b']!=b['c'] and b['c']=='-' else '')
+            if i in text:k=text[i];s+=f' {q(new[k]["t"])}'+(f'={k}' if k!=i+1 else '')+(f' {new[k]["m"]}' if new[k]['m']!='plain' else '')
+        else:s=f'+{i} {q(b["t"])} {b["x"]},{b["y"]}'+(f' {b["m"]}' if b['m']!='plain' else '')
+        L.append(s)
+    st=defaultdict(list)
+    for i,b in new.items():
+        a=old.get(i)
+        if not a:continue
+        if b['k']=='t' and a['t']!=b['t']:L.append(f'{i}={q(b["t"])}')
+        if a['c']!=b['c']:st['color '+b['c']].append(i)
+        if b['k']=='b' and a['b']!=b['b']:st['border '+b['b']].append(i)
+        if b['k']=='t' and a['m']!=b['m']:st[b['m']].append(i)
+    return L+[f'{ids(v)} {k}' for k,v in st.items()],home
+def span(s):
+    for p in s.split(','):
+        a,_,b=p.partition('-');yield from range(int(a),int(b or a)+1)
+def read(L,S):
+    """Independent reader: rebuilds the agent's knowledge from the messages alone."""
+    for l in L:
+        if l.startswith('gone '):
+            for i in span(l[5:]):S.pop(i)
+        elif m:=re.match(r'move (\S+) ([+-]\d+),([+-]\d+)',l):
+            for i in span(m[1]):S[i]['x']+=int(m[2]);S[i]['y']+=int(m[3])
+        elif m:=re.match(r'\+(\d+) box (-?\d+),(-?\d+) (\d+)x(\d+) (\S+)(?: border (\w+))?(?: "(.*)"(?:=(\d+))?(?: (\w+))?)?$',l):
+            i=int(m[1]);S[i]=dict(k='b',x=int(m[2]),y=int(m[3]),w=int(m[4]),h=int(m[5]),c=m[6])
+            if m[8] is not None:S[int(m[9] or i+1)]=dict(k='t',x=0,y=0,t=m[8],m=m[10] or 'plain',home=i)
+        elif m:=re.match(r'\+(\d+) "(.*)" (-?\d+),(-?\d+)(?: (\w+))?$',l):S[int(m[1])]=dict(k='t',x=int(m[3]),y=int(m[4]),t=m[2],m=m[5] or 'plain')
+        elif m:=re.match(r'(\d+) box (-?\d+),(-?\d+) (\d+)x(\d+)$',l):S[int(m[1])].update(x=int(m[2]),y=int(m[3]),w=int(m[4]),h=int(m[5]))
+        elif m:=re.match(r'(\d+)="(.*)"$',l):S[int(m[1])]['t']=m[2]
+        elif m:=re.match(r'([\d,-]+) (color|border) (\S+)$',l):
+            for i in span(m[1]):S[i][m[2][0]]=m[3]
+        elif m:=re.match(r'([\d,-]+) (struck|underlined|plain)$',l):
+            for i in span(m[1]):S[i]['m']=m[2]
+        else:raise ValueError(l)
+def agree(S,new):
+    if set(S)!=set(new):return f'ids {sorted(set(S)^set(new))[:5]}'
+    for i,b in new.items():
+        a=S[i]
+        for k in ('t','m') if b['k']=='t' else ('x','y','w','h','c'):
+            if (a.get(k) if k!='t' else a['t'])!=(b[k].replace('"','”') if k=='t' else b[k]):return f'{i}.{k} {a.get(k)}!={b[k]}'
+        if b['k']=='t' and 'home' not in a and (a['x'],a['y'])!=(b['x'],b['y']):return f'{i} position'
+    return ''
+old={};S={};prev=None;GR={};READ={}
+for l in sys.stdin:
+    Q=json.loads(l);O=[];F=[]
+    for f in Q['lists']:a,g=decode(pathlib.Path(f['path']).read_bytes(),f['m']);O+=a;F+=g
+    O,tg=tidy(O);O+=conv(Q.get('canvas') or []);gs,O=grid.find(O,track.col);G=[];now={}
+    for g in gs:
+        k=grid.key(g)
+        if k in GR:i,o=GR[k];G+=grid.diff(i,o,g)
+        else:T.n+=1;i=T.n;G.append(grid.head(i,g)+grid.body(g))
+        now[k]=(i,g)
+    G=[f'REMOVE #{i}' for k,(i,_) in GR.items() if k not in now]+G;GR=now;grid.parse(G,READ);ok=READ=={i:g['cells'] for i,g in GR.values()}
+    G=[re.sub(r'#(?=[0-9a-f]{6}\b)','',re.sub(r'^CELL #(\d+) row (\d+) column (\d+)',r'cell \1 r\2 c\3',re.sub(r'^GRID #',r'grid ',re.sub(r'^REMOVE #','gone grid ',z)))) for z in G]
+    un=T.update(O);new={i:snap(o) for i,o in T.live.items()};L,_=say(old,new,un);why=''
+    try:read(L,S);why=agree(S,new)
+    except Exception as x:why=repr(x)
+    old=new;fid=next((i for i,o in T.live.items() if o is tg),None) if tg else None
+    if fid!=prev:L.append(f'focus {fid or "none"}')
+    prev=fid
+    print(json.dumps(dict(signals=L+G,flags=sorted(set(F)),lossless=ok and not why,why=why,focus=[tg[k] for k in 'xywh'] if tg else None,grids=[dict(id=i,**{k:v for k,v in g.items() if k!='cells'}) for i,g in GR.values()],
+        live=[dict(id=i,kind=o['kind'],text=o['text'],x=round(o['x'],1),y=round(o['y'],1),w=o['w'],h=o['h']) for i,o in T.live.items()])),flush=True)

@@ -1,0 +1,230 @@
+[
+ {
+  "task": "pixel_cells",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 19744,
+  "outTok": 432,
+  "obsMs": 539.2644579999992,
+  "obsBytes": 5362,
+  "log": [
+   "{\"click\":[153,120]}",
+   "{\"click\":[207,120]}",
+   "{\"click\":[153,174]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "CREATE #3 RECT 0 0 1000 700 #08090a\nCREATE #4 RECT 0 51 52 624 #0f1012\nCREATE #5 RECT 740 51 260 624 #0f1012\nCREATE #6 RECT 0 0 1000 51 #0f1012\nCREATE #7 RECT 16 13 75 24 #000000\nCREATE #8 TEXT \"MiMoPixel\" 16 31\nCREATE #9 RECT 103 15 1 20 #ffffff\nCREATE #10 RECT 116.5 11.5 63 28 #6366f1\nCREATE #11 TEXT \"32×32\" 128.9 30\nCREATE #12 RECT 186 11 65 29 #16181c\nCREATE #13 TEXT \"48×48\" 198.9 30\nCREATE #14 RECT 257 11 65 29 #16181c\nCREATE #15 TEXT \"64×64\" 270.2 30\nCREATE #16 RECT 334 15 1 20 #ffffff\nCREATE #17 RECT 347 8 75 34 #16181c\nCREATE #18 TEXT \"🗑 Clear\" 360.3 30\nCREATE #19 RECT 428 8 41 34 #16181c\nCREATE #20 TEXT \"↩\" 441.1 30\nCREATE #21 RECT 475 8 41 34 #16181c\nCREATE #22 TEXT \"↪\" 488.1 30\nCREATE #23 RECT 952 9 32 32 #16181c\nCREATE #24 TEXT \"🌙\" 958 32\nCREATE #25 RECT 0 669 26 6 #ffffff\nCREATE #26 RECT 0 51 156 618 #0f1012\nCREATE #27 RECT 12 231 28 1 #ffffff\nCREATE #28 RECT 12 368 28 1 #ffffff\nCREATE #29 RECT 6 59 40 40 #6366f1\nCREATE #30 TEXT \"✏\" 15 86\nCREATE #31 TEXT \"🧹\" 15 128\nCREATE #32 TEXT \"🪣\" 15 170\nCREATE #33 TEXT \"💉\" 15 212\nCREATE #34 TEXT \"📏\" 15 265\nCREATE #35 TEXT \"⬜\" 15 307\nCREATE #36 TEXT \"⭕\" 15 349\nCREATE #37 TEXT \"🪞\" 15 402\nCREATE #38 RECT 994 51 6 373 #ffffff\nCREATE #39 RECT 741 51 254 1045 #0f1012\nCREATE #40 TEXT \"COLOR\" 754 75\nCREATE #41 TEXT \"#000000\" 798 101\nCREATE #42 TEXT \"Click to pick\" 798 118\nCREATE #43 TEXT \"PALETTE\" 754 144\nCREATE #44 RECT 754.5 156.5 49 28 #6366f1\nCREATE #45 TEXT \"NES\" 767 175\nCREATE #46 RECT 810 156 69 29 #16181c\nCREATE #47 TEXT \"PICO-8\" 823.1 175\nCREATE #48 RECT 885 156 43 29 #16181c\nCREATE #49 TEXT \"GB\" 897.9 175\nCREATE #50 RECT 753 190 28 28 #000000\nCREATE #51 RECT 755 192 24 24 #000000\nCREATE #52 RECT 783 191 26 26 #fcfcfc\nCREATE #53 RECT 812 191 26 26 #f8f8f8\nCREATE #54 RECT 841 191 26 26 #bcbcbc\nCREATE #55 RECT 870 191 26 26 #7c7c7c\nCREATE #56 RECT 899 191 26 26 #a4e4fc\nCREATE #57 RECT 928 191 26 26 #3cbcfc\nCREATE #58 RECT 957 191 26 26 #0078f8\nCREATE #59 RECT 754 220 26 26 #0000fc\nCREATE #60 RECT 783 220 26 26 #b8b8f8\nCREATE #61 RECT 812 220 26 26 #6888fc\nCREATE #62 RECT 841 220 26 26 #0058f8\nCREATE #63 RECT 870 220 26 26 #0000bc\nCREATE #64 RECT 899 220 26 26 #d8b8f8\nCREATE #65 RECT 928 220 26 26 #9878f8\nCREATE #66 RECT 957 220 26 26 #6844fc\nCREATE #67 RECT 754 249 26 26 #4428bc\nCREATE #68 RECT 783 249 26 26 #f8b8f8\nCREATE #69 RECT 812 249 26 26 #f878f8\nCREATE #70 RECT 841 249 26 26 #d800cc\nCREATE #71 RECT 870 249 26 26 #940084\nCREATE #72 RECT 899 249 26 26 #f8a4c0\nCREATE #73 RECT 928 249 26 26 #f85898\nCREATE #74 RECT 957 249 26 26 #e40058\nCREATE #75 RECT 754 278 26 26 #a80020\nCREATE #76 RECT 783 278 26 26 #f0d0b0\nCREATE #77 RECT 812 278 26 26 #f87858\nCREATE #78 RECT 841 278 26 26 #f83800\nCREATE #79 RECT 870 278 26 26 #a81000\nCREATE #80 RECT 899 278 26 26 #fce0a8\nCREATE #81 RECT 928 278 26 26 #fca044\nCREATE #82 RECT 957 278 26 26 #e45c10\nCREATE #83 RECT 754 307 26 26 #881400\nCREATE #84 RECT 783 307 26 26 #f8d878\nCREATE #85 RECT 812 307 26 26 #f8b800\nCREATE #86 RECT 841 307 26 26 #ac7c00\nCREATE #87 RECT 870 307 26 26 #503000\nCREATE #88 RECT 899 307 26 26 #d8f878\nCREATE #89 RECT 928 307 26 26 #b8f818\nCREATE #90 RECT 957 307 26 26 #00b800\nCREATE #91 RECT 754 336 26 26 #007800\nCREATE #92 RECT 783 336 26 26 #b8f8b8\nCREATE #93 RECT 812 336 26 26 #58d854\nCREATE #94 RECT 841 336 26 26 #00a800\nCREATE #95 RECT 870 336 26 26 #006800\nCREATE #96 RECT 899 336 26 26 #b8f8d8\nCREATE #97 RECT 928 336 26 26 #58f898\nCREATE #98 RECT 957 336 26 26 #00a844\nCREATE #99 RECT 754 365 26 26 #005800\nCREATE #100 RECT 783 365 26 26 #00fcfc\nCREATE #101 RECT 812 365 26 26 #00e8d8\nCREATE #102 RECT 841 365 26 26 #008888\nCREATE #103 RECT 870 365 26 26 #004058\nCREATE #104 RECT 899 365 26 26 #f8d8f8\nCREATE #105 RECT 928 365 26 26 #787878\nCREATE #106 TEXT \"LAYERS\" 754 428\nCREATE #107 RECT 754.5 441.5 228 33 #6366f1\nCREATE #108 RECT 763 448 20 20 #1c1f24\nCREATE #109 TEXT \"👁\" 765.5 462\nCREATE #110 TEXT \"Layer 1\" 789 462\nCREATE #111 RECT 754 481 113 29 #16181c\nCREATE #112 TEXT \"+ Add\" 793.2 500\nCREATE #113 RECT 871 481 112 29 #16181c\nCREATE #114 TEXT \"− Remove\" 898.3 500\nCREATE #115 RECT 754 649 229 148 #16181c\nCREATE #116 TEXT \"ANIMATION\" 754 547\nCREATE #117 RECT 754 607 74 34 #16181c\nCREATE #118 TEXT \"+ Frame\" 767.2 629\nCREATE #119 RECT 832 607 73 34 #16181c\nCREATE #120 TEXT \"📋 Dup\" 847.6 629\nCREATE #121 RECT 909 607 74 34 #16181c\nCREATE #122 TEXT \"🗑\" 938.7 629\nCREATE #123 RECT 820.5 657.5 97 97 #ffffff\nCREATE #124 RECT 754 88 36 36 #000000\nCREATE #125 RECT 755 560 38 38 #6366f1\nCREATE #126 RECT 778 584 11 12 #000000\nCREATE #127 TEXT \"1\" 781.2 592\nCREATE #128 RECT 0 675 1000 25 #0f1012\nCREATE #129 TEXT \"0, 0\" 16 691\nCREATE #130 TEXT \"32×32\" 54.5 691\nCREATE #131 TEXT \"Pencil\" 99.6 691\nCREATE #132 TEXT \"Layer 1\" 151.4 691\nCREATE #133 TEXT \"MiMoPixel v1.0 · Zero API\" 818.4 691\nGRID #1 32 columns x 32 rows, first cell centre 117 84, step 18 18, cell 18x18: A=#2a2a2e B=#222226 | rows 1-31 step 2: (AB)*16 | rows 2-32 step 2: (BA)*16\nGRID #2 32 columns x 32 rows, first cell centre 821.5 659.5, step 3 3, cell 3x3: A=#2a2a2e B=#222226 | rows 1-31 step 2: (AB)*16 | rows 2-32 step 2: (BA)*16",
+   "MOVE #126 -1 +0\nMOVE #127 -1 +0\nTEXT #129 \"2, 2\"\nCELL #1 row 3 column 3 #000000\nCELL #2 row 3 column 3 #000000",
+   "TEXT #129 \"5, 2\"\nCELL #1 row 3 column 6 #000000\nCELL #2 row 3 column 6 #000000",
+   "TEXT #129 \"2, 5\"\nCELL #1 row 6 column 3 #000000\nCELL #2 row 6 column 3 #000000"
+  ],
+  "cost": 0.00140083,
+  "end": "done",
+  "warn": [],
+  "sec": 7.438417875
+ },
+ {
+  "task": "pixel_fill",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14709,
+  "outTok": 534,
+  "obsMs": 647.4447090000001,
+  "obsBytes": 5403,
+  "log": [
+   "I'll select the bucket fill tool first.\n\n{\"click\":[15,170]}",
+   "{\"click\":[117,84]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "CREATE #3 RECT 0 0 1000 700 #08090a\nCREATE #4 RECT 0 51 52 624 #0f1012\nCREATE #5 RECT 740 51 260 624 #0f1012\nCREATE #6 RECT 0 0 1000 51 #0f1012\nCREATE #7 RECT 16 13 75 24 #000000\nCREATE #8 TEXT \"MiMoPixel\" 16 31\nCREATE #9 RECT 103 15 1 20 #ffffff\nCREATE #10 RECT 116.5 11.5 63 28 #6366f1\nCREATE #11 TEXT \"32×32\" 128.9 30\nCREATE #12 RECT 186 11 65 29 #16181c\nCREATE #13 TEXT \"48×48\" 198.9 30\nCREATE #14 RECT 257 11 65 29 #16181c\nCREATE #15 TEXT \"64×64\" 270.2 30\nCREATE #16 RECT 334 15 1 20 #ffffff\nCREATE #17 RECT 347 8 75 34 #16181c\nCREATE #18 TEXT \"🗑 Clear\" 360.3 30\nCREATE #19 RECT 428 8 41 34 #16181c\nCREATE #20 TEXT \"↩\" 441.1 30\nCREATE #21 RECT 475 8 41 34 #16181c\nCREATE #22 TEXT \"↪\" 488.1 30\nCREATE #23 RECT 952 9 32 32 #16181c\nCREATE #24 TEXT \"🌙\" 958 32\nCREATE #25 RECT 0 669 26 6 #ffffff\nCREATE #26 RECT 0 51 156 618 #0f1012\nCREATE #27 RECT 12 231 28 1 #ffffff\nCREATE #28 RECT 12 368 28 1 #ffffff\nCREATE #29 RECT 6 59 40 40 #6366f1\nCREATE #30 TEXT \"✏\" 15 86\nCREATE #31 TEXT \"🧹\" 15 128\nCREATE #32 TEXT \"🪣\" 15 170\nCREATE #33 TEXT \"💉\" 15 212\nCREATE #34 TEXT \"📏\" 15 265\nCREATE #35 TEXT \"⬜\" 15 307\nCREATE #36 TEXT \"⭕\" 15 349\nCREATE #37 TEXT \"🪞\" 15 402\nCREATE #38 RECT 994 51 6 373 #ffffff\nCREATE #39 RECT 741 51 254 1045 #0f1012\nCREATE #40 TEXT \"COLOR\" 754 75\nCREATE #41 TEXT \"#000000\" 798 101\nCREATE #42 TEXT \"Click to pick\" 798 118\nCREATE #43 TEXT \"PALETTE\" 754 144\nCREATE #44 RECT 754.5 156.5 49 28 #6366f1\nCREATE #45 TEXT \"NES\" 767 175\nCREATE #46 RECT 810 156 69 29 #16181c\nCREATE #47 TEXT \"PICO-8\" 823.1 175\nCREATE #48 RECT 885 156 43 29 #16181c\nCREATE #49 TEXT \"GB\" 897.9 175\nCREATE #50 RECT 753 190 28 28 #000000\nCREATE #51 RECT 755 192 24 24 #000000\nCREATE #52 RECT 783 191 26 26 #fcfcfc\nCREATE #53 RECT 812 191 26 26 #f8f8f8\nCREATE #54 RECT 841 191 26 26 #bcbcbc\nCREATE #55 RECT 870 191 26 26 #7c7c7c\nCREATE #56 RECT 899 191 26 26 #a4e4fc\nCREATE #57 RECT 928 191 26 26 #3cbcfc\nCREATE #58 RECT 957 191 26 26 #0078f8\nCREATE #59 RECT 754 220 26 26 #0000fc\nCREATE #60 RECT 783 220 26 26 #b8b8f8\nCREATE #61 RECT 812 220 26 26 #6888fc\nCREATE #62 RECT 841 220 26 26 #0058f8\nCREATE #63 RECT 870 220 26 26 #0000bc\nCREATE #64 RECT 899 220 26 26 #d8b8f8\nCREATE #65 RECT 928 220 26 26 #9878f8\nCREATE #66 RECT 957 220 26 26 #6844fc\nCREATE #67 RECT 754 249 26 26 #4428bc\nCREATE #68 RECT 783 249 26 26 #f8b8f8\nCREATE #69 RECT 812 249 26 26 #f878f8\nCREATE #70 RECT 841 249 26 26 #d800cc\nCREATE #71 RECT 870 249 26 26 #940084\nCREATE #72 RECT 899 249 26 26 #f8a4c0\nCREATE #73 RECT 928 249 26 26 #f85898\nCREATE #74 RECT 957 249 26 26 #e40058\nCREATE #75 RECT 754 278 26 26 #a80020\nCREATE #76 RECT 783 278 26 26 #f0d0b0\nCREATE #77 RECT 812 278 26 26 #f87858\nCREATE #78 RECT 841 278 26 26 #f83800\nCREATE #79 RECT 870 278 26 26 #a81000\nCREATE #80 RECT 899 278 26 26 #fce0a8\nCREATE #81 RECT 928 278 26 26 #fca044\nCREATE #82 RECT 957 278 26 26 #e45c10\nCREATE #83 RECT 754 307 26 26 #881400\nCREATE #84 RECT 783 307 26 26 #f8d878\nCREATE #85 RECT 812 307 26 26 #f8b800\nCREATE #86 RECT 841 307 26 26 #ac7c00\nCREATE #87 RECT 870 307 26 26 #503000\nCREATE #88 RECT 899 307 26 26 #d8f878\nCREATE #89 RECT 928 307 26 26 #b8f818\nCREATE #90 RECT 957 307 26 26 #00b800\nCREATE #91 RECT 754 336 26 26 #007800\nCREATE #92 RECT 783 336 26 26 #b8f8b8\nCREATE #93 RECT 812 336 26 26 #58d854\nCREATE #94 RECT 841 336 26 26 #00a800\nCREATE #95 RECT 870 336 26 26 #006800\nCREATE #96 RECT 899 336 26 26 #b8f8d8\nCREATE #97 RECT 928 336 26 26 #58f898\nCREATE #98 RECT 957 336 26 26 #00a844\nCREATE #99 RECT 754 365 26 26 #005800\nCREATE #100 RECT 783 365 26 26 #00fcfc\nCREATE #101 RECT 812 365 26 26 #00e8d8\nCREATE #102 RECT 841 365 26 26 #008888\nCREATE #103 RECT 870 365 26 26 #004058\nCREATE #104 RECT 899 365 26 26 #f8d8f8\nCREATE #105 RECT 928 365 26 26 #787878\nCREATE #106 TEXT \"LAYERS\" 754 428\nCREATE #107 RECT 754.5 441.5 228 33 #6366f1\nCREATE #108 RECT 763 448 20 20 #1c1f24\nCREATE #109 TEXT \"👁\" 765.5 462\nCREATE #110 TEXT \"Layer 1\" 789 462\nCREATE #111 RECT 754 481 113 29 #16181c\nCREATE #112 TEXT \"+ Add\" 793.2 500\nCREATE #113 RECT 871 481 112 29 #16181c\nCREATE #114 TEXT \"− Remove\" 898.3 500\nCREATE #115 RECT 754 649 229 148 #16181c\nCREATE #116 TEXT \"ANIMATION\" 754 547\nCREATE #117 RECT 754 607 74 34 #16181c\nCREATE #118 TEXT \"+ Frame\" 767.2 629\nCREATE #119 RECT 832 607 73 34 #16181c\nCREATE #120 TEXT \"📋 Dup\" 847.6 629\nCREATE #121 RECT 909 607 74 34 #16181c\nCREATE #122 TEXT \"🗑\" 938.7 629\nCREATE #123 RECT 820.5 657.5 97 97 #ffffff\nCREATE #124 RECT 754 88 36 36 #000000\nCREATE #125 RECT 755 560 38 38 #6366f1\nCREATE #126 RECT 778 584 11 12 #000000\nCREATE #127 TEXT \"1\" 781.2 592\nCREATE #128 RECT 0 675 1000 25 #0f1012\nCREATE #129 TEXT \"0, 0\" 16 691\nCREATE #130 TEXT \"32×32\" 54.5 691\nCREATE #131 TEXT \"Pencil\" 99.6 691\nCREATE #132 TEXT \"Layer 1\" 151.4 691\nCREATE #133 TEXT \"MiMoPixel v1.0 · Zero API\" 818.4 691\nGRID #1 32 columns x 32 rows, first cell centre 117 84, step 18 18, cell 18x18: A=#2a2a2e B=#222226 | rows 1-31 step 2: (AB)*16 | rows 2-32 step 2: (BA)*16\nGRID #2 32 columns x 32 rows, first cell centre 821.5 659.5, step 3 3, cell 3x3: A=#2a2a2e B=#222226 | rows 1-31 step 2: (AB)*16 | rows 2-32 step 2: (BA)*16",
+   "MOVE #29 +0 +84\nTEXT #131 \"Fill\"\nMOVE #132 -13.3 +0\nCREATE #134 RECT 58 151.5 56 23 #1c1f24\nCREATE #135 TEXT \"Fill (G)\" 68.5 167.5\nCOLOR #30 #f0f0f5\nCOLOR #32 #ffffff",
+   "MOVE #126 -1 +0\nMOVE #127 -1 +0\nREMOVE #134\nREMOVE #135\nGRID #1 now: A=#000000 | rows 1-32: (A)*32\nGRID #2 now: A=#000000 | rows 1-32: (A)*32"
+  ],
+  "cost": 0.0014054800000000002,
+  "end": "done",
+  "warn": [],
+  "sec": 7.6614605419999995
+ },
+ {
+  "task": "todo_complete",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 8810,
+  "outTok": 451,
+  "obsMs": 626.1469169999982,
+  "obsBytes": 884,
+  "log": [
+   "{\"click\":[500,183]}",
+   "{\"type\":\"Research\"}",
+   "{\"click\":[500,225]}",
+   "{\"click\":[300,284]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "CREATE #1 RECT 0 0 1000 700 #000000\nCREATE #2 TEXT \"To-Do List\" 402.6 78\nCREATE #3 TEXT \"© 2025 Designed and built by C. Bernard.\" 388.8 641\nCREATE #4 TEXT \"Contact me via \" 405.9 655\nCREATE #5 TEXT \"Email\" 489.3 655\nCREATE #6 TEXT \" / \" 519.3 655\nCREATE #7 TEXT \"Legal notice\" 529.3 655\nCREATE #8 RECT 250 162 500 42 #f4f4f4\nCREATE #9 TEXT \"Add a task...\" 450 188\nCREATE #10 RECT 250 209 500 30 #dddddd\nCREATE #11 TEXT \"Add\" 478.5 229\nMARK #5 underlined\nMARK #7 underlined",
+   "MOVE #10 +2 +2\nMOVE #11 +2 +2\nCREATE #12 RECT 251 163 502 44 #ffffff\nCREATE #13 RECT 252 164 500 42 #005fcc",
+   "REMOVE #9\nCREATE #14 TEXT \"Research\" 461.5 188",
+   "MOVE #10 -2 -2\nMOVE #11 -2 -2\nREMOVE #12\nREMOVE #13\nREMOVE #14\nCREATE #15 TEXT \"Add a task...\" 450 188\nCREATE #16 RECT 250.5 259.5 499 60 #f4f4f4\nCREATE #17 TEXT \"Research\" 261 284\nCREATE #18 TEXT \"(12/30/26, 02:39 PM)\" 261 306",
+   "MARK #17 struck\nMARK #18 struck"
+  ],
+  "cost": 0.00072908,
+  "end": "done",
+  "warn": [],
+  "sec": 8.835722958999998
+ },
+ {
+  "task": "calc_mul",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 31827,
+  "outTok": 712,
+  "obsMs": 825.9836259999984,
+  "obsBytes": 4277,
+  "log": [
+   "{\"click\":[538.5,447.5]}",
+   "{\"click\":[384.5,577]}",
+   "{\"click\":[616,577]}",
+   "{\"click\":[384.5,447.5]}",
+   "{\"click\":[461.5,447.5]}",
+   "{\"click\":[538.5,641.5]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "CREATE #1 RECT 0 0 1009 767 #111111\nCREATE #2 TEXT \"            ╭────────────────────────────────────────────────────────────────────────────────────────────────╮\" 10.8 32\nCREATE #3 TEXT \"            │    █████████            ████                      ████             █████                       │\" 10.8 47\nCREATE #4 TEXT \"            │   ███░░░░░███          ░░███                     ░░███            ░░███                        │\" 10.8 62\nCREATE #5 TEXT \"            │  ███     ░░░   ██████   ░███   ██████  █████ ████ ░███   ██████   ███████    ██████  ████████  │\" 10.8 77\nCREATE #6 TEXT \"            │ ░███          ░░░░░███  ░███  ███░░███░░███ ░███  ░███  ░░░░░███ ░░░███░    ███░░███░░███░░███ │\" 10.8 92\nCREATE #7 TEXT \"            │ ░███           ███████  ░███ ░███ ░░░  ░███ ░███  ░███   ███████   ░███    ░███ ░███ ░███ ░░░  │\" 10.8 107\nCREATE #8 TEXT \"            │ ░░███     ███ ███░░███  ░███ ░███  ███ ░███ ░███  ░███  ███░░███   ░███ ███░███ ░███ ░███      │\" 10.8 122\nCREATE #9 TEXT \"            │  ░░█████████ ░░████████ █████░░██████  ░░████████ █████░░████████  ░░█████ ░░██████  █████     │\" 10.8 137\nCREATE #10 TEXT \"            │   ░░░░░░░░░   ░░░░░░░░ ░░░░░  ░░░░░░    ░░░░░░░░ ░░░░░  ░░░░░░░░    ░░░░░   ░░░░░░  ░░░░░      │\" 10.8 152\nCREATE #11 TEXT \"            │                                                                                                │\" 10.8 167\nCREATE #12 TEXT \"            │                                                                                                │\" 10.8 182\nCREATE #13 TEXT \"            │                                                                                                │\" 10.8 197\nCREATE #14 TEXT \"            ╰────────────────────────────────────────────────────────────────────────────────────────────────╯               \" 10.8 212\nCREATE #15 RECT 342 250 317 428 #000000\nCREATE #16 RECT 326 234 349 460 #050505\nCREATE #17 RECT 344 252 313 424 #4a4a4a\nCREATE #18 RECT 343 254 315 87 #021f02\nCREATE #19 RECT 346 257 309 81 #021f02\nCREATE #20 RECT 347.5 258.5 306 78 #228b22\nCREATE #21 RECT 346 351 142 64 #7a0000\nCREATE #22 RECT 347 352 140 62 #555555\nCREATE #23 TEXT \"C\" 410.7 390\nCREATE #24 RECT 488 351 167 64 #4a0000\nCREATE #25 RECT 489 352 165 62 #555555\nCREATE #26 TEXT \"Del\" 553.2 390\nCREATE #27 RECT 346 415 77 65 #2a2a2a\nCREATE #28 RECT 347 416 75 63 #555555\nCREATE #29 TEXT \"1\" 378.1 455\nCREATE #30 RECT 423 415 77 65 #2a2a2a\nCREATE #31 RECT 424 416 75 63 #555555\nCREATE #32 TEXT \"2\" 455.3 455\nCREATE #33 RECT 500 415 77 65 #2a2a2a\nCREATE #34 RECT 501 416 75 63 #555555\nCREATE #35 TEXT \"3\" 532.6 455\nCREATE #36 RECT 577 415 78 65 #8b3f00\nCREATE #37 RECT 578 416 76 63 #c96a00\nCREATE #38 TEXT \"+\" 609.8 455\nCREATE #39 RECT 346 480 77 65 #2a2a2a\nCREATE #40 RECT 347 481 75 63 #555555\nCREATE #41 TEXT \"4\" 378.1 519\nCREATE #42 RECT 423 480 77 65 #2a2a2a\nCREATE #43 RECT 424 481 75 63 #555555\nCREATE #44 TEXT \"5\" 455.3 519\nCREATE #45 RECT 500 480 77 65 #2a2a2a\nCREATE #46 RECT 501 481 75 63 #555555\nCREATE #47 TEXT \"6\" 532.6 519\nCREATE #48 RECT 577 480 78 65 #8b3f00\nCREATE #49 RECT 578 481 76 63 #c96a00\nCREATE #50 TEXT \"-\" 609.8 519\nCREATE #51 RECT 346 545 77 64 #2a2a2a\nCREATE #52 RECT 347 546 75 62 #555555\nCREATE #53 TEXT \"7\" 378.1 584\nCREATE #54 RECT 423 545 77 64 #2a2a2a\nCREATE #55 RECT 424 546 75 62 #555555\nCREATE #56 TEXT \"8\" 455.3 584\nCREATE #57 RECT 500 545 77 64 #2a2a2a\nCREATE #58 RECT 501 546 75 62 #555555\nCREATE #59 TEXT \"9\" 532.6 584\nCREATE #60 RECT 577 545 78 64 #8b3f00\nCREATE #61 RECT 578 546 76 62 #c96a00\nCREATE #62 TEXT \"*\" 609.8 584\nCREATE #63 RECT 346 609 77 65 #8b3f00\nCREATE #64 RECT 347 610 75 63 #c96a00\nCREATE #65 TEXT \".\" 378.1 649\nCREATE #66 RECT 423 609 77 65 #2a2a2a\nCREATE #67 RECT 424 610 75 63 #555555\nCREATE #68 TEXT \"0\" 455.3 649\nCREATE #69 RECT 500 609 77 65 #005c00\nCREATE #70 RECT 501 610 75 63 #c96a00\nCREATE #71 TEXT \"=\" 532.6 649\nCREATE #72 RECT 577 609 78 65 #8b3f00\nCREATE #73 RECT 578 610 76 63 #c96a00\nCREATE #74 TEXT \"/\" 609.8 649\nFOCUS #19",
+   "CREATE #75 TEXT \"3\" 348.5 305\nCOLOR #33 #444444",
+   "TEXT #75 \"37\"\nCOLOR #33 #2a2a2a\nCOLOR #51 #444444",
+   "TEXT #75 \"37*\"\nCOLOR #51 #2a2a2a\nCOLOR #60 #b45500",
+   "TEXT #75 \"37*1\"\nCOLOR #27 #444444\nCOLOR #60 #8b3f00",
+   "TEXT #75 \"37*12\"\nCOLOR #27 #2a2a2a\nCOLOR #30 #444444",
+   "TEXT #75 \"444\"\nCOLOR #30 #2a2a2a"
+  ],
+  "cost": 0.0015139899999999998,
+  "end": "done",
+  "warn": [],
+  "sec": 11.900360375
+ },
+ {
+  "task": "calc_div",
+  "mode": "ab",
+  "ok": true,
+  "actions": 7,
+  "badReplies": 0,
+  "inTok": 33155,
+  "outTok": 900,
+  "obsMs": 973.4839580000023,
+  "obsBytes": 4293,
+  "log": [
+   "{\"click\":[384,447]}",
+   "{\"click\":[384,512]}",
+   "Display shows \"14\". Next digit is 4, the \"4\" button again at the same spot.\n\n{\"click\":[384,512]}",
+   "{\"click\":[616,641]}",
+   "{\"click\":[384,447]}",
+   "{\"click\":[461,447]}",
+   "{\"click\":[538,641]}",
+   "The display now shows 12, which is 144 ÷ 12, so the calculation is complete.\n\n{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "CREATE #1 RECT 0 0 1009 767 #111111\nCREATE #2 TEXT \"            ╭────────────────────────────────────────────────────────────────────────────────────────────────╮\" 10.8 32\nCREATE #3 TEXT \"            │    █████████            ████                      ████             █████                       │\" 10.8 47\nCREATE #4 TEXT \"            │   ███░░░░░███          ░░███                     ░░███            ░░███                        │\" 10.8 62\nCREATE #5 TEXT \"            │  ███     ░░░   ██████   ░███   ██████  █████ ████ ░███   ██████   ███████    ██████  ████████  │\" 10.8 77\nCREATE #6 TEXT \"            │ ░███          ░░░░░███  ░███  ███░░███░░███ ░███  ░███  ░░░░░███ ░░░███░    ███░░███░░███░░███ │\" 10.8 92\nCREATE #7 TEXT \"            │ ░███           ███████  ░███ ░███ ░░░  ░███ ░███  ░███   ███████   ░███    ░███ ░███ ░███ ░░░  │\" 10.8 107\nCREATE #8 TEXT \"            │ ░░███     ███ ███░░███  ░███ ░███  ███ ░███ ░███  ░███  ███░░███   ░███ ███░███ ░███ ░███      │\" 10.8 122\nCREATE #9 TEXT \"            │  ░░█████████ ░░████████ █████░░██████  ░░████████ █████░░████████  ░░█████ ░░██████  █████     │\" 10.8 137\nCREATE #10 TEXT \"            │   ░░░░░░░░░   ░░░░░░░░ ░░░░░  ░░░░░░    ░░░░░░░░ ░░░░░  ░░░░░░░░    ░░░░░   ░░░░░░  ░░░░░      │\" 10.8 152\nCREATE #11 TEXT \"            │                                                                                                │\" 10.8 167\nCREATE #12 TEXT \"            │                                                                                                │\" 10.8 182\nCREATE #13 TEXT \"            │                                                                                                │\" 10.8 197\nCREATE #14 TEXT \"            ╰────────────────────────────────────────────────────────────────────────────────────────────────╯               \" 10.8 212\nCREATE #15 RECT 342 250 317 428 #000000\nCREATE #16 RECT 326 234 349 460 #050505\nCREATE #17 RECT 344 252 313 424 #4a4a4a\nCREATE #18 RECT 343 254 315 87 #021f02\nCREATE #19 RECT 346 257 309 81 #021f02\nCREATE #20 RECT 347.5 258.5 306 78 #228b22\nCREATE #21 RECT 346 351 142 64 #7a0000\nCREATE #22 RECT 347 352 140 62 #555555\nCREATE #23 TEXT \"C\" 410.7 390\nCREATE #24 RECT 488 351 167 64 #4a0000\nCREATE #25 RECT 489 352 165 62 #555555\nCREATE #26 TEXT \"Del\" 553.2 390\nCREATE #27 RECT 346 415 77 65 #2a2a2a\nCREATE #28 RECT 347 416 75 63 #555555\nCREATE #29 TEXT \"1\" 378.1 455\nCREATE #30 RECT 423 415 77 65 #2a2a2a\nCREATE #31 RECT 424 416 75 63 #555555\nCREATE #32 TEXT \"2\" 455.3 455\nCREATE #33 RECT 500 415 77 65 #2a2a2a\nCREATE #34 RECT 501 416 75 63 #555555\nCREATE #35 TEXT \"3\" 532.6 455\nCREATE #36 RECT 577 415 78 65 #8b3f00\nCREATE #37 RECT 578 416 76 63 #c96a00\nCREATE #38 TEXT \"+\" 609.8 455\nCREATE #39 RECT 346 480 77 65 #2a2a2a\nCREATE #40 RECT 347 481 75 63 #555555\nCREATE #41 TEXT \"4\" 378.1 519\nCREATE #42 RECT 423 480 77 65 #2a2a2a\nCREATE #43 RECT 424 481 75 63 #555555\nCREATE #44 TEXT \"5\" 455.3 519\nCREATE #45 RECT 500 480 77 65 #2a2a2a\nCREATE #46 RECT 501 481 75 63 #555555\nCREATE #47 TEXT \"6\" 532.6 519\nCREATE #48 RECT 577 480 78 65 #8b3f00\nCREATE #49 RECT 578 481 76 63 #c96a00\nCREATE #50 TEXT \"-\" 609.8 519\nCREATE #51 RECT 346 545 77 64 #2a2a2a\nCREATE #52 RECT 347 546 75 62 #555555\nCREATE #53 TEXT \"7\" 378.1 584\nCREATE #54 RECT 423 545 77 64 #2a2a2a\nCREATE #55 RECT 424 546 75 62 #555555\nCREATE #56 TEXT \"8\" 455.3 584\nCREATE #57 RECT 500 545 77 64 #2a2a2a\nCREATE #58 RECT 501 546 75 62 #555555\nCREATE #59 TEXT \"9\" 532.6 584\nCREATE #60 RECT 577 545 78 64 #8b3f00\nCREATE #61 RECT 578 546 76 62 #c96a00\nCREATE #62 TEXT \"*\" 609.8 584\nCREATE #63 RECT 346 609 77 65 #8b3f00\nCREATE #64 RECT 347 610 75 63 #c96a00\nCREATE #65 TEXT \".\" 378.1 649\nCREATE #66 RECT 423 609 77 65 #2a2a2a\nCREATE #67 RECT 424 610 75 63 #555555\nCREATE #68 TEXT \"0\" 455.3 649\nCREATE #69 RECT 500 609 77 65 #005c00\nCREATE #70 RECT 501 610 75 63 #c96a00\nCREATE #71 TEXT \"=\" 532.6 649\nCREATE #72 RECT 577 609 78 65 #8b3f00\nCREATE #73 RECT 578 610 76 63 #c96a00\nCREATE #74 TEXT \"/\" 609.8 649\nFOCUS #19",
+   "CREATE #75 TEXT \"1\" 348.5 305\nCOLOR #27 #444444",
+   "TEXT #75 \"14\"\nCOLOR #27 #2a2a2a\nCOLOR #39 #444444",
+   "TEXT #75 \"144\"",
+   "TEXT #75 \"144/\"\nCOLOR #39 #2a2a2a\nCOLOR #72 #b45500",
+   "TEXT #75 \"144/1\"\nCOLOR #27 #444444\nCOLOR #72 #8b3f00",
+   "TEXT #75 \"144/12\"\nCOLOR #27 #2a2a2a\nCOLOR #30 #444444",
+   "TEXT #75 \"12\"\nCOLOR #30 #2a2a2a"
+  ],
+  "cost": 0.0016345700000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 14.190389290999999
+ },
+ {
+  "task": "todo_delete",
+  "mode": "ab",
+  "ok": false,
+  "actions": 20,
+  "badReplies": 0,
+  "inTok": 71684,
+  "outTok": 2861,
+  "obsMs": 1970.0680829999942,
+  "obsBytes": 1626,
+  "log": [
+   "{\"click\":[500,183]}",
+   "{\"type\":\"Alpha\"}",
+   "{\"click\":[500,229]}",
+   "{\"click\":[500,183]}",
+   "{\"type\":\"Beta\"}",
+   "{\"click\":[500,229]}",
+   "{\"click\":[720,290]}",
+   "{\"click\":[735,275]}",
+   "{\"click\":[730,262]}",
+   "{\"click\":[742,284]}",
+   "{\"click\":[740,314]}",
+   "{\"click\":[760,290]}",
+   "{\"click\":[745,300]}",
+   "{\"click\":[748,262]}",
+   "{\"click\":[690,300]}",
+   "{\"click\":[225,290]}",
+   "{\"scroll\":200}",
+   "{\"click\":[752,300]}",
+   "{\"click\":[745,320]}",
+   "{\"click\":[738,262]}",
+   "I ran out of actions before finishing. The task is not complete.\n\nWhat's done:\n- \"Alpha\" and \"Beta\" were both added to the list.\n\nWhat's not done:\n- \"Alpha\" is still on the list. I never found a delete control. Clicks on the Alpha row (and its timestamp) only toggled a strikethrough, and clicks at the row's edges, the area just outside it, and a scroll attempt produced no delete.\n- The last click left Alpha struck through, so it is currently marked complete, not removed.\n\nTo finish, a delete button for Alpha probably needs to be found on the row (it may appear only on hover, or sit at a spot I didn't hit). Clicking Alpha's strikethrough again would also return it to its unmarked state."
+  ],
+  "flags": {
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "CREATE #1 RECT 0 0 1000 700 #000000\nCREATE #2 TEXT \"To-Do List\" 402.6 78\nCREATE #3 TEXT \"© 2025 Designed and built by C. Bernard.\" 388.8 641\nCREATE #4 TEXT \"Contact me via \" 405.9 655\nCREATE #5 TEXT \"Email\" 489.3 655\nCREATE #6 TEXT \" / \" 519.3 655\nCREATE #7 TEXT \"Legal notice\" 529.3 655\nCREATE #8 RECT 250 162 500 42 #f4f4f4\nCREATE #9 TEXT \"Add a task...\" 450 188\nCREATE #10 RECT 250 209 500 30 #dddddd\nCREATE #11 TEXT \"Add\" 478.5 229\nMARK #5 underlined\nMARK #7 underlined",
+   "MOVE #10 +2 +2\nMOVE #11 +2 +2\nCREATE #12 RECT 251 163 502 44 #ffffff\nCREATE #13 RECT 252 164 500 42 #005fcc",
+   "REMOVE #9\nCREATE #14 TEXT \"Alpha\" 477 188",
+   "MOVE #10 -2 -2\nMOVE #11 -2 -2\nREMOVE #12\nREMOVE #13\nREMOVE #14\nCREATE #15 TEXT \"Add a task...\" 450 188\nCREATE #16 RECT 250.5 259.5 499 60 #f4f4f4\nCREATE #17 TEXT \"Alpha\" 261 284\nCREATE #18 TEXT \"(12/30/26, 02:39 PM)\" 261 306",
+   "MOVE #10 +2 +2\nMOVE #11 +2 +2\nMOVE #16 +2 +2\nMOVE #17 +2 +2\nMOVE #18 +2 +2\nCREATE #19 RECT 251 163 502 44 #ffffff\nCREATE #20 RECT 252 164 500 42 #005fcc",
+   "REMOVE #15\nCREATE #21 TEXT \"Beta\" 481.5 188",
+   "MOVE #10 -2 -2\nMOVE #11 -2 -2\nMOVE #16 -2 -2\nMOVE #17 -2 -2\nMOVE #18 -2 -2\nREMOVE #19\nREMOVE #20\nREMOVE #21\nCREATE #22 TEXT \"Add a task...\" 450 188\nCREATE #23 RECT 250.5 325.5 499 60 #f4f4f4\nCREATE #24 TEXT \"Beta\" 261 350\nCREATE #25 TEXT \"(12/30/26, 02:39 PM)\" 261 372",
+   "MARK #17 struck\nMARK #18 struck",
+   "MARK #17 none\nMARK #18 none",
+   "MARK #17 struck\nMARK #18 struck",
+   "MARK #17 none\nMARK #18 none",
+   "MARK #17 struck\nMARK #18 struck",
+   "(no change)",
+   "MARK #17 none\nMARK #18 none",
+   "MARK #17 struck\nMARK #18 struck",
+   "MARK #17 none\nMARK #18 none",
+   "(no change)",
+   "(no change)",
+   "(no change)",
+   "(no change)",
+   "MARK #17 struck\nMARK #18 struck"
+  ],
+  "cost": 0.003158310000000001,
+  "end": "limit",
+  "warn": [],
+  "sec": 37.899037875000005
+ }
+]

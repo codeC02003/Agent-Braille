@@ -1,0 +1,34 @@
+<!doctype html><meta charset=utf-8><title>App</title><style>body{margin:0;font:15px Arial;background:#fff;color:#222}
+body>*,.p>*{position:absolute}button{font:14px Arial;height:32px;padding:0 14px;white-space:nowrap}input{font:14px Arial;width:220px;height:30px;box-sizing:border-box}h1{font-size:22px;margin:0}
+.c{width:20px;height:20px;border:1px solid #666;background:#fff;box-sizing:border-box}.c[aria-checked=true]{background:#2266cc}</style><body><script>
+const Q=new URLSearchParams(location.search),task=Q.get('task'),v=+Q.get('v');let s=v*104729+task.length*31+7;
+const R=()=>(s=(s*16807)%2147483647)/2147483647,sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};R();
+const ox=Math.floor(R()*80),oy=Math.floor(R()*40);window.state={};let root=document.body;
+const el=(t,x,y,txt,f)=>{const e=document.createElement(t);e.style.left=x+ox+'px';e.style.top=y+oy+'px';if(txt)e.textContent=txt;if(f)e.onclick=f;root.append(e);return e};
+const inp=(l,x,y,type)=>{const a=el('div',x,y+6,l),e=el('input',x+140,y);e.type=type||'text';e.setAttribute('aria-label',l);return e};
+const chk=(l,x,y,on,f,role='checkbox')=>{const e=el('div',x,y);e.className='c';e.setAttribute('role',role);e.tabIndex=0;e.setAttribute('aria-label',l);e.setAttribute('aria-checked',on);el('div',x+30,y+1,l);
+ e.onclick=()=>{e.setAttribute('aria-checked',role=='radio'?true:e.getAttribute('aria-checked')!='true');f(e.getAttribute('aria-checked')=='true',e)};return e};
+const clear=()=>{document.body.replaceChildren()};
+({login(){const u=['mira','jonas','priya'][v],p='test-'+u+'-7';window.goal=`Log in with username "${u}" and password "${p}".`;
+  el('h1',40,20,'Welcome back');const ys=sh([80,130]);const a=inp('Username',40,ys[0]),b=inp('Password',40,ys[1],'password');const xs=sh([40,180]);
+  el('button',xs[0],190,'Sign in',()=>{if(a.value==u&&b.value==p){state.ok=1;clear();el('h1',40,20,'Hello, '+u)}else{el('div',40,240,'Wrong username or password')}});
+  el('button',xs[1],190,'Register',()=>{state.bad=1;clear();el('h1',40,20,'Create a new account')})},
+search(){const k=['lamp','chair','mug'][v];window.goal=`Search for "${k}", then open the cheapest ${k} in the results with its View button.`;
+  el('h1',40,20,'Shop');const q=inp('Search products',40,70);let rows=[];
+  el('button',420,69,'Search',()=>{rows.forEach(e=>e.remove());rows=[];state.q=q.value;
+   if(q.value.trim().toLowerCase()!=k){rows.push(el('div',40,130,'No results'));return}
+   const P=sh([18,24,31,45,52]);sh(['Oak','Sky','Nova','Pine','Luna']).forEach((n,i)=>{const y=130+i*50;rows.push(el('div',40,y+7,n+' '+k),el('div',220,y+7,'$'+P[i]+'.00'),el('button',340,y,'View',()=>{state.ok=P[i]==18?1:0;clear();el('h1',40,20,n+' '+k);el('div',40,70,'Product details')}))})})},
+form(){const n=['Ana Cole','Ben Ortiz','Kai Lund'][v],c=['Oslo','Lima','Cairo'][v],pl=['Basic','Pro','Team'][(v+1)%3];window.goal=`Submit the form with full name "${n}", city "${c}", plan "${pl}", and the terms accepted.`;
+  el('h1',40,20,'Registration');const ys=sh([70,115]);const a=inp('Full name',40,ys[0]),b=inp('City',40,ys[1]);let plan='',ok=false;el('div',40,170,'Plan');const rs=[];
+  sh(['Basic','Pro','Team']).forEach((x,i)=>rs.push(chk(x,120+i*110,169,false,(o,e)=>{plan=x;rs.forEach(r=>r!==e&&r.setAttribute('aria-checked',false))},'radio')));
+  const extra=()=>chk('Send me offers',40,sy[1],false,o=>state.offers=o),sy=sh([215,255]);chk('I accept the terms',40,sy[0],false,o=>ok=o);extra();
+  el('button',40,300,'Submit',()=>{if(!a.value||!b.value||!plan||!ok){el('div',160,307,'Please complete all required fields');return}state.ok=a.value==n&&b.value==c&&plan==pl&&!state.offers?1:0;clear();el('h1',40,20,'Thank you')})},
+cart(){const N=['Blue mug','Red hat','Green pen','Gray sock'];const L=sh([...N]),t=N[v],r=N[(v+1)%4],want=3+v%2;window.goal=`In the cart, set the quantity of ${t} to ${want} and remove ${r}. Then click Checkout.`;
+  const qty={};el('h1',40,20,'Your cart');L.forEach((n,i)=>{const y=75+i*50;qty[n]=1;const es=[el('div',40,y+7,n)];es.push(el('button',200,y,'-',()=>{qty[n]=Math.max(1,qty[n]-1);d.textContent=qty[n]}));const d=el('div',255,y+7,'1');es.push(d,el('button',285,y,'+',()=>{qty[n]++;d.textContent=qty[n]}),el('button',350,y,'Remove',()=>{delete qty[n];es.forEach(e=>e.remove())}))});
+  el('button',40,290,'Checkout',()=>{state.ok=JSON.stringify(Object.entries(qty).sort())==JSON.stringify(L.filter(n=>n!=r).map(n=>[n,n==t?want:1]).sort())?1:0;clear();el('h1',40,20,'Order placed')})},
+settings(){const T={Privacy:['Share usage data','Public profile'],Notifications:['Weekly email','Push alerts'],Display:['Compact mode','Large text']};const tab=Object.keys(T)[v],o=T[tab][v%2];const S={};Object.values(T).flat().forEach((x,i)=>S[x]=i%2==0);const from=S[o],init={...S};
+  window.goal=`In Settings, open the ${tab} section, turn ${from?'off':'on'} "${o}", and save the changes.`;
+  const draw=t=>{clear();el('h1',40,20,'Settings');let x=40;['General',...Object.keys(T)].forEach(k=>{el('button',x,65,k,()=>draw(k));x+=130});el('div',40,120,t+' settings');
+   (T[t]||[]).forEach((k,i)=>chk(k,40,160+i*40,S[k],q=>S[k]=q));el('button',40,260,'Save changes',()=>{init[o]=!from;state.ok=Object.keys(S).every(k=>S[k]==init[k])?1:0;el('div',190,267,'Saved')})};draw('General')}
+})[task]();
+</script>

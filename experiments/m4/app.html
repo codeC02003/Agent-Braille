@@ -1,0 +1,43 @@
+<!doctype html><meta charset=utf-8><title>App</title><style>body{margin:0;background:#fff;overflow:hidden}
+.w{position:absolute;box-sizing:border-box;margin:0;padding:0;font:14px Arial;color:#222;white-space:pre;border-radius:0;text-align:left}
+.btn{background:#efefef;border:1px solid #767676;padding-left:13px;line-height:30px}.inp{background:#fff;border:1px solid #767676;padding-left:5px;line-height:28px}
+.inp:focus,.foc{outline:2px solid #005fcc;outline-offset:1px}.box{background:#fff;border:1px solid #666}.on{background:#2266cc}canvas{display:block}</style><body><script>
+// One scene, three renderers with the same look: html (accessible), custom (plain divs), canvas.
+const Q=new URLSearchParams(location.search),ui=Q.get('ui'),task=Q.get('task'),v=+Q.get('v');let sd=v*15485863%99991+task.length*977+13;
+const R=()=>(sd=(sd*16807)%2147483647)/2147483647,sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};R();R();
+const ox=Math.floor(R()*80),oy=Math.floor(R()*40);window.state={};const val={};let foc=null,W=[],view;
+const T=(t,x,y)=>W.push({id:'t'+x+','+y,k:'text',x,y,w:300,h:20,t}),B=(t,x,y,w,act)=>W.push({id:'b'+x+','+y,k:'btn',x,y,w,h:32,t,act}),
+I=(l,x,y,pw)=>{T(l,x,y+6);W.push({id:'i'+l,k:'inp',x:x+140,y,w:220,h:30,l,pw})},
+C=(l,x,y,on,act,role='checkbox')=>{W.push({id:'c'+l,k:'chk',x,y,w:20,h:20,l,on,act,role});T(l,x+30,y+1)};
+const g=(l)=>val['i'+l]||'';
+const make={login(){const u=['mira','jonas','priya'][v],p='test-'+u+'-7',ys=sh([80,130]),xs=sh([40,180]);let m='';window.goal=`Log in with username "${u}" and password "${p}".`;
+ return()=>{if(m[0]=='H'||m[0]=='C')return T(m,40,20);T('Welcome back',40,20);I('Username',40,ys[0]);I('Password',40,ys[1],1);B('Sign in',xs[0],190,80,()=>{if(g('Username')==u&&g('Password')==p){state.ok=1;m='Hello, '+u}else m='Wrong username or password'});B('Register',xs[1],190,90,()=>m='Create a new account');if(m)T(m,40,240)}},
+search(){const k=['lamp','chair','mug'][v],P=sh([18,24,31,45,52]),N=sh(['Oak','Sky','Nova','Pine','Luna']);let q=null,o=null;window.goal=`Search for "${k}", then open the cheapest ${k} in the results with its View button.`;
+ return()=>{if(o!==null){T(N[o]+' '+k,40,20);return T('Product details',40,70)}T('Shop',40,20);I('Search products',40,70);B('Search',420,69,80,()=>q=g('Search products').trim().toLowerCase());if(q===null)return;if(q!=k)return T('No results',40,130);
+  N.forEach((n,i)=>{const y=130+i*50;T(n+' '+k,40,y+7);T('$'+P[i]+'.00',220,y+7);B('View',340,y,70,()=>{o=i;state.ok=P[i]==18?1:0})})}},
+form(){const n=['Ana Cole','Ben Ortiz','Kai Lund'][v],c=['Oslo','Lima','Cairo'][v],pl=['Basic','Pro','Team'][(v+1)%3],ys=sh([70,115]),L=sh(['Basic','Pro','Team']),sy=sh([215,255]);let plan='',ok=false,off=false,m='';window.goal=`Submit the form with full name "${n}", city "${c}", plan "${pl}", and the terms accepted.`;
+ return()=>{if(m=='Thank you')return T(m,40,20);T('Registration',40,20);I('Full name',40,ys[0]);I('City',40,ys[1]);T('Plan',40,170);L.forEach((x,i)=>C(x,120+i*110,169,plan==x,()=>plan=x,'radio'));C('I accept the terms',40,sy[0],ok,()=>ok=!ok);C('Send me offers',40,sy[1],off,()=>off=!off);
+  B('Submit',40,300,80,()=>{if(!g('Full name')||!g('City')||!plan||!ok)return m='Please complete all required fields';state.ok=g('Full name')==n&&g('City')==c&&plan==pl&&!off?1:0;m='Thank you'});if(m)T(m,160,307)}},
+cart(){const N=['Blue mug','Red hat','Green pen','Gray sock'],L=sh([...N]),t=N[v],r=N[(v+1)%4],want=3+v%2,q={};L.forEach(n=>q[n]=1);let d=0;window.goal=`In the cart, set the quantity of ${t} to ${want} and remove ${r}. Then click Checkout.`;
+ return()=>{if(d)return T('Order placed',40,20);T('Your cart',40,20);L.forEach((n,i)=>{if(!q[n])return;const y=75+i*50;T(n,40,y+7);B('-',200,y,34,()=>q[n]=Math.max(1,q[n]-1));T(''+q[n],255,y+7);B('+',285,y,36,()=>q[n]++);B('Remove',350,y,84,()=>q[n]=0)});
+  B('Checkout',40,290,95,()=>{d=1;state.ok=L.every(n=>q[n]==(n==r?0:n==t?want:1))?1:0})}},
+settings(){const G={Privacy:['Share usage data','Public profile'],Notifications:['Weekly email','Push alerts'],Display:['Compact mode','Large text']},tab=Object.keys(G)[v],o=G[tab][v%2],S={};Object.values(G).flat().forEach((x,i)=>S[x]=i%2==0);const want={...S,[o]:!S[o]};let c='General',sv='';window.goal=`In Settings, open the ${tab} section, turn ${S[o]?'off':'on'} "${o}", and save the changes.`;
+ return()=>{T('Settings',40,20);['General',...Object.keys(G)].forEach((k,i)=>B(k,40+i*130,65,110,()=>{c=k;sv=''}));T(c+' settings',40,120);(G[c]||[]).forEach((k,i)=>C(k,40,160+i*40,S[k],()=>S[k]=!S[k]));B('Save changes',40,260,120,()=>{state.ok=Object.keys(S).every(k=>S[k]==want[k])?1:0;sv='Saved'});if(sv)T(sv,190,267)}}};
+view=make[task]();const show=w=>w.pw?'•'.repeat((val[w.id]||'').length):val[w.id]||'';
+const els=new Map();let cv,cx;
+function render(){W=[];view();W.forEach(w=>{w.x+=ox;w.y+=oy});if(!W.some(w=>w.id==foc))foc=null;const f=W.find(w=>w.id==foc);window.focusBox=f?[f.x,f.y,f.w,f.h]:null;
+ if(ui=='canvas'){cx.clearRect(0,0,1000,557);cx.font='14px Arial';for(const w of W){const tx=(s,x,y)=>{cx.fillStyle='#222222';cx.fillText(s,x,y)};if(w.k=='text'){tx(w.t,w.x,w.y+13);continue}
+   cx.fillStyle=w.k=='btn'?'#efefef':w.on?'#2266cc':'#ffffff';cx.fillRect(w.x,w.y,w.w,w.h);cx.lineWidth=1;cx.strokeStyle=w.k=='chk'?'#666666':'#767676';cx.strokeRect(w.x+.5,w.y+.5,w.w-1,w.h-1);
+   if(w.k=='btn')tx(w.t,w.x+14,w.y+21);if(w.k=='inp'){if(show(w))tx(show(w),w.x+6,w.y+20);if(w.id==foc){cx.lineWidth=2;cx.strokeStyle='#005fcc';cx.strokeRect(w.x-2,w.y-2,w.w+4,w.h+4)}}}return}
+ const seen=new Set();for(const w of W){let e=els.get(w.id);seen.add(w.id);if(!e){const h=ui=='html';e=document.createElement(h&&w.k=='btn'?'button':h&&w.k=='inp'?'input':'div');els.set(w.id,e);document.body.append(e);
+   Object.assign(e.style,{left:w.x+'px',top:w.y+'px',height:w.h+'px'});if(w.k!='text')e.style.width=w.w+'px';if(w.k=='text')e.style.lineHeight='16px';
+   if(h&&w.k=='inp'){e.type=w.pw?'password':'text';e.setAttribute('aria-label',w.l);e.oninput=()=>val[w.id]=e.value;e.onfocus=()=>{foc=w.id;window.focusBox=[w.x,w.y,w.w,w.h]};e.onblur=()=>{foc=null;window.focusBox=null}}
+   else if(w.k!='text')e.onclick=()=>hit(w.id);if(h&&w.k=='chk'){e.setAttribute('role',w.role);e.setAttribute('aria-label',w.l);e.tabIndex=0}}
+  e.className='w '+(w.k=='chk'?'box'+(w.on?' on':''):w.k)+(ui=='custom'&&w.id==foc?' foc':'');if(ui=='html'&&w.k=='chk')e.setAttribute('aria-checked',!!w.on);
+  if(w.k=='text'||w.k=='btn'){if(e.textContent!=w.t)e.textContent=w.t}else if(w.k=='inp'&&ui=='custom')e.textContent=show(w)}
+ for(const [i,e] of els)if(!seen.has(i)){els.delete(i);e.remove()}}
+function hit(id){const w=W.find(w=>w.id==id);foc=w&&w.k=='inp'?id:null;if(w&&w.act)w.act();render()}
+if(ui=='canvas'){cv=document.createElement('canvas');cv.width=1000;cv.height=557;document.body.append(cv);cx=cv.getContext('2d');cv.onclick=e=>{const w=W.find(w=>w.k!='text'&&e.offsetX>=w.x&&e.offsetX<w.x+w.w&&e.offsetY>=w.y&&e.offsetY<w.y+w.h);hit(w&&w.id)}}
+if(ui=='custom')document.addEventListener('click',e=>{if(!e.target.classList.contains('inp')&&foc){foc=null;render()}});
+if(ui!='html')document.addEventListener('keydown',e=>{if(!foc)return;if(e.key=='Backspace')val[foc]=(val[foc]||'').slice(0,-1);else if(e.key.length==1)val[foc]=(val[foc]||'')+e.key;render()});
+render();</script>

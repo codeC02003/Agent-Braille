@@ -1,0 +1,1046 @@
+[
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8167,
+  "outTok": 85,
+  "obsMs": 109.24845900000014,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[81,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00082486,
+  "end": "done",
+  "warn": [],
+  "sec": 4.4467625
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8061,
+  "outTok": 35,
+  "obsMs": 89.99633300000005,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0007893,
+  "end": "done",
+  "warn": [],
+  "sec": 5.140494833
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14817,
+  "outTok": 235,
+  "obsMs": 699.249791,
+  "obsBytes": 6838,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[140,172]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125-132,134-141,143-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 277,173 22x19\n123 box 770,173 22x19\n223 box 20,58 104x28\nmove 120,124 +33,+0\nmove 133,142 -2,-27\n+257 \". THE SUBSCRIPTION FE\" 299,188\n+258 \". THE SUBSCRIPTION FE\" 792,188\n+259 box 415,613 169x32 f0f6fc \"Applied upper (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"CORPORATE AGREEMENT V1.\"\n120=\"21\"\n122=\"CORPORATE AGREEMENT V1.\"\n124=\"31\"\n223 border 388bfd"
+  ],
+  "cost": 0.00128822,
+  "end": "done",
+  "warn": [],
+  "sec": 6.018775041
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 6283,
+  "outTok": 647,
+  "obsMs": 440.65195799999924,
+  "obsBytes": 1973,
+  "log": [
+   "{\"click\":[34,294]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=51\n+43 \"Alpha\" 188,274\n+44 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+46 box 622,262 8x14 2e8b57\n+47 box 714,262 157x14 000\n+48 box 714,262 4x14 161a26\n+49 \"0%\" 912,272\n+50 \"↓\" 42,273\n+52 \"YYYY-MM-DD\" 371,272\n+53 box 634,262 6x14 - border 2e8b57\n+54 box 644,262 8x14 - border 2e8b57\n+55 box 692,262 12x14 - border 6c7288\n+56 box 947,264 9x9 6c7288"
+  ],
+  "cost": 0.00093046,
+  "end": "done",
+  "warn": [],
+  "sec": 8.322911125000001
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24755,
+  "outTok": 96,
+  "obsMs": 206.26300000000128,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[74,268]}",
+   "The task input is visible under Beta, so I'll click it to focus before typing.\n\n{\"click\":[500,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0015339099999999999,
+  "end": "done",
+  "warn": [],
+  "sec": 8.664650208000001
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8185,
+  "outTok": 94,
+  "obsMs": 111.0097909999995,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[73,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00083125,
+  "end": "done",
+  "warn": [],
+  "sec": 3.7525301670000006
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14894,
+  "outTok": 359,
+  "obsMs": 694.4864999999991,
+  "obsBytes": 6947,
+  "log": [
+   "{\"click\":[72,72]}",
+   "The menu is open and has a \"To lowercase\" option with \"Both\" applying to both panes. I'll click the \"Both\" button beside it.\n\n{\"click\":[218,142]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125,127,129,131,132,134,136,138-141,143-152,154-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 241,173 21x19\n123 box 734,173 22x19\n130 box 426,173 34x19\n153 box 920,173 33x19\n223 box 20,58 104x28\nmove 120,124 -3,+0\nmove 126,135 +180,-27\nmove 128,137 +170,-27\nmove 133,142 +3,-27\n+257 box 417,613 166x32 f0f6fc \"Applied lower (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"corporate agreement v1.\"\n120=\"21\"\n122=\"corporate agreement v1.\"\n124=\"31\"\n126=\". the subscription fee is $\"\n135=\". the subscription fee is $\"\n223 border 388bfd"
+  ],
+  "cost": 0.0013646700000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 5.376913167
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8338,
+  "outTok": 199,
+  "obsMs": 503.84487400000216,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[319,376]}",
+   "The window moved, and the pawn on e2 is selected with e4 highlighted as a legal target. I'll click e4 at its new position.\n\n{\"click\":[322,296]}",
+   "The pawn has moved from e2 to e4, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00090295,
+  "end": "done",
+  "warn": [],
+  "sec": 4.334206791000001
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 7,
+  "badReplies": 0,
+  "inTok": 22555,
+  "outTok": 949,
+  "obsMs": 960.8116249999998,
+  "obsBytes": 2768,
+  "log": [
+   "{\"click\":[120,294]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[188,274]}",
+   "{\"click\":[200,312]}",
+   "{\"click\":[70,272]}",
+   "{\"click\":[200,326]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=51\n+43 \"Beta\" 188,274\n+44 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+46 box 622,262 8x14 2e8b57\n+47 box 714,262 157x14 000\n+48 box 714,262 4x14 161a26\n+49 \"0%\" 912,272\n+50 \"↓\" 42,273\n+52 \"YYYY-MM-DD\" 371,272\n+53 box 634,262 6x14 - border 2e8b57\n+54 box 644,262 8x14 - border 2e8b57\n+55 box 692,262 12x14 - border 6c7288\n+56 box 947,264 9x9 6c7288",
+   "+57 box 188,281 123x1 2e5bd8\n10 color d6dae4",
+   "gone 44,45,56,57",
+   "gone 21\n1 box 0,0 1000x885\n40 box 20,243 960x107\nmove 2,14-20 +0,+56\nmove 10-13,24 +0,+55\nmove 41 +2,-8\n+58 box 23,294 956x1 d6dae4\n+59 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+61 box 71,334 894x1 d6dae4\n+62 \"Add a task, press Enter\" 71,326\n+63 box 947,264 9x9 6c7288\n41 color 161a26",
+   "61 color 2e5bd8",
+   "gone 18-20\n1 box 0,0 1000x923\n40 box 20,243 960x146\n46 box 622,312 8x12\n53 box 634,312 6x12\n54 box 644,312 8x12\n55 box 692,312 12x12\nmove 2,14-16,62 +0,+38\nmove 10-13,17,24,61 +0,+39\nmove 47,48 +0,+49\n+64 box 622,262 8x14 2e8b57\n+65 box 691,262 180x14 dfe3ec\n+66 box 99,329 212x1 d6dae4\n+67 \"Research\" 99,323\n+68 box 320,310 38x16 - border d6dae4 \"NOTE\"\n+70 \"0%\" 912,321\n+71 \"↓\" 76,322\n+72 \"YYYY-MM-DD\" 371,321\n+73 box 947,314 9x9 6c7288"
+  ],
+  "cost": 0.00143166,
+  "end": "done",
+  "warn": [],
+  "sec": 14.545223917000001
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 20941,
+  "outTok": 480,
+  "obsMs": 1232.3839999999982,
+  "obsBytes": 12481,
+  "log": [
+   "{\"click\":[322,388]}",
+   "{\"click\":[322,298]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "+2 box 0,0 1000x700 000\n+3 box 16,120 72x79 c4beb4\n+4 box 16,120 72x2 ddd9d0\n+5 box 16,197 72x2 6a6560\n+6 box 20,124 64x56 c4beb4\n+7 box 18,182 68x15 a8a8a8 \"readme.txt\"=9\n+8 box 18,182 68x1 6a6560\n+10 box 16,16 72x79 c4beb4\n+11 box 16,16 72x2 ddd9d0\n+12 box 16,93 72x2 6a6560\n+13 box 20,20 64x56 c4beb4\n+14 box 32,30 40x26 001a06\n+15 box 33,31 38x24 002a0a\n+16 box 33,50 38x1 003010\n+17 box 48,45 5x3 0ff\n+18 box 48,58 8x5 555\n+19 box 30,28 2x30 555\n+20 box 18,78 68x15 a8a8a8 \"Terminal\"=22\n+21 box 18,78 68x1 6a6560\n+23 box 79,39 442x482 000\n+24 box 80,40 440x480 bab6b0\n+25 box 85,45 430x470 - border 1a1714\n+26 box 80,43 440x2 744529\n+27 box 80,518 440x2 744529\n+28 box 518,40 2x480 744529\n+29 box 83,40 2x480 744529\n+30 box 85,45 430x22 c87848\n+31 box 85,65 430x2 000\n+32 box 85,45 430x2 fff\n+33 box 85,47 22x18 c87848\n+34 box 85,47 22x2 e8a870\n+35 box 85,63 22x2 7a4820\n+36 box 92,55 8x2 2a1800\n+37 box 107,47 364x18 c87848\n+38 box 109,46 360x19 - border fff\n+39 box 469,47 2x18 000\n+40 box 107,47 2x18 fff\n+41 \"Chess\" 272,61\n+42 \"Chess\" 271,60\n+43 box 471,47 22x18 c87848 \"□\"=46\n+44 box 471,47 22x2 e8a870\n+45 box 471,63 22x2 7a4820\n+47 box 493,47 22x18 c87848 \"✕\"=50\n+48 box 493,47 22x2 e8a870\n+49 box 493,63 22x2 7a4820\n+51 box 85,86 430x429 b8b4ac\n+52 box 118,94 364x2 6a6560\n+53 box 118,456 364x2 ddd9d0\n+54 \"white to move\" 257,474\n+55 box 510,510 10x10 000\n+56 box 85,67 430x19 5aacb4 \"Game\"=59\n+57 box 85,67 430x1 ddd9d0\n+58 box 85,85 430x1 6a6560\n+60 box 122,618 756x76 a8a8a8\n+61 box 122,618 756x2 d0d0d0\n+62 box 122,692 756x2 686868\n+63 box 124,620 20x2 d0d0d0\n+64 box 124,690 20x2 686868\n+65 box 126,623 16x16 a8a8a8\n+66 box 126,637 16x1 686868\n+67 box 128,623 14x13 a8a8a8 \"−\" underlined\n+69 box 126,638 16x52 000\n+70 box 144,620 242x72 a8a8a8\n+71 box 144,620 242x2 d0d0d0\n+72 box 144,690 242x2 686868\n+73 box 146,623 238x16 a8a8a8\n+74 box 146,637 238x1 686868\n+75 box 192,625 2x11 686868\n+76 box 240,625 0x11 686868\n+77 box 286,625 2x11 686868\n+78 box 334,625 0x11 686868\n+79 box 146,638 238x52 c4beb4\n+80 box 386,620 228x72 a8a8a8\n+81 box 386,620 228x2 d0d0d0\n+82 box 386,690 228x2 686868\n+83 box 420,624 160x65 b8b4ac\n+84 box 420,624 160x2 6a6560\n+85 box 420,687 160x2 ddd9d0\n+86 box 424,629 74x26 7a8fa0\n+87 box 424,629 74x2 6a6560\n+88 box 424,653 74x2 ddd9d0\n+89 \"One\" 432,647\n+90 \"One\" 434,645\n+91 \"One\" 432,645\n+92 \"One\" 434,647\n+93 \"One\" 432,646\n+94 box 502,629 74x26 c0b898\n+95 box 502,629 74x2 ddd9d0\n+96 box 502,653 74x2 6a6560\n+97 \"Two\" 508,647\n+98 \"Two\" 510,645\n+99 \"Two\" 508,645\n+100 \"Two\" 510,647\n+101 \"Two\" 510,646\n+102 box 424,658 74x26 3a9090\n+103 box 424,658 74x2 ddd9d0\n+104 box 424,682 74x2 6a6560\n+105 \"Three\" 432,676\n+106 \"Three\" 434,674\n+107 \"Three\" 432,674\n+108 \"Three\" 434,676\n+109 \"Three\" 432,675\n+110 box 502,658 74x26 b88890\n+111 box 502,658 74x2 ddd9d0\n+112 box 502,682 74x2 6a6560\n+113 \"Four\" 508,676\n+114 \"Four\" 510,674\n+115 \"Four\" 508,674\n+116 \"Four\" 510,676\n+117 \"Four\" 510,675\n+118 box 584,635 22x8 b8b4ac\n+119 box 584,655 22x22 b8b4ac \"EXIT\"=122\n+120 box 584,655 22x1 ddd9d0\n+121 box 584,676 22x1 6a6560\n+123 box 614,620 242x72 a8a8a8\n+124 box 614,620 242x2 d0d0d0\n+125 box 614,690 242x2 686868\n+126 box 616,623 238x16 a8a8a8\n+127 box 616,637 238x1 686868\n+128 box 662,625 0x11 686868\n+129 box 708,625 2x11 686868\n+130 box 756,625 0x11 686868\n+131 box 802,625 2x11 686868\n+132 box 616,638 238x52 c4beb4\n+133 box 856,620 20x2 d0d0d0\n+134 box 856,690 20x2 686868\n+135 box 858,623 16x16 a8a8a8\n+136 box 858,637 16x1 686868\n+137 box 860,623 12x13 a8a8a8 \"+\" underlined\n+139 box 858,638 16x52 000\n+140 box 150,642 44x44 c4beb4\n+141 box 196,642 44x44 c4beb4\n+142 \"DEC\" 208,658\n+143 \"30\" 210,676\n+144 box 244,642 44x44 c4beb4\n+145 box 253,654 2x22 d4b040\n+146 box 255,665 21x1 e8c040\n+147 box 290,642 44x44 c4beb4\n+148 box 300,652 25x24 c8a870\n+149 box 312,664 7x6 3a2a1a\n+150 \"♔\" 303,675\n+151 \"♚\" 315,663\n+152 box 338,642 44x44 c4beb4\n+153 box 368,650 2x14 888\n+154 box 394,631 22x22 c4beb4\n+155 box 586,637 18x4 e8e060\n+156 box 588,638 16x2 000\n+157 box 618,642 44x44 c4beb4\n+158 box 628,659 4x14 bbb\n+159 box 666,642 44x44 c4beb4\n+160 \"T\" 688,678\n+161 \"t\" 694,678\n+162 box 712,642 44x44 c4beb4\n+163 box 722,668 26x3 c0a868\n+164 box 760,642 44x44 c4beb4\n+165 box 768,651 4x26 7090b0\n+166 box 806,642 44x44 c4beb4\n+167 box 820,660 4x17 c8c8c8\n+168 box 820,660 18x3 ccc\n+169 \"♜\" 133,120\n+170 \"♜\" 132,118\n+171 \"♞\" 178,120\n+172 \"♞\" 177,118\n+173 \"♝\" 223,120\n+174 \"♝\" 222,118\n+175 \"♛\" 268,120\n+176 \"♛\" 267,118\n+177 \"♚\" 313,120\n+178 \"♚\" 312,118\n+179 \"♝\" 358,120\n+180 \"♝\" 357,118\n+181 \"♞\" 403,120\n+182 \"♞\" 402,118\n+183 \"♜\" 448,120\n+184 \"♜\" 447,118\n+185 \"♟\" 133,164\n+186 \"♟\" 132,164\n+187 \"♟\" 178,164\n+188 \"♟\" 177,164\n+189 \"♟\" 223,164\n+190 \"♟\" 222,164\n+191 \"♟\" 268,164\n+192 \"♟\" 267,164\n+193 \"♟\" 313,164\n+194 \"♟\" 312,164\n+195 \"♟\" 358,164\n+196 \"♟\" 357,164\n+197 \"♟\" 403,164\n+198 \"♟\" 402,164\n+199 \"♟\" 448,164\n+200 \"♟\" 447,164\n+201 \"♙\" 133,390\n+202 \"♙\" 132,388\n+203 \"♙\" 178,390\n+204 \"♙\" 177,388\n+205 \"♙\" 223,390\n+206 \"♙\" 222,388\n+207 \"♙\" 268,390\n+208 \"♙\" 267,388\n+209 \"♙\" 313,390\n+210 \"♙\" 312,388\n+211 \"♙\" 358,390\n+212 \"♙\" 357,388\n+213 \"♙\" 403,390\n+214 \"♙\" 402,388\n+215 \"♙\" 448,390\n+216 \"♙\" 447,388\n+217 \"♖\" 133,434\n+218 \"♖\" 132,434\n+219 \"♘\" 178,434\n+220 \"♘\" 177,434\n+221 \"♗\" 223,434\n+222 \"♗\" 222,434\n+223 \"♕\" 268,434\n+224 \"♕\" 267,434\n+225 \"♔\" 313,434\n+226 \"♔\" 312,434\n+227 \"♗\" 358,434\n+228 \"♗\" 357,434\n+229 \"♘\" 403,434\n+230 \"♘\" 402,434\n+231 \"♖\" 448,434\n+232 \"♖\" 447,434\n+233 \"a\" 140,453\n+234 \"8\" 120,118\n+235 \"b\" 185,453\n+236 \"7\" 120,164\n+237 \"c\" 230,453\n+238 \"6\" 120,208\n+239 \"d\" 275,453\n+240 \"5\" 120,254\n+241 \"e\" 320,453\n+242 \"4\" 120,298\n+243 \"f\" 366,453\n+244 \"3\" 120,344\n+245 \"g\" 410,453\n+246 \"2\" 120,388\n+247 \"h\" 455,453\n+248 \"1\" 120,434\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "gone 2-9,11-39,41,42,44-67,69-88,94-96,102-104,110-112,118-121,123-137,139-141,144-149,152-159,162-168\n10 box 27,24 44x44\n40 box 130,36 2x22\n43 box 462,37 22x22\nmove 68,93,97-100,109,113-116,122,138,142,151 -122,-618 uncertain\nmove 89-92,101,105-108,117,143,150,160,161 -123,-618 uncertain\n+249 box 0,0 755x76 a8a8a8\n+250 box 0,0 755x2 d0d0d0\n+251 box 0,74 755x2 686868\n+252 box 2,2 20x2 d0d0d0\n+253 box 2,72 20x2 686868\n+254 box 4,5 16x16 a8a8a8\n+255 box 4,19 16x1 686868\n+256 box 6,5 13x13 a8a8a8\n+257 box 4,20 16x52 000\n+258 box 22,2 242x72 a8a8a8\n+259 box 22,2 242x2 d0d0d0\n+260 box 22,72 242x2 686868\n+261 box 24,5 238x16 a8a8a8\n+262 box 24,19 238x1 686868\n+263 box 70,7 1x11 686868\n+264 box 117,7 1x11 686868\n+265 box 164,7 1x11 686868\n+266 box 211,7 1x11 686868\n+267 box 24,20 238x52 c4beb4\n+268 box 264,2 227x72 a8a8a8\n+269 box 264,2 227x2 d0d0d0\n+270 box 264,72 227x2 686868\n+271 box 297,6 161x65 b8b4ac\n+272 box 297,6 161x2 6a6560\n+273 box 297,69 161x2 ddd9d0\n+274 box 302,11 74x26 7a8fa0\n+275 box 302,11 74x2 6a6560\n+276 box 302,35 74x2 ddd9d0\n+277 box 379,11 74x26 c0b898\n+278 box 379,11 74x2 ddd9d0\n+279 box 379,35 74x2 6a6560\n+280 box 302,40 74x26 3a9090\n+281 box 302,40 74x2 ddd9d0\n+282 box 302,64 74x2 6a6560\n+283 box 379,40 74x26 b88890\n+284 box 379,40 74x2 ddd9d0\n+285 box 379,64 74x2 6a6560\n+286 box 462,17 22x8 b8b4ac\n+287 box 462,37 22x1 ddd9d0\n+288 box 462,58 22x1 6a6560\n+289 box 491,2 242x72 a8a8a8\n+290 box 491,2 242x2 d0d0d0\n+291 box 491,72 242x2 686868\n+292 box 493,5 238x16 a8a8a8\n+293 box 493,19 238x1 686868\n+294 box 539,7 1x11 686868\n+295 box 586,7 1x11 686868\n+296 box 633,7 1x11 686868\n+297 box 680,7 1x11 686868\n+298 box 493,20 238x52 c4beb4\n+299 box 733,2 20x2 d0d0d0\n+300 box 733,72 20x2 686868\n+301 box 735,5 16x16 a8a8a8\n+302 box 735,19 16x1 686868\n+303 box 737,5 13x13 a8a8a8\n+304 box 735,20 16x52 000\n+305 box 74,24 44x44 c4beb4\n+306 box 121,24 44x44 c4beb4\n+307 box 132,47 22x1 e8c040\n+308 box 168,24 44x44 c4beb4\n+309 box 178,34 24x24 c8a870\n+310 box 190,46 6x6 3a2a1a\n+311 box 215,24 44x44 c4beb4\n+312 box 245,32 3x14 888\n+313 box 271,13 22x22 c4beb4\n+314 box 464,19 18x4 e8e060\n+315 box 465,20 16x2 000\n+316 box 496,24 44x44 c4beb4\n+317 box 506,41 4x14 bbb\n+318 box 543,24 44x44 c4beb4\n+319 box 590,24 44x44 c4beb4\n+320 box 599,50 26x3 c0a868\n+321 box 637,24 44x44 c4beb4\n+322 box 646,33 4x26 7090b0\n+323 box 684,24 44x44 c4beb4\n+324 box 697,42 4x17 c8c8c8\n+325 box 697,42 18x3 ccc\n40 color d4b040\n43 color b8b4ac\ncell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "gone 249-325\n10 box 16,16 72x79\n40 box 107,47 2x18\n43 box 471,47 22x18\nmove 68,93,97-100,109,113-116,122,138,142,151 +122,+618 uncertain\nmove 89-92,101,105-108,117,143,150,160,161 +123,+618 uncertain\nmove 171,172 -45,+90\nmove 209,210 +0,-90\n+326 box 0,0 1000x700 000\n+327 box 16,120 72x79 c4beb4\n+328 box 16,120 72x2 ddd9d0\n+329 box 16,197 72x2 6a6560\n+330 box 20,124 64x56 c4beb4\n+331 box 18,182 68x15 a8a8a8 \"readme.txt\"=333\n+332 box 18,182 68x1 6a6560\n+334 box 16,16 72x2 ddd9d0\n+335 box 16,93 72x2 6a6560\n+336 box 20,20 64x56 c4beb4\n+337 box 32,30 40x26 001a06\n+338 box 33,31 38x24 002a0a\n+339 box 33,50 38x1 003010\n+340 box 48,45 5x3 0ff\n+341 box 48,58 8x5 555\n+342 box 30,28 2x30 555\n+343 box 18,78 68x15 a8a8a8 \"Terminal\"=345\n+344 box 18,78 68x1 6a6560\n+346 box 79,39 442x482 000\n+347 box 80,40 440x480 bab6b0\n+348 box 85,45 430x470 - border 1a1714\n+349 box 80,43 440x2 744529\n+350 box 80,518 440x2 744529\n+351 box 518,40 2x480 744529\n+352 box 83,40 2x480 744529\n+353 box 85,45 430x22 c87848\n+354 box 85,65 430x2 000\n+355 box 85,45 430x2 fff\n+356 box 85,47 22x18 c87848\n+357 box 85,47 22x2 e8a870\n+358 box 85,63 22x2 7a4820\n+359 box 92,55 8x2 2a1800\n+360 box 107,47 364x18 c87848\n+361 box 109,46 360x19 - border fff\n+362 box 469,47 2x18 000\n+363 \"Chess\" 272,61\n+364 \"Chess\" 271,60\n+365 box 471,47 22x2 e8a870\n+366 box 471,63 22x2 7a4820\n+367 \"□\" 479,59\n+368 box 493,47 22x18 c87848 \"✕\"=371\n+369 box 493,47 22x2 e8a870\n+370 box 493,63 22x2 7a4820\n+372 box 85,86 430x429 b8b4ac\n+373 box 118,94 364x2 6a6560\n+374 box 118,456 364x2 ddd9d0\n+375 \"white to move\" 257,474\n+376 box 510,510 10x10 000\n+377 box 85,67 430x19 5aacb4 \"Game\"=380\n+378 box 85,67 430x1 ddd9d0\n+379 box 85,85 430x1 6a6560\n+381 box 122,618 756x76 a8a8a8\n+382 box 122,618 756x2 d0d0d0\n+383 box 122,692 756x2 686868\n+384 box 124,620 20x2 d0d0d0\n+385 box 124,690 20x2 686868\n+386 box 126,623 16x16 a8a8a8\n+387 box 126,637 16x1 686868\n+388 box 128,623 14x13 a8a8a8\n+389 box 126,638 16x52 000\n+390 box 144,620 242x72 a8a8a8\n+391 box 144,620 242x2 d0d0d0\n+392 box 144,690 242x2 686868\n+393 box 146,623 238x16 a8a8a8\n+394 box 146,637 238x1 686868\n+395 box 192,625 2x11 686868\n+396 box 240,625 0x11 686868\n+397 box 286,625 2x11 686868\n+398 box 334,625 0x11 686868\n+399 box 146,638 238x52 c4beb4\n+400 box 386,620 228x72 a8a8a8\n+401 box 386,620 228x2 d0d0d0\n+402 box 386,690 228x2 686868\n+403 box 420,624 160x65 b8b4ac\n+404 box 420,624 160x2 6a6560\n+405 box 420,687 160x2 ddd9d0\n+406 box 424,629 74x26 7a8fa0\n+407 box 424,629 74x2 6a6560\n+408 box 424,653 74x2 ddd9d0\n+409 box 502,629 74x26 c0b898\n+410 box 502,629 74x2 ddd9d0\n+411 box 502,653 74x2 6a6560\n+412 box 424,658 74x26 3a9090\n+413 box 424,658 74x2 ddd9d0\n+414 box 424,682 74x2 6a6560\n+415 box 502,658 74x26 b88890\n+416 box 502,658 74x2 ddd9d0\n+417 box 502,682 74x2 6a6560\n+418 box 584,635 22x8 b8b4ac\n+419 box 584,655 22x22 b8b4ac\n+420 box 584,655 22x1 ddd9d0\n+421 box 584,676 22x1 6a6560\n+422 box 614,620 242x72 a8a8a8\n+423 box 614,620 242x2 d0d0d0\n+424 box 614,690 242x2 686868\n+425 box 616,623 238x16 a8a8a8\n+426 box 616,637 238x1 686868\n+427 box 662,625 0x11 686868\n+428 box 708,625 2x11 686868\n+429 box 756,625 0x11 686868\n+430 box 802,625 2x11 686868\n+431 box 616,638 238x52 c4beb4\n+432 box 856,620 20x2 d0d0d0\n+433 box 856,690 20x2 686868\n+434 box 858,623 16x16 a8a8a8\n+435 box 858,637 16x1 686868\n+436 box 860,623 12x13 a8a8a8\n+437 box 858,638 16x52 000\n+438 box 150,642 44x44 c4beb4\n+439 box 196,642 44x44 c4beb4\n+440 box 244,642 44x44 c4beb4\n+441 box 253,654 2x22 d4b040\n+442 box 255,665 21x1 e8c040\n+443 box 290,642 44x44 c4beb4\n+444 box 300,652 25x24 c8a870\n+445 box 312,664 7x6 3a2a1a\n+446 box 338,642 44x44 c4beb4\n+447 box 368,650 2x14 888\n+448 box 394,631 22x22 c4beb4\n+449 box 586,637 18x4 e8e060\n+450 box 588,638 16x2 000\n+451 box 618,642 44x44 c4beb4\n+452 box 628,659 4x14 bbb\n+453 box 666,642 44x44 c4beb4\n+454 box 712,642 44x44 c4beb4\n+455 box 722,668 26x3 c0a868\n+456 box 760,642 44x44 c4beb4\n+457 box 768,651 4x26 7090b0\n+458 box 806,642 44x44 c4beb4\n+459 box 820,660 4x17 c8c8c8\n+460 box 820,660 18x3 ccc\n40 color fff\n43 color c87848\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.00224108,
+  "end": "done",
+  "warn": [
+   "unsure layer match: 12 pictures, 3 layers"
+  ],
+  "sec": 8.577857832999998
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8325,
+  "outTok": 236,
+  "obsMs": 453.31750100000136,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,415]}",
+   "{\"click\":[365,343]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00093234,
+  "end": "done",
+  "warn": [],
+  "sec": 6.3339409579999995
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 6076,
+  "outTok": 434,
+  "obsMs": 379.92999899999813,
+  "obsBytes": 1973,
+  "log": [
+   "{\"click\":[120,294]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=51\n+43 \"Alpha\" 188,274\n+44 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+46 box 622,262 8x14 2e8b57\n+47 box 714,262 157x14 000\n+48 box 714,262 4x14 161a26\n+49 \"0%\" 912,272\n+50 \"↓\" 42,273\n+52 \"YYYY-MM-DD\" 371,272\n+53 box 634,262 6x14 - border 2e8b57\n+54 box 644,262 8x14 - border 2e8b57\n+55 box 692,262 12x14 - border 6c7288\n+56 box 947,264 9x9 6c7288"
+  ],
+  "cost": 0.00056596,
+  "end": "done",
+  "warn": [],
+  "sec": 6.675322416999999
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8061,
+  "outTok": 35,
+  "obsMs": 118.58083400000032,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[500,288]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00054192,
+  "end": "done",
+  "warn": [],
+  "sec": 4.285682999999999
+ },
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8159,
+  "outTok": 81,
+  "obsMs": 119.78020800000013,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[80,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00057464,
+  "end": "done",
+  "warn": [],
+  "sec": 3.4473984999999994
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 15335,
+  "outTok": 1169,
+  "obsMs": 1705.2738340000014,
+  "obsBytes": 8388,
+  "log": [
+   "{\"click\":[412,433]}",
+   "{\"click\":[367,343]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1,
+   "skipped-op:1": 1
+  },
+  "obs": [
+   "+2 box 0,0 755x76 a8a8a8\n+3 box 0,0 755x2 d0d0d0\n+4 box 0,74 755x2 686868\n+5 box 2,2 20x2 d0d0d0\n+6 box 2,72 20x2 686868\n+7 box 4,5 16x16 a8a8a8\n+8 box 4,19 16x1 686868\n+9 box 6,5 13x13 a8a8a8 \"−\" underlined\n+11 box 4,20 16x52 000\n+12 box 22,2 242x72 a8a8a8\n+13 box 22,2 242x2 d0d0d0\n+14 box 22,72 242x2 686868\n+15 box 24,5 238x16 a8a8a8\n+16 box 24,19 238x1 686868\n+17 box 70,7 1x11 686868\n+18 box 117,7 1x11 686868\n+19 box 164,7 1x11 686868\n+20 box 211,7 1x11 686868\n+21 box 24,20 238x52 c4beb4\n+22 box 264,2 227x72 a8a8a8\n+23 box 264,2 227x2 d0d0d0\n+24 box 264,72 227x2 686868\n+25 box 297,6 161x65 b8b4ac\n+26 box 297,6 161x2 6a6560\n+27 box 297,69 161x2 ddd9d0\n+28 box 302,11 74x26 7a8fa0\n+29 box 302,11 74x2 6a6560\n+30 box 302,35 74x2 ddd9d0\n+31 \"One\" 309,29\n+32 \"One\" 311,27\n+33 \"One\" 309,27\n+34 \"One\" 311,29\n+35 \"One\" 310,28\n+36 box 379,11 74x26 c0b898\n+37 box 379,11 74x2 ddd9d0\n+38 box 379,35 74x2 6a6560\n+39 \"Two\" 386,29\n+40 \"Two\" 388,27\n+41 \"Two\" 386,27\n+42 \"Two\" 388,29\n+43 \"Two\" 387,28\n+44 box 302,40 74x26 3a9090\n+45 box 302,40 74x2 ddd9d0\n+46 box 302,64 74x2 6a6560\n+47 \"Three\" 309,58\n+48 \"Three\" 311,56\n+49 \"Three\" 309,56\n+50 \"Three\" 311,58\n+51 \"Three\" 310,57\n+52 box 379,40 74x26 b88890\n+53 box 379,40 74x2 ddd9d0\n+54 box 379,64 74x2 6a6560\n+55 \"Four\" 386,58\n+56 \"Four\" 388,56\n+57 \"Four\" 386,56\n+58 \"Four\" 388,58\n+59 \"Four\" 387,57\n+60 box 462,17 22x8 b8b4ac\n+61 box 462,37 22x22 b8b4ac \"EXIT\"=64\n+62 box 462,37 22x1 ddd9d0\n+63 box 462,58 22x1 6a6560\n+65 box 491,2 242x72 a8a8a8\n+66 box 491,2 242x2 d0d0d0\n+67 box 491,72 242x2 686868\n+68 box 493,5 238x16 a8a8a8\n+69 box 493,19 238x1 686868\n+70 box 539,7 1x11 686868\n+71 box 586,7 1x11 686868\n+72 box 633,7 1x11 686868\n+73 box 680,7 1x11 686868\n+74 box 493,20 238x52 c4beb4\n+75 box 733,2 20x2 d0d0d0\n+76 box 733,72 20x2 686868\n+77 box 735,5 16x16 a8a8a8\n+78 box 735,19 16x1 686868\n+79 box 737,5 13x13 a8a8a8 \"+\" underlined\n+81 box 735,20 16x52 000\n+82 box 27,24 44x44 c4beb4\n+83 box 74,24 44x44 c4beb4\n+84 \"DEC\" 86,40\n+85 \"30\" 87,58\n+86 box 121,24 44x44 c4beb4\n+87 box 130,36 2x22 d4b040\n+88 box 132,47 22x1 e8c040\n+89 box 168,24 44x44 c4beb4\n+90 box 178,34 24x24 c8a870\n+91 box 190,46 6x6 3a2a1a\n+92 \"♔\" 180,57\n+93 \"♚\" 193,45\n+94 box 215,24 44x44 c4beb4\n+95 box 245,32 3x14 888\n+96 box 271,13 22x22 c4beb4\n+97 box 464,19 18x4 e8e060\n+98 box 465,20 16x2 000\n+99 box 496,24 44x44 c4beb4\n+100 box 506,41 4x14 bbb\n+101 box 543,24 44x44 c4beb4\n+102 \"T\" 565,60\n+103 \"t\" 571,60\n+104 box 590,24 44x44 c4beb4\n+105 box 599,50 26x3 c0a868\n+106 box 637,24 44x44 c4beb4\n+107 box 646,33 4x26 7090b0\n+108 box 684,24 44x44 c4beb4\n+109 box 697,42 4x17 c8c8c8\n+110 box 697,42 18x3 ccc\n+111 \"♜\" 133,120\n+112 \"♜\" 132,118\n+113 \"♞\" 178,120\n+114 \"♞\" 177,118\n+115 \"♝\" 223,120\n+116 \"♝\" 222,118\n+117 \"♛\" 268,120\n+118 \"♛\" 267,118\n+119 \"♚\" 313,120\n+120 \"♚\" 312,118\n+121 \"♝\" 358,120\n+122 \"♝\" 357,118\n+123 \"♞\" 403,120\n+124 \"♞\" 402,118\n+125 \"♜\" 448,120\n+126 \"♜\" 447,118\n+127 \"♟\" 133,164\n+128 \"♟\" 132,164\n+129 \"♟\" 178,164\n+130 \"♟\" 177,164\n+131 \"♟\" 223,164\n+132 \"♟\" 222,164\n+133 \"♟\" 268,164\n+134 \"♟\" 267,164\n+135 \"♟\" 313,164\n+136 \"♟\" 312,164\n+137 \"♟\" 358,164\n+138 \"♟\" 357,164\n+139 \"♟\" 403,164\n+140 \"♟\" 402,164\n+141 \"♟\" 448,164\n+142 \"♟\" 447,164\n+143 \"♙\" 133,390\n+144 \"♙\" 132,388\n+145 \"♙\" 178,390\n+146 \"♙\" 177,388\n+147 \"♙\" 223,390\n+148 \"♙\" 222,388\n+149 \"♙\" 268,390\n+150 \"♙\" 267,388\n+151 \"♙\" 313,390\n+152 \"♙\" 312,388\n+153 \"♙\" 358,390\n+154 \"♙\" 357,388\n+155 \"♙\" 403,390\n+156 \"♙\" 402,388\n+157 \"♙\" 448,390\n+158 \"♙\" 447,388\n+159 \"♖\" 133,434\n+160 \"♖\" 132,434\n+161 \"♘\" 178,434\n+162 \"♘\" 177,434\n+163 \"♗\" 223,434\n+164 \"♗\" 222,434\n+165 \"♕\" 268,434\n+166 \"♕\" 267,434\n+167 \"♔\" 313,434\n+168 \"♔\" 312,434\n+169 \"♗\" 358,434\n+170 \"♗\" 357,434\n+171 \"♘\" 403,434\n+172 \"♘\" 402,434\n+173 \"♖\" 448,434\n+174 \"♖\" 447,434\n+175 \"a\" 140,453\n+176 \"8\" 120,118\n+177 \"b\" 185,453\n+178 \"7\" 120,164\n+179 \"c\" 230,453\n+180 \"6\" 120,208\n+181 \"d\" 275,453\n+182 \"5\" 120,254\n+183 \"e\" 320,453\n+184 \"4\" 120,298\n+185 \"f\" 366,453\n+186 \"3\" 120,344\n+187 \"g\" 410,453\n+188 \"2\" 120,388\n+189 \"h\" 455,453\n+190 \"1\" 120,434\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "gone 2-9,11-30,36-38,44-46,52-54,60,62,63,65-79,81,83,86,88-91,94-101,104-110\n61 box 471,47 22x18\n82 box 16,16 72x79\n87 box 107,47 2x18\nmove 10,35,39-42,51,55-58,64,80,84,93 +122,+618 uncertain\nmove 31-34,43,47-50,59,85,92,102,103 +123,+618 uncertain\nmove 113,114 -45,+90\nmove 171,172 -45,-90\n+191 box 0,0 1000x700 000\n+192 box 16,120 72x79 c4beb4\n+193 box 16,120 72x2 ddd9d0\n+194 box 16,197 72x2 6a6560\n+195 box 20,124 64x56 c4beb4\n+196 box 18,182 68x15 a8a8a8 \"readme.txt\"=198\n+197 box 18,182 68x1 6a6560\n+199 box 16,16 72x2 ddd9d0\n+200 box 16,93 72x2 6a6560\n+201 box 20,20 64x56 c4beb4\n+202 box 32,30 40x26 001a06\n+203 box 33,31 38x24 002a0a\n+204 box 33,50 38x1 003010\n+205 box 48,45 5x3 0ff\n+206 box 48,58 8x5 555\n+207 box 30,28 2x30 555\n+208 box 18,78 68x15 a8a8a8 \"Terminal\"=210\n+209 box 18,78 68x1 6a6560\n+211 box 79,39 442x482 000\n+212 box 80,40 440x480 bab6b0\n+213 box 85,45 430x470 - border 1a1714\n+214 box 80,43 440x2 744529\n+215 box 80,518 440x2 744529\n+216 box 518,40 2x480 744529\n+217 box 83,40 2x480 744529\n+218 box 85,45 430x22 c87848\n+219 box 85,65 430x2 000\n+220 box 85,45 430x2 fff\n+221 box 85,47 22x18 c87848\n+222 box 85,47 22x2 e8a870\n+223 box 85,63 22x2 7a4820\n+224 box 92,55 8x2 2a1800\n+225 box 107,47 364x18 c87848\n+226 box 109,46 360x19 - border fff\n+227 box 469,47 2x18 000\n+228 \"Chess\" 272,61\n+229 \"Chess\" 271,60\n+230 box 471,47 22x2 e8a870\n+231 box 471,63 22x2 7a4820\n+232 \"□\" 479,59\n+233 box 493,47 22x18 c87848 \"✕\"=236\n+234 box 493,47 22x2 e8a870\n+235 box 493,63 22x2 7a4820\n+237 box 85,86 430x429 b8b4ac\n+238 box 118,94 364x2 6a6560\n+239 box 118,456 364x2 ddd9d0\n+240 \"white to move\" 257,474\n+241 box 510,510 10x10 000\n+242 box 85,67 430x19 5aacb4 \"Game\"=245\n+243 box 85,67 430x1 ddd9d0\n+244 box 85,85 430x1 6a6560\n+246 box 122,618 756x76 a8a8a8\n+247 box 122,618 756x2 d0d0d0\n+248 box 122,692 756x2 686868\n+249 box 124,620 20x2 d0d0d0\n+250 box 124,690 20x2 686868\n+251 box 126,623 16x16 a8a8a8\n+252 box 126,637 16x1 686868\n+253 box 128,623 14x13 a8a8a8\n+254 box 126,638 16x52 000\n+255 box 144,620 242x72 a8a8a8\n+256 box 144,620 242x2 d0d0d0\n+257 box 144,690 242x2 686868\n+258 box 146,623 238x16 a8a8a8\n+259 box 146,637 238x1 686868\n+260 box 192,625 2x11 686868\n+261 box 240,625 0x11 686868\n+262 box 286,625 2x11 686868\n+263 box 334,625 0x11 686868\n+264 box 146,638 238x52 c4beb4\n+265 box 386,620 228x72 a8a8a8\n+266 box 386,620 228x2 d0d0d0\n+267 box 386,690 228x2 686868\n+268 box 420,624 160x65 b8b4ac\n+269 box 420,624 160x2 6a6560\n+270 box 420,687 160x2 ddd9d0\n+271 box 424,629 74x26 7a8fa0\n+272 box 424,629 74x2 6a6560\n+273 box 424,653 74x2 ddd9d0\n+274 box 502,629 74x26 c0b898\n+275 box 502,629 74x2 ddd9d0\n+276 box 502,653 74x2 6a6560\n+277 box 424,658 74x26 3a9090\n+278 box 424,658 74x2 ddd9d0\n+279 box 424,682 74x2 6a6560\n+280 box 502,658 74x26 b88890\n+281 box 502,658 74x2 ddd9d0\n+282 box 502,682 74x2 6a6560\n+283 box 584,635 22x8 b8b4ac\n+284 box 584,655 22x22 b8b4ac\n+285 box 584,655 22x1 ddd9d0\n+286 box 584,676 22x1 6a6560\n+287 box 614,620 242x72 a8a8a8\n+288 box 614,620 242x2 d0d0d0\n+289 box 614,690 242x2 686868\n+290 box 616,623 238x16 a8a8a8\n+291 box 616,637 238x1 686868\n+292 box 662,625 0x11 686868\n+293 box 708,625 2x11 686868\n+294 box 756,625 0x11 686868\n+295 box 802,625 2x11 686868\n+296 box 616,638 238x52 c4beb4\n+297 box 856,620 20x2 d0d0d0\n+298 box 856,690 20x2 686868\n+299 box 858,623 16x16 a8a8a8\n+300 box 858,637 16x1 686868\n+301 box 860,623 12x13 a8a8a8\n+302 box 858,638 16x52 000\n+303 box 150,642 44x44 c4beb4\n+304 box 196,642 44x44 c4beb4\n+305 box 244,642 44x44 c4beb4\n+306 box 253,654 2x22 d4b040\n+307 box 255,665 21x1 e8c040\n+308 box 290,642 44x44 c4beb4\n+309 box 300,652 25x24 c8a870\n+310 box 312,664 7x6 3a2a1a\n+311 box 338,642 44x44 c4beb4\n+312 box 368,650 2x14 888\n+313 box 394,631 22x22 c4beb4\n+314 box 586,637 18x4 e8e060\n+315 box 588,638 16x2 000\n+316 box 618,642 44x44 c4beb4\n+317 box 628,659 4x14 bbb\n+318 box 666,642 44x44 c4beb4\n+319 box 712,642 44x44 c4beb4\n+320 box 722,668 26x3 c0a868\n+321 box 760,642 44x44 c4beb4\n+322 box 768,651 4x26 7090b0\n+323 box 806,642 44x44 c4beb4\n+324 box 820,660 4x17 c8c8c8\n+325 box 820,660 18x3 ccc\n61 color c87848\n87 color fff\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.00208834,
+  "end": "done",
+  "warn": [
+   "unsure layer match: 11 pictures, 3 layers"
+  ],
+  "sec": 11.344902417000002
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14888,
+  "outTok": 341,
+  "obsMs": 750.8030419999996,
+  "obsBytes": 6838,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[228,178]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125-132,134-141,143-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 277,173 22x19\n123 box 770,173 22x19\n223 box 20,58 104x28\nmove 120,124 +33,+0\nmove 133,142 -2,-27\n+257 \". THE SUBSCRIPTION FE\" 299,188\n+258 \". THE SUBSCRIPTION FE\" 792,188\n+259 box 415,613 169x32 f0f6fc \"Applied upper (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"CORPORATE AGREEMENT V1.\"\n120=\"21\"\n122=\"CORPORATE AGREEMENT V1.\"\n124=\"31\"\n223 border 388bfd"
+  ],
+  "cost": 0.00061176,
+  "end": "done",
+  "warn": [],
+  "sec": 6.442312416999999
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14866,
+  "outTok": 345,
+  "obsMs": 567.8624579999996,
+  "obsBytes": 6947,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[244,143]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125,127,129,131,132,134,136,138-141,143-152,154-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 241,173 21x19\n123 box 734,173 22x19\n130 box 426,173 34x19\n153 box 920,173 33x19\n223 box 20,58 104x28\nmove 120,124 -3,+0\nmove 126,135 +180,-27\nmove 128,137 +170,-27\nmove 133,142 +3,-27\n+257 box 417,613 166x32 f0f6fc \"Applied lower (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"corporate agreement v1.\"\n120=\"21\"\n122=\"corporate agreement v1.\"\n124=\"31\"\n126=\". the subscription fee is $\"\n135=\". the subscription fee is $\"\n223 border 388bfd"
+  ],
+  "cost": 0.00060271,
+  "end": "done",
+  "warn": [],
+  "sec": 5.532966874999998
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24705,
+  "outTok": 71,
+  "obsMs": 190.62458399999923,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[500,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[74,268]}",
+   "{\"click\":[400,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00126669,
+  "end": "done",
+  "warn": [],
+  "sec": 8.936789334
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8228,
+  "outTok": 155,
+  "obsMs": 202.40883200000098,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[320,376]}",
+   "The pawn is selected and e4 is highlighted as a legal target. Clicking e4 now.\n\n{\"click\":[322,298]}",
+   "The pawn has moved from e2 to e4, and the board shows Black's reply (a knight to a6). The task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00086826,
+  "end": "done",
+  "warn": [],
+  "sec": 4.297220916999999
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 18250,
+  "outTok": 643,
+  "obsMs": 755.1089179999981,
+  "obsBytes": 2683,
+  "log": [
+   "{\"click\":[60,300]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[300,268]}",
+   "{\"click\":[70,272]}",
+   "{\"click\":[100,322]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=49\n+43 \"Beta\" 188,274\n+44 box 622,262 8x14 2e8b57\n+45 box 714,262 157x14 000\n+46 box 714,262 4x14 161a26\n+47 \"0%\" 912,272\n+48 \"↓\" 42,273\n+50 \"YYYY-MM-DD\" 371,272\n+51 box 634,262 6x14 - border 2e8b57\n+52 box 644,262 8x14 - border 2e8b57\n+53 box 692,262 12x14 - border 6c7288",
+   "+54 box 188,281 123x1 2e5bd8\n+55 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+57 box 947,264 9x9 6c7288\n10 color d6dae4",
+   "gone 21,54\n1 box 0,0 1000x885\n40 box 20,243 960x107\nmove 2,14-20 +0,+56\nmove 10-13,24 +0,+55\nmove 41 +2,-8\n+58 box 23,294 956x1 d6dae4\n+59 box 71,334 894x1 d6dae4\n+60 \"Add a task, press Enter\" 71,326\n41 color 161a26",
+   "59 color 2e5bd8",
+   "gone 18-20\n1 box 0,0 1000x923\n40 box 20,243 960x146\n44 box 622,312 8x12\n51 box 634,312 6x12\n52 box 644,312 8x12\n53 box 692,312 12x12\nmove 2,14-16,60 +0,+38\nmove 10-13,17,24,59 +0,+39\nmove 45,46 +0,+49\n+61 box 622,262 8x14 2e8b57\n+62 box 691,262 180x14 dfe3ec\n+63 box 99,329 212x1 d6dae4\n+64 \"Research\" 99,323\n+65 box 320,310 38x16 - border d6dae4 \"NOTE\"\n+67 \"0%\" 912,321\n+68 \"↓\" 76,322\n+69 \"YYYY-MM-DD\" 371,321\n+70 box 947,314 9x9 6c7288"
+  ],
+  "cost": 0.0009434000000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 12.149276124999998
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 1,
+  "inTok": 13001,
+  "outTok": 176,
+  "obsMs": 146.94108300000153,
+  "obsBytes": 0,
+  "log": [
+   "_1\n\n_2\n\n_3\n\n_4\n\n_5\n\n_6\n\n_7\n\n_8\n\n_9\n\n_10\n\n_11\n\n_12\n\n_13\n\n_14\n\n_15\n\n_16\n\n_17\n\n_18\n\n_19\n\n_20",
+   "{\"click\":[72,71]}",
+   "{\"click\":[73,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0008641600000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 6.834300291
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8354,
+  "outTok": 262,
+  "obsMs": 185.65249799999947,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[411,432]}",
+   "{\"click\":[367,342]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0009507600000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 6.153008458
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 21440,
+  "outTok": 1078,
+  "obsMs": 1236.093748999996,
+  "obsBytes": 12481,
+  "log": [
+   "{\"click\":[322,388]}",
+   "{\"click\":[322,298]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "+2 box 0,0 1000x700 000\n+3 box 16,120 72x79 c4beb4\n+4 box 16,120 72x2 ddd9d0\n+5 box 16,197 72x2 6a6560\n+6 box 20,124 64x56 c4beb4\n+7 box 18,182 68x15 a8a8a8 \"readme.txt\"=9\n+8 box 18,182 68x1 6a6560\n+10 box 16,16 72x79 c4beb4\n+11 box 16,16 72x2 ddd9d0\n+12 box 16,93 72x2 6a6560\n+13 box 20,20 64x56 c4beb4\n+14 box 32,30 40x26 001a06\n+15 box 33,31 38x24 002a0a\n+16 box 33,50 38x1 003010\n+17 box 48,45 5x3 0ff\n+18 box 48,58 8x5 555\n+19 box 30,28 2x30 555\n+20 box 18,78 68x15 a8a8a8 \"Terminal\"=22\n+21 box 18,78 68x1 6a6560\n+23 box 79,39 442x482 000\n+24 box 80,40 440x480 bab6b0\n+25 box 85,45 430x470 - border 1a1714\n+26 box 80,43 440x2 744529\n+27 box 80,518 440x2 744529\n+28 box 518,40 2x480 744529\n+29 box 83,40 2x480 744529\n+30 box 85,45 430x22 c87848\n+31 box 85,65 430x2 000\n+32 box 85,45 430x2 fff\n+33 box 85,47 22x18 c87848\n+34 box 85,47 22x2 e8a870\n+35 box 85,63 22x2 7a4820\n+36 box 92,55 8x2 2a1800\n+37 box 107,47 364x18 c87848\n+38 box 109,46 360x19 - border fff\n+39 box 469,47 2x18 000\n+40 box 107,47 2x18 fff\n+41 \"Chess\" 272,61\n+42 \"Chess\" 271,60\n+43 box 471,47 22x18 c87848 \"□\"=46\n+44 box 471,47 22x2 e8a870\n+45 box 471,63 22x2 7a4820\n+47 box 493,47 22x18 c87848 \"✕\"=50\n+48 box 493,47 22x2 e8a870\n+49 box 493,63 22x2 7a4820\n+51 box 85,86 430x429 b8b4ac\n+52 box 118,94 364x2 6a6560\n+53 box 118,456 364x2 ddd9d0\n+54 \"white to move\" 257,474\n+55 box 510,510 10x10 000\n+56 box 85,67 430x19 5aacb4 \"Game\"=59\n+57 box 85,67 430x1 ddd9d0\n+58 box 85,85 430x1 6a6560\n+60 box 122,618 756x76 a8a8a8\n+61 box 122,618 756x2 d0d0d0\n+62 box 122,692 756x2 686868\n+63 box 124,620 20x2 d0d0d0\n+64 box 124,690 20x2 686868\n+65 box 126,623 16x16 a8a8a8\n+66 box 126,637 16x1 686868\n+67 box 128,623 14x13 a8a8a8 \"−\" underlined\n+69 box 126,638 16x52 000\n+70 box 144,620 242x72 a8a8a8\n+71 box 144,620 242x2 d0d0d0\n+72 box 144,690 242x2 686868\n+73 box 146,623 238x16 a8a8a8\n+74 box 146,637 238x1 686868\n+75 box 192,625 2x11 686868\n+76 box 240,625 0x11 686868\n+77 box 286,625 2x11 686868\n+78 box 334,625 0x11 686868\n+79 box 146,638 238x52 c4beb4\n+80 box 386,620 228x72 a8a8a8\n+81 box 386,620 228x2 d0d0d0\n+82 box 386,690 228x2 686868\n+83 box 420,624 160x65 b8b4ac\n+84 box 420,624 160x2 6a6560\n+85 box 420,687 160x2 ddd9d0\n+86 box 424,629 74x26 7a8fa0\n+87 box 424,629 74x2 6a6560\n+88 box 424,653 74x2 ddd9d0\n+89 \"One\" 432,647\n+90 \"One\" 434,645\n+91 \"One\" 432,645\n+92 \"One\" 434,647\n+93 \"One\" 432,646\n+94 box 502,629 74x26 c0b898\n+95 box 502,629 74x2 ddd9d0\n+96 box 502,653 74x2 6a6560\n+97 \"Two\" 508,647\n+98 \"Two\" 510,645\n+99 \"Two\" 508,645\n+100 \"Two\" 510,647\n+101 \"Two\" 510,646\n+102 box 424,658 74x26 3a9090\n+103 box 424,658 74x2 ddd9d0\n+104 box 424,682 74x2 6a6560\n+105 \"Three\" 432,676\n+106 \"Three\" 434,674\n+107 \"Three\" 432,674\n+108 \"Three\" 434,676\n+109 \"Three\" 432,675\n+110 box 502,658 74x26 b88890\n+111 box 502,658 74x2 ddd9d0\n+112 box 502,682 74x2 6a6560\n+113 \"Four\" 508,676\n+114 \"Four\" 510,674\n+115 \"Four\" 508,674\n+116 \"Four\" 510,676\n+117 \"Four\" 510,675\n+118 box 584,635 22x8 b8b4ac\n+119 box 584,655 22x22 b8b4ac \"EXIT\"=122\n+120 box 584,655 22x1 ddd9d0\n+121 box 584,676 22x1 6a6560\n+123 box 614,620 242x72 a8a8a8\n+124 box 614,620 242x2 d0d0d0\n+125 box 614,690 242x2 686868\n+126 box 616,623 238x16 a8a8a8\n+127 box 616,637 238x1 686868\n+128 box 662,625 0x11 686868\n+129 box 708,625 2x11 686868\n+130 box 756,625 0x11 686868\n+131 box 802,625 2x11 686868\n+132 box 616,638 238x52 c4beb4\n+133 box 856,620 20x2 d0d0d0\n+134 box 856,690 20x2 686868\n+135 box 858,623 16x16 a8a8a8\n+136 box 858,637 16x1 686868\n+137 box 860,623 12x13 a8a8a8 \"+\" underlined\n+139 box 858,638 16x52 000\n+140 box 150,642 44x44 c4beb4\n+141 box 196,642 44x44 c4beb4\n+142 \"DEC\" 208,658\n+143 \"30\" 210,676\n+144 box 244,642 44x44 c4beb4\n+145 box 253,654 2x22 d4b040\n+146 box 255,665 21x1 e8c040\n+147 box 290,642 44x44 c4beb4\n+148 box 300,652 25x24 c8a870\n+149 box 312,664 7x6 3a2a1a\n+150 \"♔\" 303,675\n+151 \"♚\" 315,663\n+152 box 338,642 44x44 c4beb4\n+153 box 368,650 2x14 888\n+154 box 394,631 22x22 c4beb4\n+155 box 586,637 18x4 e8e060\n+156 box 588,638 16x2 000\n+157 box 618,642 44x44 c4beb4\n+158 box 628,659 4x14 bbb\n+159 box 666,642 44x44 c4beb4\n+160 \"T\" 688,678\n+161 \"t\" 694,678\n+162 box 712,642 44x44 c4beb4\n+163 box 722,668 26x3 c0a868\n+164 box 760,642 44x44 c4beb4\n+165 box 768,651 4x26 7090b0\n+166 box 806,642 44x44 c4beb4\n+167 box 820,660 4x17 c8c8c8\n+168 box 820,660 18x3 ccc\n+169 \"♜\" 133,120\n+170 \"♜\" 132,118\n+171 \"♞\" 178,120\n+172 \"♞\" 177,118\n+173 \"♝\" 223,120\n+174 \"♝\" 222,118\n+175 \"♛\" 268,120\n+176 \"♛\" 267,118\n+177 \"♚\" 313,120\n+178 \"♚\" 312,118\n+179 \"♝\" 358,120\n+180 \"♝\" 357,118\n+181 \"♞\" 403,120\n+182 \"♞\" 402,118\n+183 \"♜\" 448,120\n+184 \"♜\" 447,118\n+185 \"♟\" 133,164\n+186 \"♟\" 132,164\n+187 \"♟\" 178,164\n+188 \"♟\" 177,164\n+189 \"♟\" 223,164\n+190 \"♟\" 222,164\n+191 \"♟\" 268,164\n+192 \"♟\" 267,164\n+193 \"♟\" 313,164\n+194 \"♟\" 312,164\n+195 \"♟\" 358,164\n+196 \"♟\" 357,164\n+197 \"♟\" 403,164\n+198 \"♟\" 402,164\n+199 \"♟\" 448,164\n+200 \"♟\" 447,164\n+201 \"♙\" 133,390\n+202 \"♙\" 132,388\n+203 \"♙\" 178,390\n+204 \"♙\" 177,388\n+205 \"♙\" 223,390\n+206 \"♙\" 222,388\n+207 \"♙\" 268,390\n+208 \"♙\" 267,388\n+209 \"♙\" 313,390\n+210 \"♙\" 312,388\n+211 \"♙\" 358,390\n+212 \"♙\" 357,388\n+213 \"♙\" 403,390\n+214 \"♙\" 402,388\n+215 \"♙\" 448,390\n+216 \"♙\" 447,388\n+217 \"♖\" 133,434\n+218 \"♖\" 132,434\n+219 \"♘\" 178,434\n+220 \"♘\" 177,434\n+221 \"♗\" 223,434\n+222 \"♗\" 222,434\n+223 \"♕\" 268,434\n+224 \"♕\" 267,434\n+225 \"♔\" 313,434\n+226 \"♔\" 312,434\n+227 \"♗\" 358,434\n+228 \"♗\" 357,434\n+229 \"♘\" 403,434\n+230 \"♘\" 402,434\n+231 \"♖\" 448,434\n+232 \"♖\" 447,434\n+233 \"a\" 140,453\n+234 \"8\" 120,118\n+235 \"b\" 185,453\n+236 \"7\" 120,164\n+237 \"c\" 230,453\n+238 \"6\" 120,208\n+239 \"d\" 275,453\n+240 \"5\" 120,254\n+241 \"e\" 320,453\n+242 \"4\" 120,298\n+243 \"f\" 366,453\n+244 \"3\" 120,344\n+245 \"g\" 410,453\n+246 \"2\" 120,388\n+247 \"h\" 455,453\n+248 \"1\" 120,434\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "gone 2-9,11-39,41,42,44-67,69-88,94-96,102-104,110-112,118-121,123-137,139-141,144-149,152-159,162-168\n10 box 27,24 44x44\n40 box 130,36 2x22\n43 box 462,37 22x22\nmove 68,93,97-100,109,113-116,122,138,142,151 -122,-618 uncertain\nmove 89-92,101,105-108,117,143,150,160,161 -123,-618 uncertain\n+249 box 0,0 755x76 a8a8a8\n+250 box 0,0 755x2 d0d0d0\n+251 box 0,74 755x2 686868\n+252 box 2,2 20x2 d0d0d0\n+253 box 2,72 20x2 686868\n+254 box 4,5 16x16 a8a8a8\n+255 box 4,19 16x1 686868\n+256 box 6,5 13x13 a8a8a8\n+257 box 4,20 16x52 000\n+258 box 22,2 242x72 a8a8a8\n+259 box 22,2 242x2 d0d0d0\n+260 box 22,72 242x2 686868\n+261 box 24,5 238x16 a8a8a8\n+262 box 24,19 238x1 686868\n+263 box 70,7 1x11 686868\n+264 box 117,7 1x11 686868\n+265 box 164,7 1x11 686868\n+266 box 211,7 1x11 686868\n+267 box 24,20 238x52 c4beb4\n+268 box 264,2 227x72 a8a8a8\n+269 box 264,2 227x2 d0d0d0\n+270 box 264,72 227x2 686868\n+271 box 297,6 161x65 b8b4ac\n+272 box 297,6 161x2 6a6560\n+273 box 297,69 161x2 ddd9d0\n+274 box 302,11 74x26 7a8fa0\n+275 box 302,11 74x2 6a6560\n+276 box 302,35 74x2 ddd9d0\n+277 box 379,11 74x26 c0b898\n+278 box 379,11 74x2 ddd9d0\n+279 box 379,35 74x2 6a6560\n+280 box 302,40 74x26 3a9090\n+281 box 302,40 74x2 ddd9d0\n+282 box 302,64 74x2 6a6560\n+283 box 379,40 74x26 b88890\n+284 box 379,40 74x2 ddd9d0\n+285 box 379,64 74x2 6a6560\n+286 box 462,17 22x8 b8b4ac\n+287 box 462,37 22x1 ddd9d0\n+288 box 462,58 22x1 6a6560\n+289 box 491,2 242x72 a8a8a8\n+290 box 491,2 242x2 d0d0d0\n+291 box 491,72 242x2 686868\n+292 box 493,5 238x16 a8a8a8\n+293 box 493,19 238x1 686868\n+294 box 539,7 1x11 686868\n+295 box 586,7 1x11 686868\n+296 box 633,7 1x11 686868\n+297 box 680,7 1x11 686868\n+298 box 493,20 238x52 c4beb4\n+299 box 733,2 20x2 d0d0d0\n+300 box 733,72 20x2 686868\n+301 box 735,5 16x16 a8a8a8\n+302 box 735,19 16x1 686868\n+303 box 737,5 13x13 a8a8a8\n+304 box 735,20 16x52 000\n+305 box 74,24 44x44 c4beb4\n+306 box 121,24 44x44 c4beb4\n+307 box 132,47 22x1 e8c040\n+308 box 168,24 44x44 c4beb4\n+309 box 178,34 24x24 c8a870\n+310 box 190,46 6x6 3a2a1a\n+311 box 215,24 44x44 c4beb4\n+312 box 245,32 3x14 888\n+313 box 271,13 22x22 c4beb4\n+314 box 464,19 18x4 e8e060\n+315 box 465,20 16x2 000\n+316 box 496,24 44x44 c4beb4\n+317 box 506,41 4x14 bbb\n+318 box 543,24 44x44 c4beb4\n+319 box 590,24 44x44 c4beb4\n+320 box 599,50 26x3 c0a868\n+321 box 637,24 44x44 c4beb4\n+322 box 646,33 4x26 7090b0\n+323 box 684,24 44x44 c4beb4\n+324 box 697,42 4x17 c8c8c8\n+325 box 697,42 18x3 ccc\n40 color d4b040\n43 color b8b4ac\ncell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "gone 249-325\n10 box 16,16 72x79\n40 box 107,47 2x18\n43 box 471,47 22x18\nmove 68,93,97-100,109,113-116,122,138,142,151 +122,+618 uncertain\nmove 89-92,101,105-108,117,143,150,160,161 +123,+618 uncertain\nmove 171,172 -45,+90\nmove 209,210 +0,-90\n+326 box 0,0 1000x700 000\n+327 box 16,120 72x79 c4beb4\n+328 box 16,120 72x2 ddd9d0\n+329 box 16,197 72x2 6a6560\n+330 box 20,124 64x56 c4beb4\n+331 box 18,182 68x15 a8a8a8 \"readme.txt\"=333\n+332 box 18,182 68x1 6a6560\n+334 box 16,16 72x2 ddd9d0\n+335 box 16,93 72x2 6a6560\n+336 box 20,20 64x56 c4beb4\n+337 box 32,30 40x26 001a06\n+338 box 33,31 38x24 002a0a\n+339 box 33,50 38x1 003010\n+340 box 48,45 5x3 0ff\n+341 box 48,58 8x5 555\n+342 box 30,28 2x30 555\n+343 box 18,78 68x15 a8a8a8 \"Terminal\"=345\n+344 box 18,78 68x1 6a6560\n+346 box 79,39 442x482 000\n+347 box 80,40 440x480 bab6b0\n+348 box 85,45 430x470 - border 1a1714\n+349 box 80,43 440x2 744529\n+350 box 80,518 440x2 744529\n+351 box 518,40 2x480 744529\n+352 box 83,40 2x480 744529\n+353 box 85,45 430x22 c87848\n+354 box 85,65 430x2 000\n+355 box 85,45 430x2 fff\n+356 box 85,47 22x18 c87848\n+357 box 85,47 22x2 e8a870\n+358 box 85,63 22x2 7a4820\n+359 box 92,55 8x2 2a1800\n+360 box 107,47 364x18 c87848\n+361 box 109,46 360x19 - border fff\n+362 box 469,47 2x18 000\n+363 \"Chess\" 272,61\n+364 \"Chess\" 271,60\n+365 box 471,47 22x2 e8a870\n+366 box 471,63 22x2 7a4820\n+367 \"□\" 479,59\n+368 box 493,47 22x18 c87848 \"✕\"=371\n+369 box 493,47 22x2 e8a870\n+370 box 493,63 22x2 7a4820\n+372 box 85,86 430x429 b8b4ac\n+373 box 118,94 364x2 6a6560\n+374 box 118,456 364x2 ddd9d0\n+375 \"white to move\" 257,474\n+376 box 510,510 10x10 000\n+377 box 85,67 430x19 5aacb4 \"Game\"=380\n+378 box 85,67 430x1 ddd9d0\n+379 box 85,85 430x1 6a6560\n+381 box 122,618 756x76 a8a8a8\n+382 box 122,618 756x2 d0d0d0\n+383 box 122,692 756x2 686868\n+384 box 124,620 20x2 d0d0d0\n+385 box 124,690 20x2 686868\n+386 box 126,623 16x16 a8a8a8\n+387 box 126,637 16x1 686868\n+388 box 128,623 14x13 a8a8a8\n+389 box 126,638 16x52 000\n+390 box 144,620 242x72 a8a8a8\n+391 box 144,620 242x2 d0d0d0\n+392 box 144,690 242x2 686868\n+393 box 146,623 238x16 a8a8a8\n+394 box 146,637 238x1 686868\n+395 box 192,625 2x11 686868\n+396 box 240,625 0x11 686868\n+397 box 286,625 2x11 686868\n+398 box 334,625 0x11 686868\n+399 box 146,638 238x52 c4beb4\n+400 box 386,620 228x72 a8a8a8\n+401 box 386,620 228x2 d0d0d0\n+402 box 386,690 228x2 686868\n+403 box 420,624 160x65 b8b4ac\n+404 box 420,624 160x2 6a6560\n+405 box 420,687 160x2 ddd9d0\n+406 box 424,629 74x26 7a8fa0\n+407 box 424,629 74x2 6a6560\n+408 box 424,653 74x2 ddd9d0\n+409 box 502,629 74x26 c0b898\n+410 box 502,629 74x2 ddd9d0\n+411 box 502,653 74x2 6a6560\n+412 box 424,658 74x26 3a9090\n+413 box 424,658 74x2 ddd9d0\n+414 box 424,682 74x2 6a6560\n+415 box 502,658 74x26 b88890\n+416 box 502,658 74x2 ddd9d0\n+417 box 502,682 74x2 6a6560\n+418 box 584,635 22x8 b8b4ac\n+419 box 584,655 22x22 b8b4ac\n+420 box 584,655 22x1 ddd9d0\n+421 box 584,676 22x1 6a6560\n+422 box 614,620 242x72 a8a8a8\n+423 box 614,620 242x2 d0d0d0\n+424 box 614,690 242x2 686868\n+425 box 616,623 238x16 a8a8a8\n+426 box 616,637 238x1 686868\n+427 box 662,625 0x11 686868\n+428 box 708,625 2x11 686868\n+429 box 756,625 0x11 686868\n+430 box 802,625 2x11 686868\n+431 box 616,638 238x52 c4beb4\n+432 box 856,620 20x2 d0d0d0\n+433 box 856,690 20x2 686868\n+434 box 858,623 16x16 a8a8a8\n+435 box 858,637 16x1 686868\n+436 box 860,623 12x13 a8a8a8\n+437 box 858,638 16x52 000\n+438 box 150,642 44x44 c4beb4\n+439 box 196,642 44x44 c4beb4\n+440 box 244,642 44x44 c4beb4\n+441 box 253,654 2x22 d4b040\n+442 box 255,665 21x1 e8c040\n+443 box 290,642 44x44 c4beb4\n+444 box 300,652 25x24 c8a870\n+445 box 312,664 7x6 3a2a1a\n+446 box 338,642 44x44 c4beb4\n+447 box 368,650 2x14 888\n+448 box 394,631 22x22 c4beb4\n+449 box 586,637 18x4 e8e060\n+450 box 588,638 16x2 000\n+451 box 618,642 44x44 c4beb4\n+452 box 628,659 4x14 bbb\n+453 box 666,642 44x44 c4beb4\n+454 box 712,642 44x44 c4beb4\n+455 box 722,668 26x3 c0a868\n+456 box 760,642 44x44 c4beb4\n+457 box 768,651 4x26 7090b0\n+458 box 806,642 44x44 c4beb4\n+459 box 820,660 4x17 c8c8c8\n+460 box 820,660 18x3 ccc\n40 color fff\n43 color c87848\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.0017981800000000001,
+  "end": "done",
+  "warn": [
+   "unsure layer match: 11 pictures, 3 layers"
+  ],
+  "sec": 10.179629250000001
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8069,
+  "outTok": 42,
+  "obsMs": 89.35629100000006,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[500,288]}\n<br>",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00054626,
+  "end": "done",
+  "warn": [],
+  "sec": 4.300539915999998
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 18198,
+  "outTok": 904,
+  "obsMs": 1175.027998999998,
+  "obsBytes": 8388,
+  "log": [
+   "{\"click\":[412,434]}",
+   "{\"click\":[367,344]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1,
+   "skipped-op:1": 1
+  },
+  "obs": [
+   "+2 box 0,0 755x76 a8a8a8\n+3 box 0,0 755x2 d0d0d0\n+4 box 0,74 755x2 686868\n+5 box 2,2 20x2 d0d0d0\n+6 box 2,72 20x2 686868\n+7 box 4,5 16x16 a8a8a8\n+8 box 4,19 16x1 686868\n+9 box 6,5 13x13 a8a8a8 \"−\" underlined\n+11 box 4,20 16x52 000\n+12 box 22,2 242x72 a8a8a8\n+13 box 22,2 242x2 d0d0d0\n+14 box 22,72 242x2 686868\n+15 box 24,5 238x16 a8a8a8\n+16 box 24,19 238x1 686868\n+17 box 70,7 1x11 686868\n+18 box 117,7 1x11 686868\n+19 box 164,7 1x11 686868\n+20 box 211,7 1x11 686868\n+21 box 24,20 238x52 c4beb4\n+22 box 264,2 227x72 a8a8a8\n+23 box 264,2 227x2 d0d0d0\n+24 box 264,72 227x2 686868\n+25 box 297,6 161x65 b8b4ac\n+26 box 297,6 161x2 6a6560\n+27 box 297,69 161x2 ddd9d0\n+28 box 302,11 74x26 7a8fa0\n+29 box 302,11 74x2 6a6560\n+30 box 302,35 74x2 ddd9d0\n+31 \"One\" 309,29\n+32 \"One\" 311,27\n+33 \"One\" 309,27\n+34 \"One\" 311,29\n+35 \"One\" 310,28\n+36 box 379,11 74x26 c0b898\n+37 box 379,11 74x2 ddd9d0\n+38 box 379,35 74x2 6a6560\n+39 \"Two\" 386,29\n+40 \"Two\" 388,27\n+41 \"Two\" 386,27\n+42 \"Two\" 388,29\n+43 \"Two\" 387,28\n+44 box 302,40 74x26 3a9090\n+45 box 302,40 74x2 ddd9d0\n+46 box 302,64 74x2 6a6560\n+47 \"Three\" 309,58\n+48 \"Three\" 311,56\n+49 \"Three\" 309,56\n+50 \"Three\" 311,58\n+51 \"Three\" 310,57\n+52 box 379,40 74x26 b88890\n+53 box 379,40 74x2 ddd9d0\n+54 box 379,64 74x2 6a6560\n+55 \"Four\" 386,58\n+56 \"Four\" 388,56\n+57 \"Four\" 386,56\n+58 \"Four\" 388,58\n+59 \"Four\" 387,57\n+60 box 462,17 22x8 b8b4ac\n+61 box 462,37 22x22 b8b4ac \"EXIT\"=64\n+62 box 462,37 22x1 ddd9d0\n+63 box 462,58 22x1 6a6560\n+65 box 491,2 242x72 a8a8a8\n+66 box 491,2 242x2 d0d0d0\n+67 box 491,72 242x2 686868\n+68 box 493,5 238x16 a8a8a8\n+69 box 493,19 238x1 686868\n+70 box 539,7 1x11 686868\n+71 box 586,7 1x11 686868\n+72 box 633,7 1x11 686868\n+73 box 680,7 1x11 686868\n+74 box 493,20 238x52 c4beb4\n+75 box 733,2 20x2 d0d0d0\n+76 box 733,72 20x2 686868\n+77 box 735,5 16x16 a8a8a8\n+78 box 735,19 16x1 686868\n+79 box 737,5 13x13 a8a8a8 \"+\" underlined\n+81 box 735,20 16x52 000\n+82 box 27,24 44x44 c4beb4\n+83 box 74,24 44x44 c4beb4\n+84 \"DEC\" 86,40\n+85 \"30\" 87,58\n+86 box 121,24 44x44 c4beb4\n+87 box 130,36 2x22 d4b040\n+88 box 132,47 22x1 e8c040\n+89 box 168,24 44x44 c4beb4\n+90 box 178,34 24x24 c8a870\n+91 box 190,46 6x6 3a2a1a\n+92 \"♔\" 180,57\n+93 \"♚\" 193,45\n+94 box 215,24 44x44 c4beb4\n+95 box 245,32 3x14 888\n+96 box 271,13 22x22 c4beb4\n+97 box 464,19 18x4 e8e060\n+98 box 465,20 16x2 000\n+99 box 496,24 44x44 c4beb4\n+100 box 506,41 4x14 bbb\n+101 box 543,24 44x44 c4beb4\n+102 \"T\" 565,60\n+103 \"t\" 571,60\n+104 box 590,24 44x44 c4beb4\n+105 box 599,50 26x3 c0a868\n+106 box 637,24 44x44 c4beb4\n+107 box 646,33 4x26 7090b0\n+108 box 684,24 44x44 c4beb4\n+109 box 697,42 4x17 c8c8c8\n+110 box 697,42 18x3 ccc\n+111 \"♜\" 133,120\n+112 \"♜\" 132,118\n+113 \"♞\" 178,120\n+114 \"♞\" 177,118\n+115 \"♝\" 223,120\n+116 \"♝\" 222,118\n+117 \"♛\" 268,120\n+118 \"♛\" 267,118\n+119 \"♚\" 313,120\n+120 \"♚\" 312,118\n+121 \"♝\" 358,120\n+122 \"♝\" 357,118\n+123 \"♞\" 403,120\n+124 \"♞\" 402,118\n+125 \"♜\" 448,120\n+126 \"♜\" 447,118\n+127 \"♟\" 133,164\n+128 \"♟\" 132,164\n+129 \"♟\" 178,164\n+130 \"♟\" 177,164\n+131 \"♟\" 223,164\n+132 \"♟\" 222,164\n+133 \"♟\" 268,164\n+134 \"♟\" 267,164\n+135 \"♟\" 313,164\n+136 \"♟\" 312,164\n+137 \"♟\" 358,164\n+138 \"♟\" 357,164\n+139 \"♟\" 403,164\n+140 \"♟\" 402,164\n+141 \"♟\" 448,164\n+142 \"♟\" 447,164\n+143 \"♙\" 133,390\n+144 \"♙\" 132,388\n+145 \"♙\" 178,390\n+146 \"♙\" 177,388\n+147 \"♙\" 223,390\n+148 \"♙\" 222,388\n+149 \"♙\" 268,390\n+150 \"♙\" 267,388\n+151 \"♙\" 313,390\n+152 \"♙\" 312,388\n+153 \"♙\" 358,390\n+154 \"♙\" 357,388\n+155 \"♙\" 403,390\n+156 \"♙\" 402,388\n+157 \"♙\" 448,390\n+158 \"♙\" 447,388\n+159 \"♖\" 133,434\n+160 \"♖\" 132,434\n+161 \"♘\" 178,434\n+162 \"♘\" 177,434\n+163 \"♗\" 223,434\n+164 \"♗\" 222,434\n+165 \"♕\" 268,434\n+166 \"♕\" 267,434\n+167 \"♔\" 313,434\n+168 \"♔\" 312,434\n+169 \"♗\" 358,434\n+170 \"♗\" 357,434\n+171 \"♘\" 403,434\n+172 \"♘\" 402,434\n+173 \"♖\" 448,434\n+174 \"♖\" 447,434\n+175 \"a\" 140,453\n+176 \"8\" 120,118\n+177 \"b\" 185,453\n+178 \"7\" 120,164\n+179 \"c\" 230,453\n+180 \"6\" 120,208\n+181 \"d\" 275,453\n+182 \"5\" 120,254\n+183 \"e\" 320,453\n+184 \"4\" 120,298\n+185 \"f\" 366,453\n+186 \"3\" 120,344\n+187 \"g\" 410,453\n+188 \"2\" 120,388\n+189 \"h\" 455,453\n+190 \"1\" 120,434\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "gone 2-9,11-30,36-38,44-46,52-54,60,62,63,65-79,81,83,86,88-91,94-101,104-110\n61 box 471,47 22x18\n82 box 16,16 72x79\n87 box 107,47 2x18\nmove 10,35,39-42,51,55-58,64,80,84,93 +122,+618 uncertain\nmove 31-34,43,47-50,59,85,92,102,103 +123,+618 uncertain\n+191 box 0,0 1000x700 000\n+192 box 16,120 72x79 c4beb4\n+193 box 16,120 72x2 ddd9d0\n+194 box 16,197 72x2 6a6560\n+195 box 20,124 64x56 c4beb4\n+196 box 18,182 68x15 a8a8a8 \"readme.txt\"=198\n+197 box 18,182 68x1 6a6560\n+199 box 16,16 72x2 ddd9d0\n+200 box 16,93 72x2 6a6560\n+201 box 20,20 64x56 c4beb4\n+202 box 32,30 40x26 001a06\n+203 box 33,31 38x24 002a0a\n+204 box 33,50 38x1 003010\n+205 box 48,45 5x3 0ff\n+206 box 48,58 8x5 555\n+207 box 30,28 2x30 555\n+208 box 18,78 68x15 a8a8a8 \"Terminal\"=210\n+209 box 18,78 68x1 6a6560\n+211 box 79,39 442x482 000\n+212 box 80,40 440x480 bab6b0\n+213 box 85,45 430x470 - border 1a1714\n+214 box 80,43 440x2 744529\n+215 box 80,518 440x2 744529\n+216 box 518,40 2x480 744529\n+217 box 83,40 2x480 744529\n+218 box 85,45 430x22 c87848\n+219 box 85,65 430x2 000\n+220 box 85,45 430x2 fff\n+221 box 85,47 22x18 c87848\n+222 box 85,47 22x2 e8a870\n+223 box 85,63 22x2 7a4820\n+224 box 92,55 8x2 2a1800\n+225 box 107,47 364x18 c87848\n+226 box 109,46 360x19 - border fff\n+227 box 469,47 2x18 000\n+228 \"Chess\" 272,61\n+229 \"Chess\" 271,60\n+230 box 471,47 22x2 e8a870\n+231 box 471,63 22x2 7a4820\n+232 \"□\" 479,59\n+233 box 493,47 22x18 c87848 \"✕\"=236\n+234 box 493,47 22x2 e8a870\n+235 box 493,63 22x2 7a4820\n+237 box 85,86 430x429 b8b4ac\n+238 box 118,94 364x2 6a6560\n+239 box 118,456 364x2 ddd9d0\n+240 \"white to move\" 257,474\n+241 box 510,510 10x10 000\n+242 box 85,67 430x19 5aacb4 \"Game\"=245\n+243 box 85,67 430x1 ddd9d0\n+244 box 85,85 430x1 6a6560\n+246 box 122,618 756x76 a8a8a8\n+247 box 122,618 756x2 d0d0d0\n+248 box 122,692 756x2 686868\n+249 box 124,620 20x2 d0d0d0\n+250 box 124,690 20x2 686868\n+251 box 126,623 16x16 a8a8a8\n+252 box 126,637 16x1 686868\n+253 box 128,623 14x13 a8a8a8\n+254 box 126,638 16x52 000\n+255 box 144,620 242x72 a8a8a8\n+256 box 144,620 242x2 d0d0d0\n+257 box 144,690 242x2 686868\n+258 box 146,623 238x16 a8a8a8\n+259 box 146,637 238x1 686868\n+260 box 192,625 2x11 686868\n+261 box 240,625 0x11 686868\n+262 box 286,625 2x11 686868\n+263 box 334,625 0x11 686868\n+264 box 146,638 238x52 c4beb4\n+265 box 386,620 228x72 a8a8a8\n+266 box 386,620 228x2 d0d0d0\n+267 box 386,690 228x2 686868\n+268 box 420,624 160x65 b8b4ac\n+269 box 420,624 160x2 6a6560\n+270 box 420,687 160x2 ddd9d0\n+271 box 424,629 74x26 7a8fa0\n+272 box 424,629 74x2 6a6560\n+273 box 424,653 74x2 ddd9d0\n+274 box 502,629 74x26 c0b898\n+275 box 502,629 74x2 ddd9d0\n+276 box 502,653 74x2 6a6560\n+277 box 424,658 74x26 3a9090\n+278 box 424,658 74x2 ddd9d0\n+279 box 424,682 74x2 6a6560\n+280 box 502,658 74x26 b88890\n+281 box 502,658 74x2 ddd9d0\n+282 box 502,682 74x2 6a6560\n+283 box 584,635 22x8 b8b4ac\n+284 box 584,655 22x22 b8b4ac\n+285 box 584,655 22x1 ddd9d0\n+286 box 584,676 22x1 6a6560\n+287 box 614,620 242x72 a8a8a8\n+288 box 614,620 242x2 d0d0d0\n+289 box 614,690 242x2 686868\n+290 box 616,623 238x16 a8a8a8\n+291 box 616,637 238x1 686868\n+292 box 662,625 0x11 686868\n+293 box 708,625 2x11 686868\n+294 box 756,625 0x11 686868\n+295 box 802,625 2x11 686868\n+296 box 616,638 238x52 c4beb4\n+297 box 856,620 20x2 d0d0d0\n+298 box 856,690 20x2 686868\n+299 box 858,623 16x16 a8a8a8\n+300 box 858,637 16x1 686868\n+301 box 860,623 12x13 a8a8a8\n+302 box 858,638 16x52 000\n+303 box 150,642 44x44 c4beb4\n+304 box 196,642 44x44 c4beb4\n+305 box 244,642 44x44 c4beb4\n+306 box 253,654 2x22 d4b040\n+307 box 255,665 21x1 e8c040\n+308 box 290,642 44x44 c4beb4\n+309 box 300,652 25x24 c8a870\n+310 box 312,664 7x6 3a2a1a\n+311 box 338,642 44x44 c4beb4\n+312 box 368,650 2x14 888\n+313 box 394,631 22x22 c4beb4\n+314 box 586,637 18x4 e8e060\n+315 box 588,638 16x2 000\n+316 box 618,642 44x44 c4beb4\n+317 box 628,659 4x14 bbb\n+318 box 666,642 44x44 c4beb4\n+319 box 712,642 44x44 c4beb4\n+320 box 722,668 26x3 c0a868\n+321 box 760,642 44x44 c4beb4\n+322 box 768,651 4x26 7090b0\n+323 box 806,642 44x44 c4beb4\n+324 box 820,660 4x17 c8c8c8\n+325 box 820,660 18x3 ccc\n61 color c87848\n87 color fff\ncell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "move 113,114 -45,+90\nmove 171,172 -45,-90\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.0013968000000000001,
+  "end": "done",
+  "warn": [
+   "unsure layer match: 11 pictures, 3 layers"
+  ],
+  "sec": 9.132375166999998
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 6236,
+  "outTok": 619,
+  "obsMs": 409.15699999999924,
+  "obsBytes": 1973,
+  "log": [
+   "{\"click\":[120,294]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=51\n+43 \"Alpha\" 188,274\n+44 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+46 box 622,262 8x14 2e8b57\n+47 box 714,262 157x14 000\n+48 box 714,262 4x14 161a26\n+49 \"0%\" 912,272\n+50 \"↓\" 42,273\n+52 \"YYYY-MM-DD\" 371,272\n+53 box 634,262 6x14 - border 2e8b57\n+54 box 644,262 8x14 - border 2e8b57\n+55 box 692,262 12x14 - border 6c7288\n+56 box 947,264 9x9 6c7288"
+  ],
+  "cost": 0.00069502,
+  "end": "done",
+  "warn": [],
+  "sec": 7.4909533329999975
+ },
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8153,
+  "outTok": 81,
+  "obsMs": 107.14733299999352,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[80,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0005742,
+  "end": "done",
+  "warn": [],
+  "sec": 3.6792830830000023
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14812,
+  "outTok": 412,
+  "obsMs": 570.1850419999937,
+  "obsBytes": 6838,
+  "log": [
+   "{\"click\":[72,72]}",
+   ": The menu is open. \"To UPPERCASE\" row with \"Both\" at 218,171. Click the \"Both\" option.\n\n{\"click\":[218,171]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125-132,134-141,143-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 277,173 22x19\n123 box 770,173 22x19\n223 box 20,58 104x28\nmove 120,124 +33,+0\nmove 133,142 -2,-27\n+257 \". THE SUBSCRIPTION FE\" 299,188\n+258 \". THE SUBSCRIPTION FE\" 792,188\n+259 box 415,613 169x32 f0f6fc \"Applied upper (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"CORPORATE AGREEMENT V1.\"\n120=\"21\"\n122=\"CORPORATE AGREEMENT V1.\"\n124=\"31\"\n223 border 388bfd"
+  ],
+  "cost": 0.00063206,
+  "end": "done",
+  "warn": [],
+  "sec": 5.8971045419999975
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24765,
+  "outTok": 101,
+  "obsMs": 175.73416599999473,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[74,268]}",
+   "The task input is shown under Beta with focus not yet confirmed, so I'll click it first.\n\n{\"click\":[500,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0012879900000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 7.190307667000001
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 14932,
+  "outTok": 452,
+  "obsMs": 603.8185829999966,
+  "obsBytes": 6947,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[100,143]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x700 0b0e14\n+2 box 0,100 1000x69 181f2c\n+3 box 20,106 88x23 0b0e14 \"Ignore Case\"\n+5 box 116,106 84x23 0b0e14 \"Ignore Trim\"\n+7 box 208,106 100x23 0b0e14 \"Ignore Spaces\"\n+9 box 316,106 85x23 0b0e14 \"Blank Lines\"\n+11 box 410,106 90x22 388bfd \"Format Diffs\"\n+13 box 508,106 83x23 0b0e14 \"Word Wrap\"\n+15 box 603,106 119x24 0b0e14 \"Word Level\"\n+17 box 730,108 172x20 0b0e14\n+18 \"Regex:\" 739,122\n+19 \"e.g. ^\\/\\/.+\" 783,122\n+20 box 20,142 33x20 2ea043 \"+1\"\n+22 box 61,142 32x20 f85149 \"-0\"\n+24 box 101,142 33x20 d29922 \"~4\"\n+26 box 142,142 84x20 0b0e14 \"18% Match\"\n+28 box 0,632 1000x68 121720\n+29 box 20,641 35x28 181f2c \"|◀\"\n+31 box 61,641 60x28 181f2c \"◀ Prev\"\n+33 box 127,643 158x24 181f2c \"1 of 2 Differences\"\n+35 box 291,643 59x25 181f2c \"Next ▶\"\n+37 box 356,643 33x25 181f2c \"▶|\"\n+39 box 399,646 1x18 fff\n+40 box 410,643 70x24 181f2c \"Chunk →\"\n+42 box 486,643 70x24 181f2c \"← Chunk\"\n+44 \"Developed by\" 20,689\n+45 \"Jayanth\" 102,689\n+46 \"with\" 150,689\n+47 \"Antigravity\" 181,689\n+48 \"•\" 259,689\n+49 \"Air-Gapped Privacy\" 275,689 underlined\n+50 \"•\" 390,689\n+51 \"Shortcuts (?)\" 406,689 underlined\n+52 box 0,169 980x463 0b0e14\n+53 box 0,169 46x27 d29922 \"1\"=117\n+54 box 46,169 26x27 d29922 \"→\"=188\n+55 box 72,169 415x27 d29922 \"Corporate Agreement v1.\"=118\n+56 box 487,169 6x27 fff\n+57 box 493,169 26x27 d29922 \"←\"=189\n+58 box 519,169 46x27 d29922 \"1\"=121\n+59 box 565,169 415x27 d29922 \"Corporate Agreement v1.\"=122\n+60 box 0,196 46x27 d29922 \"2\"=125\n+61 box 46,196 26x27 d29922 \"→\"=190\n+62 box 72,196 415x27 d29922\n+63 box 487,196 6x27 fff\n+64 box 493,196 26x27 d29922 \"←\"=191\n+65 box 519,196 46x27 d29922 \"2\"=134\n+66 box 565,196 415x27 d29922\n+67 box 0,223 46x27 d29922 \"3\"=143\n+68 box 46,223 26x27 d29922 \"→\"=192\n+69 box 72,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=144\n+70 box 487,223 6x27 fff\n+71 box 493,223 26x27 d29922 \"←\"=193\n+72 box 519,223 46x27 d29922 \"3\"=148\n+73 box 565,223 415x27 d29922 \"2. Maximum API throughput formula: E = mc2 under\"=149\n+74 box 0,250 46x55 0e121a \"4\"=155\n+75 box 46,250 26x55 0e121a\n+76 box 487,250 6x55 fff\n+77 box 493,250 26x55 0e121a\n+78 box 519,250 46x55 0e121a \"4\"=161\n+79 box 0,305 46x27 d29922 \"5\"=169\n+80 box 46,305 26x27 d29922 \"→\"=194\n+81 box 72,305 415x27 d29922 \"4. Legacy endpoint v1 deprecated\"=170\n+82 box 487,305 6x27 fff\n+83 box 493,305 26x27 d29922 \"←\"=195\n+84 box 519,305 46x27 d29922 \"5\"=171\n+85 box 565,305 415x27 d29922 \"4. Legacy endpoint v1\"=172\n+86 box 0,332 46x74 808080\n+87 box 46,332 26x74 808080\n+88 box 72,332 415x74 808080\n+89 box 487,332 6x74 fff\n+90 box 493,332 26x74 2ea043\n+91 box 519,332 46x74 2ea043\n+92 box 565,332 415x74 2ea043\n+93 box 46,169 1x27 fff\n+94 box 72,169 1x27 fff\n+95 box 519,169 1x27 fff\n+96 box 565,169 1x27 fff\n+97 box 46,196 1x27 fff\n+98 box 72,196 1x27 fff\n+99 box 519,196 1x27 fff\n+100 box 565,196 1x27 fff\n+101 box 46,223 1x27 fff\n+102 box 72,223 1x27 fff\n+103 box 519,223 1x27 fff\n+104 box 565,223 1x27 fff\n+105 box 46,250 1x55 fff\n+106 box 72,250 1x55 fff\n+107 box 519,250 1x55 fff\n+108 box 565,250 1x55 fff\n+109 box 46,305 1x27 fff\n+110 box 72,305 1x27 fff\n+111 box 519,305 1x27 fff\n+112 box 565,305 1x27 fff\n+113 box 46,332 1x74 fff\n+114 box 72,332 1x74 fff\n+115 box 519,332 1x74 fff\n+116 box 565,332 1x74 fff\n+119 box 244,173 15x19 f85149 \"2\" struck\n+123 box 737,173 15x19 2ea043 \"3\"\n+126 \"1. The subscription fee is $\" 82,215\n+127 box 256,200 34x19 f85149\n+128 \"500\" 259,215 struck\n+129 \"per month with\" 290,215\n+130 box 395,200 24x19 f85149\n+131 \"30\" 398,215 struck\n+132 \"-day n\" 419,215\n+133 \"…\" 461,215\n+135 \"1. The subscription fee is $\" 576,215\n+136 box 749,200 34x19 2ea043\n+137 \"650\" 752,215\n+138 \"per month with\" 783,215\n+139 box 888,200 24x19 2ea043\n+140 \"45\" 891,215\n+141 \"-day n\" 912,215\n+142 \"…\" 954,215\n+145 box 422,227 66x19 f85149\n+146 \"stand\" 425,242 struck\n+147 \"…\" 463,242\n+150 box 915,227 39x19 2ea043\n+151 \"peak\" 918,242\n+152 box 954,227 9x19 2ea043\n+153 box 963,227 35x19 2ea043\n+154 \"…\" 951,242\n+156 \"3. Chemical reagent required: H\" 82,269\n+157 \"2\" 288,273\n+158 \"O and\" 295,269\n+159 \"99.9% Pure Nitrogen\" 337,269\n+160 \".\" 473,269\n+162 \"3. Chemical reagent required: H\" 576,269\n+163 \"2\" 781,273\n+164 \"O and\" 788,269\n+165 \"її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ\" 830,269\n+166 \".\" 976,269\n+167 box 582,281 50x22 8250df \"Format\"\n+173 box 721,309 16x19 2ea043 \"&\"\n+175 box 737,309 10x19 2ea043\n+176 box 747,309 22x19 2ea043 \"v2\"\n+178 box 769,309 10x19 2ea043 \"deprecated\"\n+180 \"6\" 549,347\n+181 box 576,336 400x19 2ea043\n+182 \"5.\" 576,374\n+183 \"New: Webhook notifications enabled\" 592,374\n+184 box 178,382 401x19 2ea043\n+185 box 1,170 978x25 - border 388bfd\n+186 box 1,197 978x25 - border 388bfd\n+187 box 1,224 978x25 - border 388bfd\n+196 \"←\" 499,350\n+197 box 980,169 20x463 fff\n+198 box 981,169 19x3 d29922\n+199 box 981,246 19x3 d29922\n+200 box 981,323 19x3 d29922\n+201 box 981,478 19x3 d29922\n+202 box 981,555 19x3 3fb950\n+203 box 0,0 1000x100 121720\n+204 box 20,10 32x32 181f2c\n+205 \"Local Differ & Document Suite\" 64,25\n+206 \"Developed by Jayanth with Antigravity\" 64,41\n+207 box 295,16 104x21 2ea043 \"100% Offline\"=209\n+208 box 305,23 6x6 3fb950\n+210 box 133,57 114x29 181f2c \"Switch texts\"\n+212 box 255,55 441x34 0b0e14\n+213 box 259,59 99x26 181f2c \"Split View\"\n+215 \"Unified View\" 392,76\n+216 box 477,59 113x26 181f2c \"Rich Format\"\n+218 \"Edit Mode\" 624,76\n+219 box 740,57 75x29 181f2c \"Clear\"\n+221 box 906,57 33x29 181f2c\n+222 box 947,57 33x29 181f2c\n+223 box 20,58 104x28 1c2433 \"Edit texts ... ▾\"\n+225 box 824,58 74x28 388bfd \"Export ▾\"",
+   "223 box 20,57 105x29\n+227 box 20,92 240x480 181f2c\n+228 box 21,419 238x1 fff\n+229 \"APPLY TO: BOTH PANES\" 35,116\n+230 \"To lowercase\" 35,143\n+231 \"Both\" 218,142\n+232 \"To UPPERCASE\" 35,172\n+233 \"Both\" 218,171\n+234 \"Capitalize / Title Case\" 35,201\n+235 \"Both\" 218,200\n+236 \"Sort lines (A to Z)\" 35,230\n+237 \"Natural\" 198,229\n+238 \"Sort lines (Z to A)\" 35,259\n+239 \"Reverse\" 198,258\n+240 \"Replace line breaks with\" 35,288\n+241 \"spaces\" 35,303\n+242 \"Unwrap\" 204,295\n+243 \"Remove excess white\" 35,332\n+244 \"space\" 35,347\n+245 \"Collapse\" 191,339\n+246 \"Remove empty / blank lines\" 35,376\n+247 \"Remove duplicate lines\" 35,405\n+248 \"TARGETED SCOPE\" 35,441\n+249 \"Lowercase (Left Only)\" 35,468\n+250 \"Left\" 218,467\n+251 \"Lowercase (Right Only)\" 35,497\n+252 \"Right\" 211,496\n+253 \"Sort A-Z (Left Only)\" 35,526\n+254 \"Left\" 218,525\n+255 \"Sort A-Z (Right Only)\" 35,555\n+256 \"Right\" 211,554\n223 border -",
+   "gone 60-92,97-116,125,127,129,131,132,134,136,138-141,143-152,154-184,186,187,190-196,199-202,227-256\n26 box 142,142 77x20\n119 box 241,173 21x19\n123 box 734,173 22x19\n130 box 426,173 34x19\n153 box 920,173 33x19\n223 box 20,58 104x28\nmove 120,124 -3,+0\nmove 126,135 +180,-27\nmove 128,137 +170,-27\nmove 133,142 +3,-27\n+257 box 417,613 166x32 f0f6fc \"Applied lower (both)\"\n21=\"+0\"\n25=\"~1\"\n27=\"0% Match\"\n34=\"1 of 1 Differences\"\n118=\"corporate agreement v1.\"\n120=\"21\"\n122=\"corporate agreement v1.\"\n124=\"31\"\n126=\". the subscription fee is $\"\n135=\". the subscription fee is $\"\n223 border 388bfd"
+  ],
+  "cost": 0.0006768200000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 6.028421667000003
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8145,
+  "outTok": 77,
+  "obsMs": 136.08087500000693,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[73,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00057136,
+  "end": "done",
+  "warn": [],
+  "sec": 4.4031554160000015
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 7,
+  "badReplies": 0,
+  "inTok": 21005,
+  "outTok": 602,
+  "obsMs": 847.3167929999981,
+  "obsBytes": 2692,
+  "log": [
+   "{\"click\":[60,294]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[188,274]}",
+   "{\"click\":[188,274]}",
+   "{\"click\":[70,272]}",
+   "{\"click\":[120,326]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "+1 box 0,0 1000x761 e7e9ef\n+2 box 20,444 960x1 d6dae4\n+3 \"Projects\" 20,73\n+4 box 850,72 130x26 fbfbfd \"Star on GitHub\"\n+6 box 20,122 960x38 fbfbfd \"Filter by project or task name\"\n+8 box 20,179 960x77 fbfbfd\n+9 \"No projects yet. Add one below to start tracking it.\" 338,223\n+10 box 20,307 960x1 d6dae4\n+11 \"Add a project, press Enter\" 34,294\n+12 \"COMPLETED\" 34,352\n+13 \"Completed projects will go here.\" 35,392\n+14 box 20,458 92x32 fbfbfd\n+15 \"+\" 36,477\n+16 \"BACKUP\" 51,477\n+17 \"Completion and importance are averaged from a project's tasks. A project with no tasks yet sets both by hand. Click a row to open it.\" 20,528\n+18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 20,546\n+19 \"The arrow on the left moves a row down one place. Note adds a comment to any row.\" 20,564\n+20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 20,582\n+21 \"Everything saves as you type.\" 20,599\n+22 box 0,696 1000x65 fbfbfd\n+23 box 0,696 1000x1 d6dae4\n+24 \"To restore a single project, mark any task as unfinished.\" 109,352",
+   "10 color 2e5bd8",
+   "gone 8,9,22,23\n1 box 0,0 1000x829\nmove 2,14-20 +0,+68\nmove 3 +0,-8\nmove 10-13,21,24 +0,+69\n+25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 20,97\n+26 \"0 LATE\" 410,97\n+27 box 20,208 960x1 d6dae4\n+28 \"▼\" 34,194\n+29 \"Ungrouped\" 52,194\n+30 \"1 project\" 143,194\n+31 \"SORT\" 801,192\n+32 box 836,199 130x1 d6dae4\n+33 \"NEEDS ATTENTION\" 842,192\n+34 \"PROJECT\" 94,231\n+35 \"DUE DATE\" 372,231\n+36 \"LEFT\" 476,231\n+37 \"IMPORTANCE\" 597,231\n+38 \"COMPLETION\" 692,231\n+39 \"%\" 921,231\n+40 box 20,243 960x52 d6dae4\n+41 \"▶\" 70,272\n+42 box 98,260 80x18 e7e9ef \"area\"=51\n+43 \"Beta\" 188,274\n+44 box 320,262 38x14 - border d6dae4 \"NOTE\"\n+46 box 622,262 8x14 2e8b57\n+47 box 714,262 157x14 000\n+48 box 714,262 4x14 161a26\n+49 \"0%\" 912,272\n+50 \"↓\" 42,273\n+52 \"YYYY-MM-DD\" 371,272\n+53 box 634,262 6x14 - border 2e8b57\n+54 box 644,262 8x14 - border 2e8b57\n+55 box 692,262 12x14 - border 6c7288\n+56 box 947,264 9x9 6c7288",
+   "+57 box 188,281 123x1 2e5bd8\n10 color d6dae4",
+   "no change",
+   "gone 21,57\n1 box 0,0 1000x885\n40 box 20,243 960x107\nmove 2,14-20 +0,+56\nmove 10-13,24 +0,+55\nmove 41 +2,-8\n+58 box 23,294 956x1 d6dae4\n+59 box 71,334 894x1 d6dae4\n+60 \"Add a task, press Enter\" 71,326\n41 color 161a26",
+   "59 color 2e5bd8",
+   "gone 18-20\n1 box 0,0 1000x923\n40 box 20,243 960x146\n46 box 622,312 8x12\n53 box 634,312 6x12\n54 box 644,312 8x12\n55 box 692,312 12x12\nmove 2,14-16,60 +0,+38\nmove 10-13,17,24,59 +0,+39\nmove 47,48 +0,+49\n+61 box 622,262 8x14 2e8b57\n+62 box 691,262 180x14 dfe3ec\n+63 box 99,329 212x1 d6dae4\n+64 \"Research\" 99,323\n+65 box 320,310 38x16 - border d6dae4 \"NOTE\"\n+67 \"0%\" 912,321\n+68 \"↓\" 76,322\n+69 \"YYYY-MM-DD\" 371,321\n+70 box 947,314 9x9 6c7288"
+  ],
+  "cost": 0.0009479700000000001,
+  "end": "done",
+  "warn": [],
+  "sec": 12.245201709000002
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8310,
+  "outTok": 181,
+  "obsMs": 355.49737400000595,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[320,376]}",
+   "{\"click\":[322,297]}",
+   "The pawn has moved from e2 to e4, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00089025,
+  "end": "done",
+  "warn": [],
+  "sec": 4.858084499999997
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 15768,
+  "outTok": 643,
+  "obsMs": 338.9350429999977,
+  "obsBytes": 5987,
+  "log": [
+   "{\"click\":[322,388]}",
+   "{\"click\":[322,298]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "+2 box 0,0 1000x700 000\n+3 box 16,120 72x79 c4beb4\n+4 box 16,120 72x2 ddd9d0\n+5 box 16,197 72x2 6a6560\n+6 box 20,124 64x56 c4beb4\n+7 box 18,182 68x15 a8a8a8 \"readme.txt\"=9\n+8 box 18,182 68x1 6a6560\n+10 box 16,16 72x79 c4beb4\n+11 box 16,16 72x2 ddd9d0\n+12 box 16,93 72x2 6a6560\n+13 box 20,20 64x56 c4beb4\n+14 box 32,30 40x26 001a06\n+15 box 33,31 38x24 002a0a\n+16 box 33,50 38x1 003010\n+17 box 48,45 5x3 0ff\n+18 box 48,58 8x5 555\n+19 box 30,28 2x30 555\n+20 box 18,78 68x15 a8a8a8 \"Terminal\"=22\n+21 box 18,78 68x1 6a6560\n+23 box 79,39 442x482 000\n+24 box 80,40 440x480 bab6b0\n+25 box 85,45 430x470 - border 1a1714\n+26 box 80,43 440x2 744529\n+27 box 80,518 440x2 744529\n+28 box 518,40 2x480 744529\n+29 box 83,40 2x480 744529\n+30 box 85,45 430x22 c87848\n+31 box 85,65 430x2 000\n+32 box 85,45 430x2 fff\n+33 box 85,47 22x18 c87848\n+34 box 85,47 22x2 e8a870\n+35 box 85,63 22x2 7a4820\n+36 box 92,55 8x2 2a1800\n+37 box 107,47 364x18 c87848\n+38 box 109,46 360x19 - border fff\n+39 box 469,47 2x18 000\n+40 box 107,47 2x18 fff\n+41 \"Chess\" 272,61\n+42 \"Chess\" 271,60\n+43 box 471,47 22x18 c87848 \"□\"=46\n+44 box 471,47 22x2 e8a870\n+45 box 471,63 22x2 7a4820\n+47 box 493,47 22x18 c87848 \"✕\"=50\n+48 box 493,47 22x2 e8a870\n+49 box 493,63 22x2 7a4820\n+51 box 85,86 430x429 b8b4ac\n+52 box 118,94 364x2 6a6560\n+53 box 118,456 364x2 ddd9d0\n+54 \"white to move\" 257,474\n+55 box 510,510 10x10 000\n+56 box 85,67 430x19 5aacb4 \"Game\"=59\n+57 box 85,67 430x1 ddd9d0\n+58 box 85,85 430x1 6a6560\n+60 box 122,618 756x76 a8a8a8\n+61 box 122,618 756x2 d0d0d0\n+62 box 122,692 756x2 686868\n+63 box 124,620 20x2 d0d0d0\n+64 box 124,690 20x2 686868\n+65 box 126,623 16x16 a8a8a8\n+66 box 126,637 16x1 686868\n+67 box 128,623 14x13 a8a8a8 \"−\" underlined\n+69 box 126,638 16x52 000\n+70 box 144,620 242x72 a8a8a8\n+71 box 144,620 242x2 d0d0d0\n+72 box 144,690 242x2 686868\n+73 box 146,623 238x16 a8a8a8\n+74 box 146,637 238x1 686868\n+75 box 192,625 2x11 686868\n+76 box 240,625 0x11 686868\n+77 box 286,625 2x11 686868\n+78 box 334,625 0x11 686868\n+79 box 146,638 238x52 c4beb4\n+80 box 386,620 228x72 a8a8a8\n+81 box 386,620 228x2 d0d0d0\n+82 box 386,690 228x2 686868\n+83 box 420,624 160x65 b8b4ac\n+84 box 420,624 160x2 6a6560\n+85 box 420,687 160x2 ddd9d0\n+86 box 424,629 74x26 7a8fa0\n+87 box 424,629 74x2 6a6560\n+88 box 424,653 74x2 ddd9d0\n+89 \"One\" 432,647\n+90 \"One\" 434,645\n+91 \"One\" 432,645\n+92 \"One\" 434,647\n+93 \"One\" 432,646\n+94 box 502,629 74x26 c0b898\n+95 box 502,629 74x2 ddd9d0\n+96 box 502,653 74x2 6a6560\n+97 \"Two\" 508,647\n+98 \"Two\" 510,645\n+99 \"Two\" 508,645\n+100 \"Two\" 510,647\n+101 \"Two\" 510,646\n+102 box 424,658 74x26 3a9090\n+103 box 424,658 74x2 ddd9d0\n+104 box 424,682 74x2 6a6560\n+105 \"Three\" 432,676\n+106 \"Three\" 434,674\n+107 \"Three\" 432,674\n+108 \"Three\" 434,676\n+109 \"Three\" 432,675\n+110 box 502,658 74x26 b88890\n+111 box 502,658 74x2 ddd9d0\n+112 box 502,682 74x2 6a6560\n+113 \"Four\" 508,676\n+114 \"Four\" 510,674\n+115 \"Four\" 508,674\n+116 \"Four\" 510,676\n+117 \"Four\" 510,675\n+118 box 584,635 22x8 b8b4ac\n+119 box 584,655 22x22 b8b4ac \"EXIT\"=122\n+120 box 584,655 22x1 ddd9d0\n+121 box 584,676 22x1 6a6560\n+123 box 614,620 242x72 a8a8a8\n+124 box 614,620 242x2 d0d0d0\n+125 box 614,690 242x2 686868\n+126 box 616,623 238x16 a8a8a8\n+127 box 616,637 238x1 686868\n+128 box 662,625 0x11 686868\n+129 box 708,625 2x11 686868\n+130 box 756,625 0x11 686868\n+131 box 802,625 2x11 686868\n+132 box 616,638 238x52 c4beb4\n+133 box 856,620 20x2 d0d0d0\n+134 box 856,690 20x2 686868\n+135 box 858,623 16x16 a8a8a8\n+136 box 858,637 16x1 686868\n+137 box 860,623 12x13 a8a8a8 \"+\" underlined\n+139 box 858,638 16x52 000\n+140 box 150,642 44x44 c4beb4\n+141 box 196,642 44x44 c4beb4\n+142 \"DEC\" 208,658\n+143 \"30\" 210,676\n+144 box 244,642 44x44 c4beb4\n+145 box 253,654 2x22 d4b040\n+146 box 255,665 21x1 e8c040\n+147 box 290,642 44x44 c4beb4\n+148 box 300,652 25x24 c8a870\n+149 box 312,664 7x6 3a2a1a\n+150 \"♔\" 303,675\n+151 \"♚\" 315,663\n+152 box 338,642 44x44 c4beb4\n+153 box 368,650 2x14 888\n+154 box 394,631 22x22 c4beb4\n+155 box 586,637 18x4 e8e060\n+156 box 588,638 16x2 000\n+157 box 618,642 44x44 c4beb4\n+158 box 628,659 4x14 bbb\n+159 box 666,642 44x44 c4beb4\n+160 \"T\" 688,678\n+161 \"t\" 694,678\n+162 box 712,642 44x44 c4beb4\n+163 box 722,668 26x3 c0a868\n+164 box 760,642 44x44 c4beb4\n+165 box 768,651 4x26 7090b0\n+166 box 806,642 44x44 c4beb4\n+167 box 820,660 4x17 c8c8c8\n+168 box 820,660 18x3 ccc\n+169 \"♜\" 133,120\n+170 \"♜\" 132,118\n+171 \"♞\" 178,120\n+172 \"♞\" 177,118\n+173 \"♝\" 223,120\n+174 \"♝\" 222,118\n+175 \"♛\" 268,120\n+176 \"♛\" 267,118\n+177 \"♚\" 313,120\n+178 \"♚\" 312,118\n+179 \"♝\" 358,120\n+180 \"♝\" 357,118\n+181 \"♞\" 403,120\n+182 \"♞\" 402,118\n+183 \"♜\" 448,120\n+184 \"♜\" 447,118\n+185 \"♟\" 133,164\n+186 \"♟\" 132,164\n+187 \"♟\" 178,164\n+188 \"♟\" 177,164\n+189 \"♟\" 223,164\n+190 \"♟\" 222,164\n+191 \"♟\" 268,164\n+192 \"♟\" 267,164\n+193 \"♟\" 313,164\n+194 \"♟\" 312,164\n+195 \"♟\" 358,164\n+196 \"♟\" 357,164\n+197 \"♟\" 403,164\n+198 \"♟\" 402,164\n+199 \"♟\" 448,164\n+200 \"♟\" 447,164\n+201 \"♙\" 133,390\n+202 \"♙\" 132,388\n+203 \"♙\" 178,390\n+204 \"♙\" 177,388\n+205 \"♙\" 223,390\n+206 \"♙\" 222,388\n+207 \"♙\" 268,390\n+208 \"♙\" 267,388\n+209 \"♙\" 313,390\n+210 \"♙\" 312,388\n+211 \"♙\" 358,390\n+212 \"♙\" 357,388\n+213 \"♙\" 403,390\n+214 \"♙\" 402,388\n+215 \"♙\" 448,390\n+216 \"♙\" 447,388\n+217 \"♖\" 133,434\n+218 \"♖\" 132,434\n+219 \"♘\" 178,434\n+220 \"♘\" 177,434\n+221 \"♗\" 223,434\n+222 \"♗\" 222,434\n+223 \"♕\" 268,434\n+224 \"♕\" 267,434\n+225 \"♔\" 313,434\n+226 \"♔\" 312,434\n+227 \"♗\" 358,434\n+228 \"♗\" 357,434\n+229 \"♘\" 403,434\n+230 \"♘\" 402,434\n+231 \"♖\" 448,434\n+232 \"♖\" 447,434\n+233 \"a\" 140,453\n+234 \"8\" 120,118\n+235 \"b\" 185,453\n+236 \"7\" 120,164\n+237 \"c\" 230,453\n+238 \"6\" 120,208\n+239 \"d\" 275,453\n+240 \"5\" 120,254\n+241 \"e\" 320,453\n+242 \"4\" 120,298\n+243 \"f\" 366,453\n+244 \"3\" 120,344\n+245 \"g\" 410,453\n+246 \"2\" 120,388\n+247 \"h\" 455,453\n+248 \"1\" 120,434\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "move 171,172 -45,+90\nmove 209,210 +0,-90\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.00070449,
+  "end": "done",
+  "warn": [],
+  "sec": 6.811735499999995
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8450,
+  "outTok": 265,
+  "obsMs": 240.10487600000488,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,415]}",
+   "{\"click\":[367,343]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00095379,
+  "end": "done",
+  "warn": [],
+  "sec": 4.608386249999996
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 20318,
+  "outTok": 785,
+  "obsMs": 956.9328339999993,
+  "obsBytes": 8782,
+  "log": [
+   "{\"click\":[412,434]}",
+   "{\"click\":[368,344]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1,
+   "skipped-op:1": 1
+  },
+  "obs": [
+   "+2 box 0,0 755x76 a8a8a8\n+3 box 0,0 755x2 d0d0d0\n+4 box 0,74 755x2 686868\n+5 box 2,2 20x2 d0d0d0\n+6 box 2,72 20x2 686868\n+7 box 4,5 16x16 a8a8a8\n+8 box 4,19 16x1 686868\n+9 box 6,5 13x13 a8a8a8 \"−\" underlined\n+11 box 4,20 16x52 000\n+12 box 22,2 242x72 a8a8a8\n+13 box 22,2 242x2 d0d0d0\n+14 box 22,72 242x2 686868\n+15 box 24,5 238x16 a8a8a8\n+16 box 24,19 238x1 686868\n+17 box 70,7 1x11 686868\n+18 box 117,7 1x11 686868\n+19 box 164,7 1x11 686868\n+20 box 211,7 1x11 686868\n+21 box 24,20 238x52 c4beb4\n+22 box 264,2 227x72 a8a8a8\n+23 box 264,2 227x2 d0d0d0\n+24 box 264,72 227x2 686868\n+25 box 297,6 161x65 b8b4ac\n+26 box 297,6 161x2 6a6560\n+27 box 297,69 161x2 ddd9d0\n+28 box 302,11 74x26 7a8fa0\n+29 box 302,11 74x2 6a6560\n+30 box 302,35 74x2 ddd9d0\n+31 \"One\" 309,29\n+32 \"One\" 311,27\n+33 \"One\" 309,27\n+34 \"One\" 311,29\n+35 \"One\" 310,28\n+36 box 379,11 74x26 c0b898\n+37 box 379,11 74x2 ddd9d0\n+38 box 379,35 74x2 6a6560\n+39 \"Two\" 386,29\n+40 \"Two\" 388,27\n+41 \"Two\" 386,27\n+42 \"Two\" 388,29\n+43 \"Two\" 387,28\n+44 box 302,40 74x26 3a9090\n+45 box 302,40 74x2 ddd9d0\n+46 box 302,64 74x2 6a6560\n+47 \"Three\" 309,58\n+48 \"Three\" 311,56\n+49 \"Three\" 309,56\n+50 \"Three\" 311,58\n+51 \"Three\" 310,57\n+52 box 379,40 74x26 b88890\n+53 box 379,40 74x2 ddd9d0\n+54 box 379,64 74x2 6a6560\n+55 \"Four\" 386,58\n+56 \"Four\" 388,56\n+57 \"Four\" 386,56\n+58 \"Four\" 388,58\n+59 \"Four\" 387,57\n+60 box 462,17 22x8 b8b4ac\n+61 box 462,37 22x22 b8b4ac \"EXIT\"=64\n+62 box 462,37 22x1 ddd9d0\n+63 box 462,58 22x1 6a6560\n+65 box 491,2 242x72 a8a8a8\n+66 box 491,2 242x2 d0d0d0\n+67 box 491,72 242x2 686868\n+68 box 493,5 238x16 a8a8a8\n+69 box 493,19 238x1 686868\n+70 box 539,7 1x11 686868\n+71 box 586,7 1x11 686868\n+72 box 633,7 1x11 686868\n+73 box 680,7 1x11 686868\n+74 box 493,20 238x52 c4beb4\n+75 box 733,2 20x2 d0d0d0\n+76 box 733,72 20x2 686868\n+77 box 735,5 16x16 a8a8a8\n+78 box 735,19 16x1 686868\n+79 box 737,5 13x13 a8a8a8 \"+\" underlined\n+81 box 735,20 16x52 000\n+82 box 27,24 44x44 c4beb4\n+83 box 74,24 44x44 c4beb4\n+84 \"DEC\" 86,40\n+85 \"30\" 87,58\n+86 box 121,24 44x44 c4beb4\n+87 box 130,36 2x22 d4b040\n+88 box 132,47 22x1 e8c040\n+89 box 168,24 44x44 c4beb4\n+90 box 178,34 24x24 c8a870\n+91 box 190,46 6x6 3a2a1a\n+92 \"♔\" 180,57\n+93 \"♚\" 193,45\n+94 box 215,24 44x44 c4beb4\n+95 box 245,32 3x14 888\n+96 box 271,13 22x22 c4beb4\n+97 box 464,19 18x4 bdb526\n+98 box 465,20 16x2 000\n+99 box 496,24 44x44 c4beb4\n+100 box 506,41 4x14 bbb\n+101 box 543,24 44x44 c4beb4\n+102 \"T\" 565,60\n+103 \"t\" 571,60\n+104 box 590,24 44x44 c4beb4\n+105 box 599,50 26x3 c0a868\n+106 box 637,24 44x44 c4beb4\n+107 box 646,33 4x26 7090b0\n+108 box 684,24 44x44 c4beb4\n+109 box 697,42 4x17 c8c8c8\n+110 box 697,42 18x3 ccc\n+111 box 122,618 756x76 a8a8a8\n+112 box 122,618 756x2 d0d0d0\n+113 box 122,692 756x2 686868\n+114 box 124,620 20x2 d0d0d0\n+115 box 124,690 20x2 686868\n+116 box 126,623 16x16 a8a8a8\n+117 box 126,637 16x1 686868\n+118 box 128,623 14x13 a8a8a8 \"−\" underlined\n+120 box 126,638 16x52 000\n+121 box 144,620 242x72 a8a8a8\n+122 box 144,620 242x2 d0d0d0\n+123 box 144,690 242x2 686868\n+124 box 146,623 238x16 a8a8a8\n+125 box 146,637 238x1 686868\n+126 box 192,625 2x11 686868\n+127 box 240,625 0x11 686868\n+128 box 286,625 2x11 686868\n+129 box 334,625 0x11 686868\n+130 box 146,638 238x52 c4beb4\n+131 box 386,620 228x72 a8a8a8\n+132 box 386,620 228x2 d0d0d0\n+133 box 386,690 228x2 686868\n+134 box 420,624 160x65 b8b4ac\n+135 box 420,624 160x2 6a6560\n+136 box 420,687 160x2 ddd9d0\n+137 box 424,629 74x26 7a8fa0\n+138 box 424,629 74x2 6a6560\n+139 box 424,653 74x2 ddd9d0\n+140 \"One\" 432,647\n+141 \"One\" 434,645\n+142 \"One\" 432,645\n+143 \"One\" 434,647\n+144 \"One\" 432,646\n+145 box 502,629 74x26 c0b898\n+146 box 502,629 74x2 ddd9d0\n+147 box 502,653 74x2 6a6560\n+148 \"Two\" 508,647\n+149 \"Two\" 510,645\n+150 \"Two\" 508,645\n+151 \"Two\" 510,647\n+152 \"Two\" 510,646\n+153 box 424,658 74x26 3a9090\n+154 box 424,658 74x2 ddd9d0\n+155 box 424,682 74x2 6a6560\n+156 \"Three\" 432,676\n+157 \"Three\" 434,674\n+158 \"Three\" 432,674\n+159 \"Three\" 434,676\n+160 \"Three\" 432,675\n+161 box 502,658 74x26 b88890\n+162 box 502,658 74x2 ddd9d0\n+163 box 502,682 74x2 6a6560\n+164 \"Four\" 508,676\n+165 \"Four\" 510,674\n+166 \"Four\" 508,674\n+167 \"Four\" 510,676\n+168 \"Four\" 510,675\n+169 box 584,635 22x8 b8b4ac\n+170 box 584,655 22x22 b8b4ac \"EXIT\"=173\n+171 box 584,655 22x1 ddd9d0\n+172 box 584,676 22x1 6a6560\n+174 box 614,620 242x72 a8a8a8\n+175 box 614,620 242x2 d0d0d0\n+176 box 614,690 242x2 686868\n+177 box 616,623 238x16 a8a8a8\n+178 box 616,637 238x1 686868\n+179 box 662,625 0x11 686868\n+180 box 708,625 2x11 686868\n+181 box 756,625 0x11 686868\n+182 box 802,625 2x11 686868\n+183 box 616,638 238x52 c4beb4\n+184 box 856,620 20x2 d0d0d0\n+185 box 856,690 20x2 686868\n+186 box 858,623 16x16 a8a8a8\n+187 box 858,637 16x1 686868\n+188 box 860,623 12x13 a8a8a8 \"+\" underlined\n+190 box 858,638 16x52 000\n+191 box 150,642 44x44 c4beb4\n+192 box 196,642 44x44 c4beb4\n+193 \"DEC\" 208,658\n+194 \"30\" 210,676\n+195 box 244,642 44x44 c4beb4\n+196 box 253,654 2x22 d4b040\n+197 box 255,665 21x1 e8c040\n+198 box 290,642 44x44 c4beb4\n+199 box 300,652 25x24 c8a870\n+200 box 312,664 7x6 3a2a1a\n+201 \"♔\" 303,675\n+202 \"♚\" 315,663\n+203 box 338,642 44x44 c4beb4\n+204 box 368,650 2x14 888\n+205 box 394,631 22x22 c4beb4\n+206 box 586,637 18x4 b8b020\n+207 box 588,638 16x2 000\n+208 box 618,642 44x44 c4beb4\n+209 box 628,659 4x14 bbb\n+210 box 666,642 44x44 c4beb4\n+211 \"T\" 688,678\n+212 \"t\" 694,678\n+213 box 712,642 44x44 c4beb4\n+214 box 722,668 26x3 c0a868\n+215 box 760,642 44x44 c4beb4\n+216 box 768,651 4x26 7090b0\n+217 box 806,642 44x44 c4beb4\n+218 box 820,660 4x17 c8c8c8\n+219 box 820,660 18x3 ccc\n+220 \"♜\" 133,120\n+221 \"♜\" 132,118\n+222 \"♞\" 178,120\n+223 \"♞\" 177,118\n+224 \"♝\" 223,120\n+225 \"♝\" 222,118\n+226 \"♛\" 268,120\n+227 \"♛\" 267,118\n+228 \"♚\" 313,120\n+229 \"♚\" 312,118\n+230 \"♝\" 358,120\n+231 \"♝\" 357,118\n+232 \"♞\" 403,120\n+233 \"♞\" 402,118\n+234 \"♜\" 448,120\n+235 \"♜\" 447,118\n+236 \"♟\" 133,164\n+237 \"♟\" 132,164\n+238 \"♟\" 178,164\n+239 \"♟\" 177,164\n+240 \"♟\" 223,164\n+241 \"♟\" 222,164\n+242 \"♟\" 268,164\n+243 \"♟\" 267,164\n+244 \"♟\" 313,164\n+245 \"♟\" 312,164\n+246 \"♟\" 358,164\n+247 \"♟\" 357,164",
+   "gone 2-60,62-81,83-86,88-110\n61 box 471,47 22x18\n82 box 16,16 72x79\n87 box 107,47 2x18\n+300 box 0,0 1000x700 000\n+301 box 16,120 72x79 c4beb4\n+302 box 16,120 72x2 ddd9d0\n+303 box 16,197 72x2 6a6560\n+304 box 20,124 64x56 c4beb4\n+305 box 18,182 68x15 a8a8a8 \"readme.txt\"=307\n+306 box 18,182 68x1 6a6560\n+308 box 16,16 72x2 ddd9d0\n+309 box 16,93 72x2 6a6560\n+310 box 20,20 64x56 c4beb4\n+311 box 32,30 40x26 001a06\n+312 box 33,31 38x24 002a0a\n+313 box 33,50 38x1 003010\n+314 box 48,45 5x3 0ff\n+315 box 48,58 8x5 555\n+316 box 30,28 2x30 555\n+317 box 18,78 68x15 a8a8a8 \"Terminal\"=319\n+318 box 18,78 68x1 6a6560\n+320 box 79,39 442x482 000\n+321 box 80,40 440x480 bab6b0\n+322 box 85,45 430x470 - border 1a1714\n+323 box 80,43 440x2 744529\n+324 box 80,518 440x2 744529\n+325 box 518,40 2x480 744529\n+326 box 83,40 2x480 744529\n+327 box 85,45 430x22 c87848\n+328 box 85,65 430x2 000\n+329 box 85,45 430x2 fff\n+330 box 85,47 22x18 c87848\n+331 box 85,47 22x2 e8a870\n+332 box 85,63 22x2 7a4820\n+333 box 92,55 8x2 2a1800\n+334 box 107,47 364x18 c87848\n+335 box 109,46 360x19 - border fff\n+336 box 469,47 2x18 000\n+337 \"Chess\" 272,61\n+338 \"Chess\" 271,60\n+339 box 471,47 22x2 e8a870\n+340 box 471,63 22x2 7a4820\n+341 \"□\" 479,59\n+342 box 493,47 22x18 c87848 \"✕\"=345\n+343 box 493,47 22x2 e8a870\n+344 box 493,63 22x2 7a4820\n+346 box 85,86 430x429 b8b4ac\n+347 box 118,94 364x2 6a6560\n+348 box 118,456 364x2 ddd9d0\n+349 \"white to move\" 257,474\n+350 box 510,510 10x10 000\n+351 box 85,67 430x19 5aacb4 \"Game\"=354\n+352 box 85,67 430x1 ddd9d0\n+353 box 85,85 430x1 6a6560\n61 color c87848\n87 color fff\n206 color e8e060\ncell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "move 222,223 -45,+90\nmove 280,281 -45,-90\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.00202825,
+  "end": "done",
+  "warn": [
+   "unsure layer match: 15 pictures, 3 layers"
+  ],
+  "sec": 8.236218374999996
+ }
+]

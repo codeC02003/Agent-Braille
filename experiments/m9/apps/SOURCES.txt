@@ -1,0 +1,3 @@
+alandella/taskview 42da250b74de23b52a52744acc083e04abe543fa
+JayAnthKolli46/local-text-compare 7d7a8efaceec42476b78be823ac3f5b410c19cb8
+igtoth/cde-motif-desktop 023316b1635d414e9a43a9bcd3841b6fb3bc7bcd

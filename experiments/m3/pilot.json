@@ -1,0 +1,68 @@
+[
+ {
+  "task": "cart",
+  "v": 0,
+  "mode": "shot",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 16632,
+  "outTok": 94,
+  "obsMs": 674.8641249999991,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[322,279]}",
+   "{\"click\":[322,279]}",
+   "{\"click\":[409,180]}",
+   "{\"click\":[104,344]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.00116612,
+  "end": "done",
+  "sec": 5.220812666
+ },
+ {
+  "task": "cart",
+  "v": 0,
+  "mode": "ax",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 13422,
+  "outTok": 356,
+  "obsMs": 146.25612600000022,
+  "obsBytes": 4118,
+  "log": [
+   "{\"click\":[323,280]}",
+   "{\"click\":[323,280]}",
+   "Blue mug is now at 3. Next I'll remove Red hat, whose Remove button is in row 2 at about (410,180).\n\n{\"click\":[410,180]}",
+   "Red hat is gone and Blue mug is still at 3. Now I'll click Checkout.\n\n{\"click\":[103,345]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.00097831,
+  "end": "done",
+  "sec": 7.1356889169999995
+ },
+ {
+  "task": "cart",
+  "v": 0,
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10949,
+  "outTok": 559,
+  "obsMs": 450.0790010000005,
+  "obsBytes": 1727,
+  "log": [
+   "{\"click\":[322,280]}",
+   "{\"click\":[322,280]}",
+   "{\"click\":[410,180]}",
+   "{\"click\":[103,345]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.0009196100000000001,
+  "end": "done",
+  "sec": 7.706013417
+ }
+]

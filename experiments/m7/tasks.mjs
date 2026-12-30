@@ -1,0 +1,11 @@
+// Written after the M6 version was frozen, before any model run. Scores read app state (scoring only).
+const u=p=>new URL('apps/'+p,import.meta.url).href,live=`(()=>{const o=[];grid.forEach((r,y)=>r.forEach((v,x)=>v&&o.push([x,y])));return o})()`;
+// At 1000 px wide the timer's own layout covers its START button; 80% page zoom (all modes alike) restores it.
+const zoom=`addEventListener('DOMContentLoaded',()=>document.documentElement.style.zoom='0.8')`;
+export const TASKS={
+ unit_temp:{url:u('unit/index.html'),goal:'Convert 25 degrees Celsius to Fahrenheit. The result must be showing at the end.',score:`tempResult.textContent==='77.00°'`},
+ unit_length:{url:u('unit/index.html'),goal:'In the Length card, convert 2 kilometers to meters. The result must be showing at the end. (To change a dropdown, click it and type the name of the option.)',score:`lengthResult.textContent==='2000.0000'&&lengthFromUnit.value==='kilometer'&&lengthToUnit.value==='meter'`},
+ timer_pause:{url:u('timer/Timer-offline.html'),setup:zoom,goal:'Start the countdown timer, then pause it so it stays stopped before it runs out.',score:`(async()=>{const r=()=>['id_hours','id_minutes','id_seconds'].map(i=>+document.getElementById(i).textContent.trim()).reduce((a,b)=>a*60+b),a=r();await new Promise(z=>setTimeout(z,1300));return r()===a&&a<300&&a>0})()`},
+ timer_set:{url:u('timer/Timer-offline.html'),setup:zoom,goal:'Set the countdown timer to 5 minutes and 30 seconds, so the big display shows 00:05:30. Do not start it.',score:`['id_hours','id_minutes','id_seconds'].map(i=>+document.getElementById(i).textContent.trim()).join()==='0,5,30'`},
+ life_block:{url:u('life/index.html'),goal:'Clear the board, then draw one 2×2 square block of live cells anywhere on it (exactly four live cells). Do not start the simulation.',score:`(()=>{const l=${live};if(l.length!==4)return false;const[x,y]=l[0];return l.every(([a,b])=>a-x>=0&&a-x<=1&&b-y>=0&&b-y<=1)})()`},
+ life_row:{url:u('life/index.html'),goal:'Clear the board, then draw exactly three live cells next to each other in one horizontal row, anywhere on it. Do not start the simulation.',score:`(()=>{const l=${live};return l.length===3&&l.every(([a,b],i)=>b===l[0][1]&&a===l[0][0]+i)})()`}};

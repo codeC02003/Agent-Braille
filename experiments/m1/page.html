@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><style>
+body{margin:0;font:16px Arial;background:#fff}
+.l,.r,.b{position:absolute}
+.r{width:60px;height:30px;background:#48c}
+.b{width:100px;height:32px;font:14px Arial}
+</style><body><script>
+const words=['Welcome','Username','Password','Remember me','Total: $42.50','Search results','Settings','Help & FAQ','Order #1093','Sign out'];
+const btn=['Submit','Cancel','Next','Delete','Save'];
+const add=(t,c,id,x,y,s)=>{const e=document.createElement(t);e.className=c;e.id=id;e.style.left=x+'px';e.style.top=y+'px';if(s)e.textContent=s;document.body.append(e);return e};
+words.forEach((w,i)=>add('div','l','l'+i,20,20+i*40,w));
+for(let i=0;i<10;i++)add('div','r','r'+i,250,20+i*40);
+btn.forEach((w,i)=>add('button','b','b'+i,400,20+i*50,w));
+window.step={move(){r3.style.left='330px'},remove(){l4.remove()},insert(){add('div','l','l10',600,300,'New message')}};
+</script>

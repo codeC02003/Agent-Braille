@@ -1,0 +1,9 @@
+// Written after the decoder was frozen. Scores read app state (scoring only).
+const u=p=>new URL('../m5/apps/'+p,import.meta.url).href,T=`JSON.parse(localStorage.getItem('tasks')||'[]')`;
+export const TASKS={
+ todo_complete:{url:u('todo/index.html'),goal:'Add a task called "Research" and mark it as completed.',score:`(()=>{const t=${T};return t.length===1&&t[0].task==='Research'&&t[0].completed})()`},
+ todo_delete:{url:u('todo/index.html'),goal:'Add two tasks, "Alpha" and "Beta". Then delete "Alpha" so only "Beta" remains.',score:`new Promise(r=>setTimeout(r,700)).then(()=>{const t=${T};return t.length===1&&t[0].task==='Beta'&&document.querySelectorAll('.task-container').length===1})`},
+ calc_mul:{url:u('calc/index.html'),goal:'Use the calculator buttons (click only, no typing) to compute 37 × 12. The result must be showing at the end.',score:`document.querySelector('#text-field').value==='444'`},
+ calc_div:{url:u('calc/index.html'),goal:'Use the calculator buttons (click only, no typing) to compute 144 ÷ 12. The result must be showing at the end.',score:`document.querySelector('#text-field').value==='12'`},
+ pixel_cells:{url:u('pixel/index.html'),goal:'On the 32×32 pixel grid, use the pencil to colour exactly three cells black (#000000): row 3 column 3, row 3 column 6 and row 6 column 3. Rows count from the top and columns from the left, starting at 1. Leave all other cells empty.',score:`(()=>{const o=[];layers[activeLayerIdx].data.forEach((r,y)=>r.forEach((v,x)=>v&&o.push([y+1,x+1,v.toLowerCase()].join())));return o.sort().join('|')==='3,3,#000000|3,6,#000000|6,3,#000000'})()`},
+ pixel_fill:{url:u('pixel/index.html'),goal:'Fill the entire 32×32 pixel grid with black (#000000), using the fill tool.',score:`layers[activeLayerIdx].data.every(r=>r.every(v=>v&&v.toLowerCase()==='#000000'))`}};

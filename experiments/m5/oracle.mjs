@@ -1,0 +1,8 @@
+// Scripted proof that each task is solvable by clicks and typing, plus what AB sees. No model.
+import {open} from './env.mjs';import {TASKS} from './tasks.mjs';import {writeFileSync} from 'node:fs';
+const S=(await import('node:fs')).mkdtempSync((await import('node:os')).tmpdir()+'/ab-replay-')+'/';
+const at=(s,fx=.5,fy=.5)=>`(()=>{const e=${s},b=e.getBoundingClientRect();return[b.x+b.width*${fx},b.y+b.height*${fy}]})()`,q=s=>`document.querySelector(${JSON.stringify(s)})`;
+const btn=id=>({c:at(q('#'+id))}),cell=(r,c)=>({c:at(q('#pixelCanvas'),(c-.5)/32,(r-.5)/32)}),add=t=>[{c:at(q('#taskInput'))},{t},{c:at(q('#add-btn'),.3)}];
+const P={todo_complete:[...add('Research'),{c:at(q('.task-text'))}],todo_delete:[...add('Alpha'),...add('Beta'),{c:at(q('.delete-btn'))}],calc_mul:['btn3','btn7','btn-multiply','btn1','btn2','btn-equals'].map(btn),calc_div:['btn1','btn4','btn4','btn-divide','btn1','btn2','btn-equals'].map(btn),pixel_cells:[cell(3,3),cell(3,6),cell(6,3)],pixel_fill:[{c:at(q('[data-tool=fill]'))},cell(9,9)]};
+await Promise.all(Object.keys(P).map(async(k,i)=>{await new Promise(r=>setTimeout(r,i*150));const e=await open(TASKS[k].url,'ab');try{const o=await e.observe();let last;for(const a of P[k]){if(a.c)await e.click(...await e.ev(a.c));else await e.type(a.t);last=await e.observe()}
+ writeFileSync(S+k+'.txt',o.text+'\n=====\n'+last.text);console.log(k,'solved',!!(await e.ev(TASKS[k].score)),'| first obs',o.text.length,'chars',o.live.length,'objs',Math.round(o.ms)+'ms | last obs',last.text.length,'| flags',o.flags.join(),'|',[...new Set(e.warn)].join())}catch(x){console.log(k,'ERR',x.message)}finally{await e.close()}}));process.exit()

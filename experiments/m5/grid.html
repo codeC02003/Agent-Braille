@@ -1,0 +1,2 @@
+<!doctype html><body style="margin:0;font:14px sans-serif;display:flex;gap:20px;padding:20px"><div>Palette<br><button id=r>Red</button></div><canvas id=k width=512 height=512 style="border:1px solid #333"></canvas>
+<script>const x=k.getContext('2d');let c='#0000ff';const g=Array(1024).fill('#eeeeee');const d=()=>{x.clearRect(0,0,512,512);g.forEach((v,i)=>{x.fillStyle=v;x.fillRect(i%32*16,(i>>5)*16,16,16)})};d();r.onclick=()=>c='#ff0000';k.onclick=e=>{g[(e.offsetY>>4)*32+(e.offsetX>>4)]=c;d()}</script>

@@ -1,0 +1,103 @@
+[
+ {
+  "task": "form",
+  "v": 1,
+  "mode": "ab",
+  "ui": "canvas",
+  "ok": false,
+  "actions": 7,
+  "badReplies": 0,
+  "inTok": 13254,
+  "outTok": 214,
+  "obsMs": 302.66083300000037,
+  "obsBytes": 978,
+  "log": [
+   "{\"click\":[332,135]}",
+   "{\"type\":\"Ben Ortiz\"}",
+   "{\"click\":[332,90]}",
+   "{\"type\":\"Lima\"}",
+   "{\"click\":[272,189]}",
+   "{\"click\":[92,270]}",
+   "{\"click\":[100,320]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.00062459,
+  "end": "done",
+  "F": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 4
+  },
+  "sec": 6.720284250000001
+ },
+ {
+  "task": "form",
+  "v": 1,
+  "mode": "ab",
+  "ui": "html",
+  "ok": true,
+  "actions": 7,
+  "badReplies": 0,
+  "inTok": 14476,
+  "outTok": 327,
+  "obsMs": 342.71933500000057,
+  "obsBytes": 1016,
+  "log": [
+   "{\"click\":[332,135]}",
+   "{\"type\":\"Ben Ortiz\"}",
+   "{\"click\":[332,90]}",
+   "{\"type\":\"Lima\"}",
+   "{\"click\":[172,184]}",
+   "{\"click\":[92,270]}",
+   "{\"click\":[122,321]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.00071991,
+  "end": "done",
+  "F": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 4
+  },
+  "sec": 7.305183458
+ },
+ {
+  "task": "form",
+  "v": 1,
+  "mode": "ax",
+  "ui": "custom",
+  "ok": true,
+  "actions": 12,
+  "badReplies": 1,
+  "inTok": 44696,
+  "outTok": 921,
+  "obsMs": 78.09158499999944,
+  "obsBytes": 5196,
+  "log": [
+   "{\"click\":[250,126]}",
+   "{\"type\":\"Ben Ortiz\"}",
+   "{\"click\":[260,81]}",
+   "{\"type\":\"Lima\"}",
+   "{\"click\":[192,175]}",
+   "{\"click\":[160,261]}",
+   "{\"click\":[118,313]}",
+   "{\"click\":[92,261]}",
+   "{\"click\":[172,175]}",
+   "",
+   "{\"click\":[200,175]}",
+   "{\"click\":[118,313]}",
+   "{\"done\":true}"
+  ],
+  "cost": 0.00198423,
+  "end": "done",
+  "F": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  "sec": 14.819616
+ }
+]

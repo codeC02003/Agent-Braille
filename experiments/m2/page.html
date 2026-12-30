@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;font:14px Arial;background:#fff}
+.e{position:absolute;width:120px;height:36px;line-height:36px;text-align:center;cursor:default;background:#e8e8e8;color:#222}
+.btn{border-radius:8px;background:#2266cc;color:#fff}.hov:hover{background:#ffcc66}</style><body><script>
+// Groups: CH click+hover, C click, NH nonclick+hover, N nonclick. First 5 of each are identical-looking pairs (CH/NH, C/N).
+let s=+new URLSearchParams(location.search).get('seed')*7919+1;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+const W=['Open','Save','Total','Profile','Report','Send','Status','Search','Details','Account','Next','Price'];
+const pick=()=>W[Math.floor(R()*W.length)],items=[];
+for(const [a,b,h] of [['CH','NH',1],['C','N',0]]){
+  const bad=[Math.floor(R()*10),Math.floor(R()*10)];
+  for(let i=0;i<10;i++){const btn=R()<.5,t=pick(),pair=i<5;
+    items.push({g:a,click:1,h,btn:pair?btn:R()<.8,t:pair?t:pick(),pair,hand:i!==bad[0]});
+    items.push({g:b,click:0,h,btn:pair?btn:R()<.2,t:pair?t:pick(),pair,hand:i===bad[1]})}}
+for(let i=39;i>0;i--){const j=Math.floor(R()*(i+1));[items[i],items[j]]=[items[j],items[i]]}
+items.forEach((o,i)=>{const e=document.createElement('div');e.className='e'+(o.btn?' btn':'')+(o.h?' hov':'');e.textContent=o.t;
+  o.x=20+(i%5)*180+Math.floor(R()*30);o.y=10+Math.floor(i/5)*66+Math.floor(R()*15);
+  e.style.left=o.x+'px';e.style.top=o.y+'px';if(o.hand)e.style.cursor='pointer';if(o.click)e.onclick=()=>{};document.body.append(e)});
+window.truth=items;
+</script>

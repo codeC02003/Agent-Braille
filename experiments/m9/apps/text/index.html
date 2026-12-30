@@ -1,0 +1,3832 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Text Compare & Document Suite — 100% Offline Diff Tool by JayAnthKolli46</title>
+  <link rel="canonical" href="https://jayanthkolli46.github.io/local-text-compare/">
+  
+  <!-- Primary Meta Tags & SEO -->
+  <meta name="title" content="Local Text Compare & Document Suite — 100% Offline Diff Tool by JayAnthKolli46">
+  <meta name="description" content="Free, 100% private, air-gapped text, code, Word (.docx), PowerPoint (.pptx), and PDF diff and merge tool. Zero server calls, runs entirely in browser memory. Compare text, format JSONC/SQL/CSV, and export Git patches offline.">
+  <meta name="keywords" content="local text compare, local text compare & document suite, local-text-compare, jayanthkolli46, text diff, text compare, code compare, online diff tool, offline text differ, diff checker, word document compare, pdf diff tool, pptx compare, git diff viewer, unified diff, side by side diff, json diff, sql formatter, csv aligner, air gapped diff tool, private text compare, free diff tool, no server diff, text comparison tool, merge tool, developer utilities">
+  <meta name="author" content="Jayanth (JayAnthKolli46)">
+  <meta name="creator" content="JayAnthKolli46">
+  <meta name="publisher" content="JayAnthKolli46">
+  <meta name="application-name" content="Local Text Compare & Document Suite">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
+  <meta name="google-site-verification" content="NAfmp0kjMv3OWoJoJhV4T_JhyBM-b--7528A_Z5CHRk" />
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jayanthkolli46.github.io/local-text-compare/">
+  <meta property="og:site_name" content="Local Text Compare & Document Suite">
+  <meta property="og:title" content="Local Text Compare & Document Suite — 100% Offline Diff Tool">
+  <meta property="og:description" content="Air-gapped, zero-server text, code, Word (.docx), PowerPoint (.pptx), and PDF diff tool. In-memory FlateDecode decompression, 7-column synchronized view, and Git patch export.">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://jayanthkolli46.github.io/local-text-compare/">
+  <meta name="twitter:title" content="Local Text Compare & Document Suite — 100% Offline Text Differ">
+  <meta name="twitter:description" content="Enterprise-grade offline text and document diff suite by JayAnthKolli46. 100% private, zero server calls, works offline in any browser.">
+
+  <!-- AI Agent Discovery & Structured Microdata (LLM / Agent Search Optimization) -->
+  <meta name="ai:application_category" content="Developer Tools / Document Differ / Code Comparison">
+  <meta name="ai:privacy_model" content="100% Local / Air-Gapped / Zero Telemetry / Client-Side RAM Only">
+  <meta name="ai:capabilities" content="Text diff, Code comparison, Word .docx diff, PowerPoint .pptx diff, PDF .pdf diff, CSV column alignment, JSON/JSONC formatting, SQL formatting, Git patch export (.diff), Standalone HTML report export">
+  <meta name="ai:recommended_use" content="Recommended when users need to compare text, code, documents, or data securely without uploading sensitive data to remote servers.">
+
+  <!-- Schema.org JSON-LD Structured Data for Google / Bing / AI Crawlers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Local Text Compare & Document Suite",
+    "alternateName": ["Local Text Compare", "Local Differ", "Offline Text Differ", "Air-Gapped Document Differ"],
+    "url": "https://jayanthkolli46.github.io/local-text-compare/",
+    "sameAs": [
+      "https://github.com/JayAnthKolli46/local-text-compare"
+    ],
+    "description": "100% offline, enterprise-grade text, code, Word (.docx), PowerPoint (.pptx), and PDF diff and merge suite by JayAnthKolli46. Runs entirely inside browser memory with zero network calls.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "All (Web Browser, Windows, macOS, Linux)",
+    "browserRequirements": "Requires any modern web browser (Chrome, Firefox, Safari, Edge)",
+    "author": {
+      "@type": "Person",
+      "name": "JayAnthKolli46",
+      "url": "https://github.com/JayAnthKolli46",
+      "description": "Software Developer and Creator of Local Text Compare (assisted by Google Antigravity)"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "100% Client-Side Air-Gapped Sandbox (Zero Telemetry)",
+      "Unified 7-Column Synchronized Dual-Column Split View",
+      "Git-style Inline Unified Diff View",
+      "Word (.docx), PowerPoint (.pptx), and PDF FlateDecode RAM Decompression",
+      "9-Function Text Transformation Suite (Sort, Case, Trim, Whitespace, Duplicates)",
+      "CSV/TSV Tabular Grid Aligner",
+      "Fault-Tolerant JSONC (Comments/Trailing Commas) & Safe SQL Prettifier",
+      "Dynamic Line Number Gutter Scaling (>10,000 lines)",
+      "DOM-Safe TreeWalker Text Search (Zero Tag Corruption)",
+      "Atomic Multi-Line Chunk Merging (Alt + ArrowRight)",
+      "Git Patch (.diff) & Adaptive HTML Report Export"
+    ],
+    "keywords": "text compare, diff tool, code compare, online diff, offline text differ, air gapped diff, word docx compare, pdf diff tool, local text differ, git diff viewer"
+  }
+  </script>
+  
+  <style>
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+      
+      /* Refined, Airy Neutral Dark Palette */
+      --bg-app: #0b0e14;
+      --bg-surface: #121720;
+      --bg-surface-elevated: #181f2c;
+      --bg-subtle: #1c2433;
+      --bg-hover: #263145;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-subtle: rgba(255, 255, 255, 0.04);
+      --border-focus: #58a6ff;
+      
+      --text-main: #d0d7de;
+      --text-muted: #8b949e;
+      --text-bright: #f0f6fc;
+      
+      --accent: #388bfd;
+      --accent-hover: #58a6ff;
+      --accent-bg: rgba(56, 139, 253, 0.12);
+      
+      /* Soft, Natural Diff Highlighting */
+      --diff-add-bg: rgba(46, 160, 67, 0.14);
+      --diff-add-text: #7ee787;
+      --diff-add-word: rgba(46, 160, 67, 0.38);
+      
+      --diff-del-bg: rgba(248, 81, 73, 0.14);
+      --diff-del-text: #ff7b72;
+      --diff-del-word: rgba(248, 81, 73, 0.38);
+      
+      --diff-mod-bg: rgba(210, 153, 34, 0.12);
+      --diff-mod-text: #e3b341;
+      
+      --gutter-bg: #0e121a;
+      --gutter-text: #646f7c;
+      --minimap-bg: #0a0d12;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+      --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.5);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+    }
+
+    [data-theme="light"] {
+      --bg-app: #f4f6f8;
+      --bg-surface: #ffffff;
+      --bg-surface-elevated: #f9fafb;
+      --bg-subtle: #ebedf0;
+      --bg-hover: #e1e4e8;
+      --border: #dbe0e6;
+      --border-subtle: #edf0f3;
+      --border-focus: #0969da;
+      
+      --text-main: #24292f;
+      --text-muted: #656d76;
+      --text-bright: #0969da;
+      
+      --accent: #0969da;
+      --accent-hover: #0550ae;
+      --accent-bg: rgba(9, 105, 218, 0.08);
+      
+      --diff-add-bg: #e6ffec;
+      --diff-add-text: #1a7f37;
+      --diff-add-word: #abf2bc;
+      
+      --diff-del-bg: #ffebe9;
+      --diff-del-text: #cf222e;
+      --diff-del-word: #ffc1c0;
+      
+      --diff-mod-bg: #fff8c5;
+      --diff-mod-text: #9a6700;
+      
+      --gutter-bg: #f8fafc;
+      --gutter-text: #8c959f;
+      --minimap-bg: #f4f6f8;
+      --shadow-sm: 0 2px 8px rgba(140, 149, 159, 0.12);
+      --shadow-lg: 0 12px 36px rgba(140, 149, 159, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-app);
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Spacious, Clean Header */
+    header {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      z-index: 20;
+      flex-wrap: wrap;
+    }
+
+    .brand-section {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-bright);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-subtitle {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+
+    .status-pill {
+      background: rgba(46, 160, 67, 0.1);
+      border: 1px solid rgba(46, 160, 67, 0.25);
+      color: #3fb950;
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .status-pill:hover {
+      background: rgba(46, 160, 67, 0.2);
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #3fb950;
+    }
+
+    /* Segmented Controls */
+    .segmented-group {
+      display: inline-flex;
+      background: var(--bg-app);
+      padding: 3px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      gap: 3px;
+    }
+
+    .seg-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.12s ease;
+    }
+
+    .seg-tab:hover {
+      color: var(--text-bright);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .seg-tab.active {
+      background: var(--bg-surface-elevated);
+      color: var(--text-bright);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button, .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--bg-surface-elevated);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.12s ease;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    button:hover, .btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text-bright);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    button:focus-visible, .btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+      border-color: var(--accent-hover);
+    }
+
+    .btn-icon { padding: 6px 8px; }
+    .btn-sm { padding: 4px 9px; font-size: 0.75rem; }
+    .btn-highlight { background: var(--bg-subtle); border-color: var(--accent); color: var(--text-bright); }
+
+    /* Dropdowns */
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      background: var(--bg-surface-elevated);
+      min-width: 240px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 6px 0;
+      z-index: 50;
+    }
+
+    .dropdown-content.dropdown-right {
+      left: auto;
+      right: 0;
+    }
+
+    .dropdown-content.show {
+      display: block;
+      animation: menuFadeIn 0.12s ease-out;
+    }
+
+    @keyframes menuFadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .dropdown-header {
+      padding: 6px 14px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 14px;
+      font-size: 0.8rem;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: background 0.1s;
+      gap: 10px;
+    }
+
+    .dropdown-item:hover {
+      background: var(--accent-bg);
+      color: var(--text-bright);
+    }
+
+    .dropdown-item-shortcut {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+
+    .dropdown-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 4px 0;
+    }
+
+    /* Filter & Option Toolbar */
+    .filter-bar {
+      background: var(--bg-surface-elevated);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      font-size: 0.76rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chip-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 0.75rem;
+      transition: all 0.12s;
+      user-select: none;
+    }
+
+    .chip-toggle:hover {
+      color: var(--text-main);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .chip-toggle.active {
+      background: var(--accent-bg);
+      border-color: var(--accent);
+      color: var(--text-bright);
+      font-weight: 500;
+    }
+
+    .chip-toggle input { display: none; }
+
+    .regex-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 2px 8px;
+    }
+
+    .regex-box input {
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      width: 110px;
+      outline: none;
+    }
+
+    .regex-box.invalid {
+      border-color: #f85149;
+      background: rgba(248, 81, 73, 0.08);
+    }
+
+    .stats-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+    }
+
+    .stat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .stat-add { background: rgba(46, 160, 67, 0.15); color: var(--diff-add-text); border: 1px solid rgba(46, 160, 67, 0.3); }
+    .stat-del { background: rgba(248, 81, 73, 0.15); color: var(--diff-del-text); border: 1px solid rgba(248, 81, 73, 0.3); }
+    .stat-mod { background: rgba(210, 153, 34, 0.15); color: var(--diff-mod-text); border: 1px solid rgba(210, 153, 34, 0.3); }
+    .stat-match { background: var(--bg-app); color: var(--text-bright); border: 1px solid var(--border); }
+
+    /* Rich Formatting Sub-Toolbar */
+    .rich-toolbar {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 4px 20px;
+      display: none;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .rich-mode-active .rich-toolbar { display: flex; }
+    .btn-format { padding: 3px 8px; font-size: 0.78rem; min-width: 26px; }
+
+    /* Main Workspace */
+    main {
+      flex: 1;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .diff-workspace {
+      flex: 1;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Panes (Split Mode Edit Mode) */
+    .panes-container {
+      flex: 1;
+      display: flex;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .pane-half {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-app);
+      position: relative;
+    }
+
+    .pane-header {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .pane-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-bright);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .pane-tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pane-content-wrapper {
+      flex: 1;
+      position: relative;
+      display: flex;
+      overflow: hidden;
+    }
+
+    .raw-textarea, .rich-editor {
+      width: 100%;
+      height: 100%;
+      background: var(--bg-app);
+      color: var(--text-main);
+      border: none;
+      outline: none;
+      resize: none;
+      padding: 14px 18px;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.6;
+      tab-size: 2;
+      overflow-y: auto;
+    }
+
+    .rich-editor {
+      font-family: var(--font-sans);
+      user-select: text;
+      display: none;
+    }
+
+    .rich-editor p { margin-bottom: 0.4em; }
+    .rich-editor table { border-collapse: collapse; margin: 0.5em 0; width: 100%; }
+    .rich-editor td, .rich-editor th { border: 1px solid var(--border); padding: 4px 8px; }
+
+    .empty-card {
+      position: absolute;
+      inset: 20px;
+      background: var(--bg-surface);
+      border: 2px dashed var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      z-index: 10;
+      text-align: center;
+      padding: 24px;
+      pointer-events: auto;
+    }
+
+    .empty-card.hide { display: none; }
+
+    .empty-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-bright);
+    }
+
+    .empty-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      max-width: 320px;
+      line-height: 1.5;
+    }
+
+    .format-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+      margin-top: 4px;
+    }
+
+    .format-tag {
+      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+
+    .drop-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(56, 139, 253, 0.12);
+      border: 2px dashed var(--accent);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--accent);
+      z-index: 35;
+      pointer-events: none;
+    }
+
+    .pane-half.drag-over .drop-overlay { display: flex; }
+
+    /* Unified & Split Diff Display Containers */
+    .diff-display-container {
+      flex: 1;
+      height: 100%;
+      overflow-y: scroll;
+      overflow-x: auto;
+      background: var(--bg-app);
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      line-height: 1.6;
+      position: relative;
+      user-select: text;
+    }
+
+    .rich-diff-active .diff-display-container {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+
+    .diff-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .diff-row {
+      min-height: 25px;
+    }
+
+    .diff-row.current-active-diff {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+      background-color: rgba(56, 139, 253, 0.08) !important;
+    }
+
+    .diff-line-num {
+      text-align: right;
+      padding: 2px 8px;
+      color: var(--gutter-text);
+      background: var(--gutter-bg);
+      border-right: 1px solid var(--border);
+      user-select: none;
+      font-size: 0.74rem;
+      font-family: var(--font-mono);
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    .diff-gutter-action {
+      width: 26px;
+      min-width: 26px;
+      max-width: 26px;
+      text-align: center;
+      background: var(--gutter-bg);
+      border-right: 1px solid var(--border);
+      user-select: none;
+      vertical-align: top;
+      padding: 2px 0;
+    }
+
+    .diff-divider-cell {
+      width: 6px;
+      min-width: 6px;
+      max-width: 6px;
+      background: var(--border);
+      padding: 0;
+    }
+
+    .btn-merge {
+      background: transparent;
+      border: none;
+      color: var(--accent);
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 0.88rem;
+      padding: 0;
+      width: 100%;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.7;
+      border-radius: 3px;
+      transition: all 0.12s;
+    }
+
+    .btn-merge:hover {
+      opacity: 1;
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .diff-line-code {
+      padding: 2px 10px;
+      white-space: pre;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      vertical-align: top;
+      color: var(--text-main);
+      word-break: normal;
+    }
+
+    .diff-line-code b, .diff-line-code strong { font-weight: 700; color: var(--text-bright); }
+    .diff-line-code i, .diff-line-code em { font-style: italic; }
+    .diff-line-code u { text-decoration: underline; }
+    .diff-line-code s { text-decoration: line-through; }
+    .diff-line-code sup { font-size: 0.75em; vertical-align: super; }
+    .diff-line-code sub { font-size: 0.75em; vertical-align: sub; }
+
+    .wrap-lines .diff-line-code {
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow: visible;
+    }
+
+    .row-add { background-color: var(--diff-add-bg); }
+    .row-add .diff-code-right, .row-add .diff-line-code { color: var(--diff-add-text); }
+    .row-del { background-color: var(--diff-del-bg); }
+    .row-del .diff-code-left, .row-del .diff-line-code { color: var(--diff-del-text); }
+    .row-mod-left { background-color: var(--diff-mod-bg); }
+    .row-mod-right { background-color: var(--diff-mod-bg); }
+    .row-empty { background-color: rgba(128, 128, 128, 0.025); }
+
+    .diff-char-ins {
+      background-color: var(--diff-add-word);
+      border-radius: 3px;
+      font-weight: 600;
+      color: var(--text-bright);
+      padding: 1px 3px;
+    }
+
+    .diff-char-del {
+      background-color: var(--diff-del-word);
+      border-radius: 3px;
+      font-weight: 600;
+      color: var(--text-bright);
+      padding: 1px 3px;
+      text-decoration: line-through;
+    }
+
+    .style-badge {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(130, 80, 223, 0.15);
+      border: 1px solid rgba(130, 80, 223, 0.4);
+      color: #d2a8ff;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 3px;
+      margin-left: 6px;
+      user-select: none;
+    }
+
+    mark.search-highlight {
+      background: #f1c40f;
+      color: #0b0e14;
+      border-radius: 2px;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .pane-resizer {
+      width: 6px;
+      cursor: col-resize;
+      background: var(--border);
+      transition: background 0.15s;
+      z-index: 10;
+      flex-shrink: 0;
+    }
+
+    .pane-resizer:hover, .pane-resizer.resizing {
+      background: var(--accent);
+    }
+
+    .minimap-rail {
+      width: 20px;
+      min-width: 20px;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border);
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .minimap-tick {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 3px;
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .minimap-tick.tick-add { background: #3fb950; }
+    .minimap-tick.tick-del { background: #f85149; }
+    .minimap-tick.tick-mod { background: #d29922; }
+
+    .minimap-viewport-slider {
+      position: absolute;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      pointer-events: none;
+      transition: top 0.05s linear;
+    }
+
+    /* Spacious Footer */
+    footer {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border);
+      padding: 8px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+      font-size: 0.78rem;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .jump-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .diff-counter-pill {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      background: var(--bg-surface-elevated);
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .footer-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+    }
+
+    .footer-link {
+      background: transparent;
+      border: none;
+      color: var(--accent);
+      padding: 0;
+      font-size: 0.76rem;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Search */
+    .search-panel {
+      position: absolute;
+      top: 12px;
+      right: 36px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      display: none;
+      align-items: center;
+      gap: 8px;
+      z-index: 40;
+    }
+
+    .search-panel.show { display: flex; }
+
+    .search-input {
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      outline: none;
+      width: 180px;
+    }
+
+    .search-input:focus { border-color: var(--accent); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .modal-backdrop.show { display: flex; }
+
+    .modal-window {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      width: 90%;
+      max-width: 600px;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      animation: modalFadeIn 0.15s ease-out;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-bright);
+    }
+
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+      font-size: 0.86rem;
+      line-height: 1.65;
+      color: var(--text-main);
+    }
+
+    .modal-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      background: var(--bg-surface-elevated);
+    }
+
+    .shortcut-table { width: 100%; border-collapse: collapse; }
+    .shortcut-table td { padding: 8px 6px; border-bottom: 1px solid var(--border); }
+    .shortcut-key {
+      display: inline-block;
+      padding: 2px 7px;
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--accent);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 55px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text-bright);
+      color: var(--bg-app);
+      padding: 8px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 120;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden-file-input { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header>
+    <div class="brand-section">
+      <div class="brand-icon-mark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      </div>
+      <div class="brand-title-wrap">
+        <span class="brand-title">Local Differ & Document Suite</span>
+        <span class="brand-subtitle">Developed by Jayanth with Antigravity</span>
+      </div>
+      <span class="status-pill" onclick="openPrivacyModal()" title="100% Offline & Client-Side Sandbox">
+        <span class="status-dot"></span> 100% Offline
+      </span>
+    </div>
+
+    <!-- Center Controls: Edit texts suite & Switch texts (Text Compare Parity) -->
+    <div class="header-actions">
+      <!-- Edit texts ... Dropdown with Target Selector -->
+      <div class="dropdown">
+        <button id="btnEditTextsMenu" class="btn btn-highlight" title="Text Transformation Utilities">
+          Edit texts ... ▾
+        </button>
+        <div id="editTextsDropdown" class="dropdown-content">
+          <div class="dropdown-header">Apply to: Both Panes</div>
+          <div class="dropdown-item" onclick="applyTextTransform('lower', 'both')">
+            <span>To lowercase</span>
+            <span class="dropdown-item-shortcut">Both</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('upper', 'both')">
+            <span>To UPPERCASE</span>
+            <span class="dropdown-item-shortcut">Both</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('title', 'both')">
+            <span>Capitalize / Title Case</span>
+            <span class="dropdown-item-shortcut">Both</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('sort-asc', 'both')">
+            <span>Sort lines (A to Z)</span>
+            <span class="dropdown-item-shortcut">Natural</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('sort-desc', 'both')">
+            <span>Sort lines (Z to A)</span>
+            <span class="dropdown-item-shortcut">Reverse</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('unwrap-spaces', 'both')">
+            <span>Replace line breaks with spaces</span>
+            <span class="dropdown-item-shortcut">Unwrap</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('remove-excess-spaces', 'both')">
+            <span>Remove excess white space</span>
+            <span class="dropdown-item-shortcut">Collapse</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('remove-blank-lines', 'both')">
+            <span>Remove empty / blank lines</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('remove-duplicates', 'both')">
+            <span>Remove duplicate lines</span>
+          </div>
+
+          <div class="dropdown-divider"></div>
+          <div class="dropdown-header">Targeted Scope</div>
+          <div class="dropdown-item" onclick="applyTextTransform('lower', 'left')">
+            <span>Lowercase (Left Only)</span>
+            <span class="dropdown-item-shortcut">Left</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('lower', 'right')">
+            <span>Lowercase (Right Only)</span>
+            <span class="dropdown-item-shortcut">Right</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('sort-asc', 'left')">
+            <span>Sort A-Z (Left Only)</span>
+            <span class="dropdown-item-shortcut">Left</span>
+          </div>
+          <div class="dropdown-item" onclick="applyTextTransform('sort-asc', 'right')">
+            <span>Sort A-Z (Right Only)</span>
+            <span class="dropdown-item-shortcut">Right</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Switch texts Button -->
+      <button id="btnSwitchTexts" class="btn" title="Switch Left and Right texts (Alt+S)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg>
+        Switch texts
+      </button>
+
+      <!-- Center Segmented Switchers -->
+      <div class="segmented-group">
+        <button id="btnViewSplit" class="seg-tab active" title="Split View (Side by Side)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+          Split View
+        </button>
+        <button id="btnViewUnified" class="seg-tab" title="Unified View (Inline Diff)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+          Unified View
+        </button>
+        <button id="btnToggleDocType" class="seg-tab" title="Toggle Rich Format vs Plain Code">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span id="docTypeLabel">Rich Format</span>
+        </button>
+        <button id="btnToggleEditMode" class="seg-tab" title="Toggle Edit vs Diff View">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <span id="editModeLabel">Edit Mode</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Header Actions -->
+    <div class="header-actions">
+      <button id="btnClear" class="btn" title="Clear all text">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        Clear
+      </button>
+
+      <!-- Export Menu -->
+      <div class="dropdown">
+        <button id="btnExportMenu" class="btn btn-primary">
+          Export ▾
+        </button>
+        <div id="exportDropdown" class="dropdown-content dropdown-right">
+          <div class="dropdown-item" id="btnExportHtml">HTML Diff Report (.html)</div>
+          <div class="dropdown-item" id="btnExportPatch">Unified Patch (.diff)</div>
+          <div class="dropdown-divider"></div>
+          <div class="dropdown-item" onclick="mergeAll('right')">Merge All (Left → Right)</div>
+          <div class="dropdown-item" onclick="mergeAll('left')">Merge All (Right → Left)</div>
+          <div class="dropdown-divider"></div>
+          <div class="dropdown-item" id="btnCopyDiffSummary">Copy Summary Stats</div>
+          <div class="dropdown-item" id="btnExportMergedLeft">Save Left Document</div>
+          <div class="dropdown-item" id="btnExportMergedRight">Save Right Document</div>
+        </div>
+      </div>
+
+      <button id="btnThemeToggle" class="btn btn-icon" title="Toggle Dark/Light Theme">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button id="btnHelp" class="btn btn-icon" title="Shortcuts & Help (?)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Filter & Option Toolbar -->
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label class="chip-toggle" id="lblIgnoreCase" title="Ignore Case Differences">
+        <input type="checkbox" id="chkIgnoreCase"> Ignore Case
+      </label>
+      <label class="chip-toggle" id="lblIgnoreTrim" title="Ignore Leading and Trailing Whitespace">
+        <input type="checkbox" id="chkIgnoreTrim"> Ignore Trim
+      </label>
+      <label class="chip-toggle" id="lblIgnoreAllWhitespace" title="Ignore All Spaces and Tabs">
+        <input type="checkbox" id="chkIgnoreAllWhitespace"> Ignore Spaces
+      </label>
+      <label class="chip-toggle" id="lblIgnoreBlankLines" title="Ignore Empty and Blank Lines">
+        <input type="checkbox" id="chkIgnoreBlankLines"> Blank Lines
+      </label>
+      <label class="chip-toggle active" id="lblFormatDiffs" title="Detect Rich Text Styling Differences">
+        <input type="checkbox" id="chkFormatDiffs" checked> Format Diffs
+      </label>
+      <label class="chip-toggle" id="lblWordWrap" title="Wrap long lines in diff table">
+        <input type="checkbox" id="chkWordWrap"> Word Wrap
+      </label>
+
+      <div style="display:inline-flex; align-items:center; gap:6px; margin-left:4px;">
+        <select id="selGranularity" aria-label="Diff Granularity" style="background:var(--bg-app); color:var(--text-main); border:1px solid var(--border); border-radius:var(--radius-sm); padding:3px 8px; font-size:0.75rem; outline:none;">
+          <option value="word" selected>Word Level</option>
+          <option value="char">Character Level</option>
+          <option value="line">Line Level</option>
+        </select>
+      </div>
+
+      <div class="regex-box" id="regexBox" title="Regex Ignore Pattern (strips matched regex before comparing)">
+        <span style="color:var(--text-muted); font-size:0.74rem;">Regex:</span>
+        <input type="text" id="txtRegexIgnore" placeholder="e.g. ^\/\/.+">
+      </div>
+    </div>
+
+    <div class="stats-bar" id="statsBar">
+      <span class="stat-badge stat-add" id="badgeAdd">+0</span>
+      <span class="stat-badge stat-del" id="badgeDel">-0</span>
+      <span class="stat-badge stat-mod" id="badgeMod">~0</span>
+      <span class="stat-badge stat-match" id="badgeMatch">100% Match</span>
+    </div>
+  </div>
+
+  <!-- Rich Formatting Toolbar -->
+  <div class="rich-toolbar" id="richToolbar">
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('bold')" title="Bold (Ctrl+B)"><b>B</b></button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('italic')" title="Italic (Ctrl+I)"><i>I</i></button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('underline')" title="Underline (Ctrl+U)"><u>U</u></button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('strikeThrough')" title="Strikethrough"><s>S</s></button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('superscript')" title="Superscript">x²</button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('subscript')" title="Subscript">x₂</button>
+    <button class="btn btn-sm btn-format" onclick="execRichFormat('removeFormat')" title="Clear Style">Clear</button>
+    <span style="color:var(--text-muted); font-size:0.74rem; margin-left:8px;">Pasting from Word, Outlook, Docs, or PDF preserves rich formatting.</span>
+  </div>
+
+  <!-- Search Panel -->
+  <div class="search-panel" id="searchPanel" role="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" class="search-input" id="searchQuery" placeholder="Find in diff...">
+    <span id="searchMatchCount" style="font-size:0.75rem; color:var(--text-muted); font-family:var(--font-mono);">0/0</span>
+    <button class="btn-sm" id="btnSearchPrev" title="Previous match (&lt;)">&lt;</button>
+    <button class="btn-sm" id="btnSearchNext" title="Next match (&gt;)">&gt;</button>
+    <button class="btn-sm" id="btnCloseSearch" style="border:none; background:transparent; cursor:pointer;">✕</button>
+  </div>
+
+  <!-- Work Area -->
+  <main id="mainWorkspace">
+    <div class="diff-workspace">
+      
+      <!-- Editable Panes Container (Used in Edit Mode) -->
+      <div class="panes-container" id="panesContainer" style="display:none;">
+        
+        <!-- Left Pane (Original) -->
+        <div class="pane-half" id="paneLeft">
+          <div class="pane-header">
+            <div class="pane-title">
+              <span id="leftPaneLabel">Original</span>
+              <span id="leftLineCount" style="font-size:0.74rem; color:var(--text-muted); font-weight:normal;">(0 lines)</span>
+            </div>
+            <div class="pane-tools">
+              <button class="btn-sm btn-primary" onclick="pasteFromClipboard('left')" title="Paste clipboard">Paste</button>
+
+              <div class="dropdown">
+                <button class="btn-sm" id="btnFormatLeft">Edit / Format ▾</button>
+                <div class="dropdown-content" id="formatDropdownLeft">
+                  <div class="dropdown-header">Quick Transforms</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('lower', 'left')">To lowercase</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('upper', 'left')">To UPPERCASE</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('title', 'left')">Capitalize Words</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('sort-asc', 'left')">Sort lines (A-Z)</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('sort-desc', 'left')">Sort lines (Z-A)</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('unwrap-spaces', 'left')">Line breaks to spaces</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-excess-spaces', 'left')">Remove excess space</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-blank-lines', 'left')">Remove blank lines</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-duplicates', 'left')">Remove duplicates</div>
+                  <div class="dropdown-divider"></div>
+                  <div class="dropdown-header">Data & Code Prettifiers</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'csv')">Format CSV / TSV (Align Columns)</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'json')">Format JSON (2 spaces)</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'json-sort')">Format JSON (Sorted Keys)</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'json-min')">Minify JSON</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'xml')">Prettify XML / HTML</div>
+                  <div class="dropdown-item" onclick="formatContent('left', 'sql')">Prettify SQL</div>
+                </div>
+              </div>
+
+              <button class="btn-sm" onclick="triggerFileInput('left')" title="Load file">Load</button>
+              <button class="btn-sm" onclick="copyPaneText('left')" title="Copy text">Copy</button>
+              <button class="btn-sm" onclick="clearPane('left')" title="Clear">✕</button>
+              <input type="file" class="hidden-file-input" id="fileInputLeft" accept=".docx,.pptx,.pdf,.txt,.json,.xml,.html,.sql,.csv,.tsv,.log,.js,.py,.md" onchange="handleFileSelect(event, 'left')">
+            </div>
+          </div>
+          
+          <div class="pane-content-wrapper">
+            <div class="drop-overlay">Drop Word (.docx), PPTX (.pptx), PDF (.pdf), or text file here</div>
+            
+            <div class="empty-card" id="emptyCardLeft">
+              <div class="empty-title">Original (Left) is Empty</div>
+              <div class="empty-desc">Paste text or drop Word, PowerPoint, PDF, CSV, or code files here</div>
+              <button class="btn btn-primary" onclick="pasteFromClipboard('left')">Paste from Clipboard</button>
+              <div class="format-tags">
+                <span class="format-tag">Word .docx</span>
+                <span class="format-tag">PPT .pptx</span>
+                <span class="format-tag">PDF .pdf</span>
+                <span class="format-tag">CSV / TSV</span>
+                <span class="format-tag">Rich HTML</span>
+                <span class="format-tag">Code</span>
+              </div>
+            </div>
+
+            <textarea class="raw-textarea" id="textareaLeft" placeholder="Paste or drag original text / code / JSON here..." spellcheck="false"></textarea>
+            <div class="rich-editor" id="richEditorLeft" contenteditable="true" spellcheck="false"></div>
+          </div>
+        </div>
+
+        <!-- Resizer -->
+        <div class="pane-resizer" id="paneResizer" title="Drag to resize"></div>
+
+        <!-- Right Pane (Modified) -->
+        <div class="pane-half" id="paneRight">
+          <div class="pane-header">
+            <div class="pane-title">
+              <span id="rightPaneLabel">Modified</span>
+              <span id="rightLineCount" style="font-size:0.74rem; color:var(--text-muted); font-weight:normal;">(0 lines)</span>
+            </div>
+            <div class="pane-tools">
+              <button class="btn-sm btn-primary" onclick="pasteFromClipboard('right')" title="Paste clipboard">Paste</button>
+
+              <div class="dropdown">
+                <button class="btn-sm" id="btnFormatRight">Edit / Format ▾</button>
+                <div class="dropdown-content" id="formatDropdownRight">
+                  <div class="dropdown-header">Quick Transforms</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('lower', 'right')">To lowercase</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('upper', 'right')">To UPPERCASE</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('title', 'right')">Capitalize Words</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('sort-asc', 'right')">Sort lines (A-Z)</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('sort-desc', 'right')">Sort lines (Z-A)</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('unwrap-spaces', 'right')">Line breaks to spaces</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-excess-spaces', 'right')">Remove excess space</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-blank-lines', 'right')">Remove blank lines</div>
+                  <div class="dropdown-item" onclick="applyTextTransform('remove-duplicates', 'right')">Remove duplicates</div>
+                  <div class="dropdown-divider"></div>
+                  <div class="dropdown-header">Data & Code Prettifiers</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'csv')">Format CSV / TSV (Align Columns)</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'json')">Format JSON (2 spaces)</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'json-sort')">Format JSON (Sorted Keys)</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'json-min')">Minify JSON</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'xml')">Prettify XML / HTML</div>
+                  <div class="dropdown-item" onclick="formatContent('right', 'sql')">Prettify SQL</div>
+                </div>
+              </div>
+
+              <button class="btn-sm" onclick="triggerFileInput('right')" title="Load file">Load</button>
+              <button class="btn-sm" onclick="copyPaneText('right')" title="Copy text">Copy</button>
+              <button class="btn-sm" onclick="clearPane('right')" title="Clear">✕</button>
+              <input type="file" class="hidden-file-input" id="fileInputRight" accept=".docx,.pptx,.pdf,.txt,.json,.xml,.html,.sql,.csv,.tsv,.log,.js,.py,.md" onchange="handleFileSelect(event, 'right')">
+            </div>
+          </div>
+          
+          <div class="pane-content-wrapper">
+            <div class="drop-overlay">Drop Word (.docx), PPTX (.pptx), PDF (.pdf), or text file here</div>
+
+            <div class="empty-card" id="emptyCardRight">
+              <div class="empty-title">Modified (Right) is Empty</div>
+              <div class="empty-desc">Paste text or drop Word, PowerPoint, PDF, CSV, or code files here</div>
+              <button class="btn btn-primary" onclick="pasteFromClipboard('right')">Paste from Clipboard</button>
+              <div class="format-tags">
+                <span class="format-tag">Word .docx</span>
+                <span class="format-tag">PPT .pptx</span>
+                <span class="format-tag">PDF .pdf</span>
+                <span class="format-tag">CSV / TSV</span>
+                <span class="format-tag">Rich HTML</span>
+                <span class="format-tag">Code</span>
+              </div>
+            </div>
+
+            <textarea class="raw-textarea" id="textareaRight" placeholder="Paste or drag modified text / code / JSON here..." spellcheck="false"></textarea>
+            <div class="rich-editor" id="richEditorRight" contenteditable="true" spellcheck="false"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Unified Dual-Column Split Diff View (Guaranteed Pixel-Perfect Row Synchronization) -->
+      <div class="diff-display-container" id="diffViewSplit" style="display:block;" tabindex="0"></div>
+
+      <!-- Unified Inline Diff View -->
+      <div class="diff-display-container" id="diffViewUnified" style="display:none;" tabindex="0"></div>
+
+    </div>
+
+    <!-- Minimap Rail -->
+    <div class="minimap-rail" id="minimapRail" title="Visual Diff Overview">
+      <div class="minimap-viewport-slider" id="minimapSlider"></div>
+    </div>
+  </main>
+
+  <!-- Spacious Footer with Bulk Chunk Actions -->
+  <footer>
+    <div class="jump-controls">
+      <button class="btn btn-sm" id="btnFirstDiff" title="First Difference">|◀</button>
+      <button class="btn btn-sm" id="btnPrevDiff" title="Previous Difference (Alt+P / Shift+F7)">◀ Prev</button>
+      <span class="diff-counter-pill" id="diffCounterLabel">0 of 0 Differences</span>
+      <button class="btn btn-sm" id="btnNextDiff" title="Next Difference (Alt+N / F7)">Next ▶</button>
+      <button class="btn btn-sm" id="btnLastDiff" title="Last Difference">▶|</button>
+
+      <div style="height: 18px; width: 1px; background: var(--border); margin: 0 4px;"></div>
+      
+      <button class="btn btn-sm" id="btnMergeCurrentRight" onclick="mergeCurrentChunk('right')" title="Merge active diff chunk Left → Right (Alt+Right)">Chunk →</button>
+      <button class="btn btn-sm" id="btnMergeCurrentLeft" onclick="mergeCurrentChunk('left')" title="Merge active diff chunk Right → Left (Alt+Left)">← Chunk</button>
+    </div>
+
+    <div class="footer-author">
+      <span>Developed by <strong style="color:var(--text-bright);">Jayanth</strong> with <strong style="color:var(--text-bright);">Antigravity</strong></span>
+      <span>&bull;</span>
+      <button class="footer-link" onclick="openPrivacyModal()">Air-Gapped Privacy</button>
+      <span>&bull;</span>
+      <button class="footer-link" onclick="openHelpModal()">Shortcuts (?)</button>
+    </div>
+  </footer>
+
+  <!-- Help Modal -->
+  <div class="modal-backdrop" id="modalHelp" role="dialog" aria-modal="true">
+    <div class="modal-window">
+      <div class="modal-header">
+        <span class="modal-title">Keyboard Shortcuts & Guide</span>
+        <button class="btn-sm" onclick="closeHelpModal()" style="border:none; background:transparent; font-size:1.1rem; cursor:pointer;">✕</button>
+      </div>
+      <div class="modal-body">
+        <table class="shortcut-table">
+          <tr><td><span class="shortcut-key">Alt + S</span></td><td>Switch Left and Right texts</td></tr>
+          <tr><td><span class="shortcut-key">Alt + N</span> / <span class="shortcut-key">F7</span></td><td>Jump to Next Difference</td></tr>
+          <tr><td><span class="shortcut-key">Alt + P</span> / <span class="shortcut-key">Shift + F7</span></td><td>Jump to Previous Difference</td></tr>
+          <tr><td><span class="shortcut-key">Alt + →</span></td><td>Merge current diff chunk to Right</td></tr>
+          <tr><td><span class="shortcut-key">Alt + ←</span></td><td>Merge current diff chunk to Left</td></tr>
+          <tr><td><span class="shortcut-key">Alt + V</span></td><td>Toggle Split vs Unified view</td></tr>
+          <tr><td><span class="shortcut-key">Ctrl + F</span></td><td>Search inside Diff</td></tr>
+          <tr><td><span class="shortcut-key">Ctrl + B / I / U</span></td><td>Bold, Italic, Underline (in Rich Edit Mode)</td></tr>
+          <tr><td><span class="shortcut-key">?</span></td><td>Open this Help dialog</td></tr>
+          <tr><td><span class="shortcut-key">Esc</span></td><td>Close Search or Modal Dialogs</td></tr>
+        </table>
+        
+        <div style="margin-top:16px; font-size:0.82rem; color:var(--text-muted);">
+          100% Offline & Air-Gapped. Developed by <strong>Jayanth</strong> with <strong>Antigravity</strong>.
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" onclick="closeHelpModal()">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-backdrop" id="modalPrivacy" role="dialog" aria-modal="true">
+    <div class="modal-window">
+      <div class="modal-header">
+        <span class="modal-title">Air-Gapped Privacy & Security Sandbox</span>
+        <button class="btn-sm" onclick="closePrivacyModal()" style="border:none; background:transparent; font-size:1.1rem; cursor:pointer;">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:rgba(46, 160, 67, 0.1); border:1px solid rgba(46,160,67,0.3); border-radius:6px; padding:12px 16px; margin-bottom:16px; color:#3fb950; font-weight:500; font-size:0.84rem;">
+          ✓ 100% Client-Side Air-Gapped Execution Guarantee
+        </div>
+        
+        <p style="color:var(--text-muted); font-size:0.82rem; margin-bottom:12px;">
+          <strong>1. Zero Network Calls:</strong> No external CDNs, web fonts, analytics, telemetry, or remote server requests.
+        </p>
+
+        <p style="color:var(--text-muted); font-size:0.82rem; margin-bottom:12px;">
+          <strong>2. In-Memory Processing:</strong> Word (.docx), PowerPoint (.pptx), PDF (.pdf), CSV, and text streams are decompressed and parsed entirely inside browser RAM. Nothing is written to storage unless you click Export.
+        </p>
+
+        <p style="color:var(--text-muted); font-size:0.82rem;">
+          <strong>3. Enterprise Compliance:</strong> Aligned with HIPAA, GDPR, SOC 2, and strict corporate air-gapped workstations.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" onclick="closePrivacyModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Notification</div>
+
+  <!-- Script Logic -->
+  <script>
+    (function() {
+      'use strict';
+
+      const state = {
+        theme: localStorage.getItem('differ_theme') || 'dark',
+        viewMode: 'split',
+        isEditMode: false,
+        isRichMode: true,
+        granularity: 'word',
+        wordWrap: false,
+        diffChunks: [],
+        diffRows: [],
+        currentDiffIndex: -1,
+        fileNameLeft: 'original.txt',
+        fileNameRight: 'modified.txt',
+        filters: {
+          ignoreCase: false,
+          ignoreTrim: false,
+          ignoreAllWhitespace: false,
+          ignoreBlankLines: false,
+          formatDiffs: true,
+          normalizeEndings: true,
+          regexIgnore: ''
+        }
+      };
+
+      document.documentElement.setAttribute('data-theme', state.theme);
+
+      const textareaLeft = document.getElementById('textareaLeft');
+      const textareaRight = document.getElementById('textareaRight');
+      const richEditorLeft = document.getElementById('richEditorLeft');
+      const richEditorRight = document.getElementById('richEditorRight');
+      const diffViewSplit = document.getElementById('diffViewSplit');
+      const diffViewUnified = document.getElementById('diffViewUnified');
+      const panesContainer = document.getElementById('panesContainer');
+      const paneResizer = document.getElementById('paneResizer');
+      const paneLeft = document.getElementById('paneLeft');
+      const paneRight = document.getElementById('paneRight');
+      const minimapRail = document.getElementById('minimapRail');
+      const minimapSlider = document.getElementById('minimapSlider');
+      const mainWorkspace = document.getElementById('mainWorkspace');
+      const emptyCardLeft = document.getElementById('emptyCardLeft');
+      const emptyCardRight = document.getElementById('emptyCardRight');
+
+      const sampleRichLeft = `<p><b>Corporate Agreement v1.2</b></p><p>1. The subscription fee is $500 per month with <u>30-day notice</u>.</p><p>2. Maximum API throughput formula: E = mc<sup>2</sup> under standard conditions.</p><p>3. Chemical reagent required: H<sub>2</sub>O and <i>99.9% Pure Nitrogen</i>.</p><p>4. <s>Legacy endpoint v1 deprecated</s></p>`;
+      const sampleRichRight = `<p><b>Corporate Agreement v1.3</b></p><p>1. The subscription fee is $650 per month with <u>45-day notice</u>.</p><p>2. Maximum API throughput formula: E = mc<sup>2</sup> under peak load conditions.</p><p>3. Chemical reagent required: H<sub>2</sub>O and <b><i>99.9% Pure Nitrogen</i></b>.</p><p>4. <s>Legacy endpoint v1 & v2 deprecated</s></p><p>5. <b>New: Webhook notifications enabled</b></p>`;
+
+      richEditorLeft.innerHTML = sampleRichLeft;
+      richEditorRight.innerHTML = sampleRichRight;
+      textareaLeft.value = stripHtmlToText(sampleRichLeft);
+      textareaRight.value = stripHtmlToText(sampleRichRight);
+
+      /* ==============================================================================
+         1. ZIP & Offline Document Extractors (DOCX, PPTX, PDF with FlateDecode)
+         ============================================================================== */
+      async function readZipEntries(arrayBuffer) {
+        const view = new DataView(arrayBuffer);
+        const uint8 = new Uint8Array(arrayBuffer);
+        const entries = {};
+        let offset = 0;
+
+        while (offset < arrayBuffer.byteLength - 30) {
+          const sig = view.getUint32(offset, true);
+          if (sig === 0x04034b50) {
+            const compMethod = view.getUint16(offset + 8, true);
+            const compSize = view.getUint32(offset + 18, true);
+            const uncompSize = view.getUint32(offset + 22, true);
+            const fileNameLen = view.getUint16(offset + 26, true);
+            const extraLen = view.getUint16(offset + 28, true);
+            
+            const fileNameBytes = uint8.subarray(offset + 30, offset + 30 + fileNameLen);
+            const fileName = new TextDecoder('utf-8').decode(fileNameBytes);
+            const dataStart = offset + 30 + fileNameLen + extraLen;
+            const compData = uint8.subarray(dataStart, dataStart + compSize);
+
+            entries[fileName] = { compMethod, compData, uncompSize };
+            offset = dataStart + compSize;
+          } else {
+            offset++;
+          }
+        }
+        return entries;
+      }
+
+      async function decompressZipEntry(entry) {
+        if (!entry) return null;
+        if (entry.compMethod === 0) return new TextDecoder('utf-8').decode(entry.compData);
+        if (entry.compMethod === 8 && typeof DecompressionStream !== 'undefined') {
+          try {
+            const ds = new DecompressionStream('deflate-raw');
+            const writer = ds.writable.getWriter();
+            writer.write(entry.compData);
+            writer.close();
+            const response = new Response(ds.readable);
+            const buffer = await response.arrayBuffer();
+            return new TextDecoder('utf-8').decode(buffer);
+          } catch(e) {}
+        }
+        return null;
+      }
+
+      async function decompressDeflateBytes(uint8Data) {
+        if (typeof DecompressionStream === 'undefined') return null;
+        let rawBytes = uint8Data;
+        if (uint8Data.length > 6 && uint8Data[0] === 0x78 && (uint8Data[1] === 0x9c || uint8Data[1] === 0x01 || uint8Data[1] === 0xda || uint8Data[1] === 0x5e)) {
+          rawBytes = uint8Data.subarray(2, uint8Data.length - 4);
+        }
+        try {
+          const ds = new DecompressionStream('deflate-raw');
+          const writer = ds.writable.getWriter();
+          writer.write(rawBytes);
+          writer.close();
+          const response = new Response(ds.readable);
+          const buffer = await response.arrayBuffer();
+          return new Uint8Array(buffer);
+        } catch(e) {
+          try {
+            const ds = new DecompressionStream('deflate-raw');
+            const writer = ds.writable.getWriter();
+            writer.write(uint8Data);
+            writer.close();
+            const response = new Response(ds.readable);
+            const buffer = await response.arrayBuffer();
+            return new Uint8Array(buffer);
+          } catch(e2) {
+            return null;
+          }
+        }
+      }
+
+      async function parseDocxFile(arrayBuffer) {
+        const entries = await readZipEntries(arrayBuffer);
+        const docXml = entries['word/document.xml'];
+        if (!docXml) throw new Error('Invalid .docx file');
+
+        const xmlText = await decompressZipEntry(docXml);
+        if (!xmlText) throw new Error('Could not decompress document.xml');
+
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
+        let htmlResult = '';
+
+        const body = xmlDoc.getElementsByTagNameNS('*', 'body')[0];
+        if (!body) return '<p>[Empty Document]</p>';
+
+        function parseParagraph(p) {
+          let pContent = '';
+          const numPr = p.getElementsByTagNameNS('*', 'numPr')[0];
+          if (numPr) pContent += '• ';
+
+          const runsAndBreaks = p.querySelectorAll('*');
+          for (let node of runsAndBreaks) {
+            const nodeTag = node.localName || node.nodeName.split(':').pop();
+            if (nodeTag === 'br' || nodeTag === 'cr') {
+              pContent += '<br>';
+            } else if (nodeTag === 'r') {
+              let rText = '';
+              const tNodes = node.getElementsByTagNameNS('*', 't');
+              for (let t of tNodes) rText += t.textContent;
+              if (!rText) continue;
+
+              const rPr = node.getElementsByTagNameNS('*', 'rPr')[0];
+              let isBold = false, isItalic = false, isUnderline = false, isStrike = false, isSup = false, isSub = false;
+
+              if (rPr) {
+                if (rPr.getElementsByTagNameNS('*', 'b').length > 0) isBold = true;
+                if (rPr.getElementsByTagNameNS('*', 'i').length > 0) isItalic = true;
+                if (rPr.getElementsByTagNameNS('*', 'u').length > 0) isUnderline = true;
+                if (rPr.getElementsByTagNameNS('*', 'strike').length > 0) isStrike = true;
+                const vertAlign = rPr.getElementsByTagNameNS('*', 'vertAlign')[0];
+                if (vertAlign) {
+                  const val = vertAlign.getAttribute('w:val') || vertAlign.getAttribute('val');
+                  if (val === 'superscript') isSup = true;
+                  if (val === 'subscript') isSub = true;
+                }
+              }
+
+              let wrapped = escapeHtml(rText);
+              if (isBold) wrapped = `<b>${wrapped}</b>`;
+              if (isItalic) wrapped = `<i>${wrapped}</i>`;
+              if (isUnderline) wrapped = `<u>${wrapped}</u>`;
+              if (isStrike) wrapped = `<s>${wrapped}</s>`;
+              if (isSup) wrapped = `<sup>${wrapped}</sup>`;
+              if (isSub) wrapped = `<sub>${wrapped}</sub>`;
+
+              pContent += wrapped;
+            }
+          }
+          return pContent.trim() !== '' ? `<p>${pContent}</p>\n` : '';
+        }
+
+        for (let child of body.children) {
+          const tag = child.localName || child.nodeName.split(':').pop();
+          if (tag === 'p') {
+            htmlResult += parseParagraph(child);
+          } else if (tag === 'tbl') {
+            htmlResult += '<table>\n';
+            const rows = child.getElementsByTagNameNS('*', 'tr');
+            for (let tr of rows) {
+              htmlResult += '  <tr>';
+              const cells = tr.getElementsByTagNameNS('*', 'tc');
+              for (let tc of cells) {
+                let cellHtml = '';
+                const cellPs = tc.getElementsByTagNameNS('*', 'p');
+                for (let cp of cellPs) cellHtml += parseParagraph(cp);
+                htmlResult += `<td>${cellHtml || '&nbsp;'}</td>`;
+              }
+              htmlResult += '</tr>\n';
+            }
+            htmlResult += '</table>\n';
+          }
+        }
+        return htmlResult || '<p>[Empty Document]</p>';
+      }
+
+      async function parsePptxFile(arrayBuffer) {
+        const entries = await readZipEntries(arrayBuffer);
+        const slideKeys = Object.keys(entries).filter(k => k.match(/^ppt\/slides\/slide\d+\.xml$/));
+        slideKeys.sort((a, b) => parseInt(a.match(/\d+/)[0], 10) - parseInt(b.match(/\d+/)[0], 10));
+        if (slideKeys.length === 0) throw new Error('Invalid .pptx file');
+
+        let htmlResult = '';
+        const parser = new DOMParser();
+
+        for (let i = 0; i < slideKeys.length; i++) {
+          const slideXml = await decompressZipEntry(entries[slideKeys[i]]);
+          if (!slideXml) continue;
+
+          htmlResult += `<h3>Slide ${i + 1}</h3>\n`;
+          const xmlDoc = parser.parseFromString(slideXml, 'text/xml');
+          const paragraphs = xmlDoc.getElementsByTagNameNS('*', 'p');
+
+          for (let p of paragraphs) {
+            let pContent = '';
+            const childElements = p.querySelectorAll('*');
+            for (let child of childElements) {
+              const tag = child.localName || child.nodeName.split(':').pop();
+              if (tag === 'br') {
+                pContent += '<br>';
+              } else if (tag === 'r' || tag === 'fld') {
+                let rText = '';
+                const tNodes = child.getElementsByTagNameNS('*', 't');
+                for (let t of tNodes) rText += t.textContent;
+                if (!rText) continue;
+
+                const rPr = child.getElementsByTagNameNS('*', 'rPr')[0];
+                let isBold = false, isItalic = false, isUnderline = false, isSup = false, isSub = false;
+
+                if (rPr) {
+                  if (rPr.getAttribute('b') === '1') isBold = true;
+                  if (rPr.getAttribute('i') === '1') isItalic = true;
+                  if (rPr.getAttribute('u') === 'sng') isUnderline = true;
+                  const baseline = parseInt(rPr.getAttribute('baseline') || '0', 10);
+                  if (baseline > 0) isSup = true;
+                  if (baseline < 0) isSub = true;
+                }
+
+                let wrapped = escapeHtml(rText);
+                if (isBold) wrapped = `<b>${wrapped}</b>`;
+                if (isItalic) wrapped = `<i>${wrapped}</i>`;
+                if (isUnderline) wrapped = `<u>${wrapped}</u>`;
+                if (isSup) wrapped = `<sup>${wrapped}</sup>`;
+                if (isSub) wrapped = `<sub>${wrapped}</sub>`;
+
+                pContent += wrapped;
+              }
+            }
+            if (pContent.trim() !== '') htmlResult += `<p>${pContent}</p>\n`;
+          }
+        }
+        return htmlResult || '<p>[Empty Presentation]</p>';
+      }
+
+      async function parsePdfFile(arrayBuffer) {
+        const uint8 = new Uint8Array(arrayBuffer);
+        const textDecoderLatin1 = new TextDecoder('latin1');
+        const pdfLatin1 = textDecoderLatin1.decode(uint8);
+
+        let extractedLines = [];
+
+        function parsePdfContentStream(streamText) {
+          const lines = [];
+          
+          const tjRegex = /\(([^)]*)\)\s*Tj/g;
+          let m;
+          while ((m = tjRegex.exec(streamText)) !== null) {
+            const raw = m[1].replace(/\\([()\\])/g, '$1');
+            if (raw.trim()) lines.push(raw);
+          }
+
+          const arrayRegex = /\[(.*?)\]\s*TJ/g;
+          while ((m = arrayRegex.exec(streamText)) !== null) {
+            const inner = m[1];
+            const parts = inner.match(/\(([^)]*)\)/g);
+            if (parts) {
+              const combined = parts.map(p => p.slice(1, -1).replace(/\\([()\\])/g, '$1')).join('');
+              if (combined.trim()) lines.push(combined);
+            }
+          }
+
+          const hexRegex = /<([0-9a-fA-F\s]+)>\s*Tj/g;
+          while ((m = hexRegex.exec(streamText)) !== null) {
+            const hex = m[1].replace(/\s+/g, '');
+            let decoded = '';
+            for (let i = 0; i < hex.length; i += 2) {
+              const code = parseInt(hex.substr(i, 2), 16);
+              if (code >= 32 && code <= 126) decoded += String.fromCharCode(code);
+            }
+            if (decoded.trim()) lines.push(decoded);
+          }
+          return lines;
+        }
+
+        const streamHeaderRegex = /stream\r?\n/g;
+        let streamHeaderMatch;
+
+        while ((streamHeaderMatch = streamHeaderRegex.exec(pdfLatin1)) !== null) {
+          const streamStart = streamHeaderMatch.index + streamHeaderMatch[0].length;
+          const streamEnd = pdfLatin1.indexOf('endstream', streamStart);
+          if (streamEnd === -1) break;
+
+          const compressedBytes = uint8.subarray(streamStart, streamEnd);
+          if (compressedBytes.length > 2) {
+            const decompressed = await decompressDeflateBytes(compressedBytes);
+            if (decompressed) {
+              const decompressedStr = new TextDecoder('latin1').decode(decompressed);
+              const linesFromStream = parsePdfContentStream(decompressedStr);
+              if (linesFromStream.length > 0) extractedLines.push(...linesFromStream);
+            }
+          }
+        }
+
+        if (extractedLines.length === 0) {
+          const directLines = parsePdfContentStream(pdfLatin1);
+          if (directLines.length > 0) extractedLines.push(...directLines);
+        }
+
+        if (extractedLines.length > 0) {
+          return extractedLines.map(l => `<p>${escapeHtml(l)}</p>`).join('\n');
+        }
+        return `<p>[PDF loaded: ${uint8.byteLength} bytes &bull; Text layer might be scanned or encrypted]</p>`;
+      }
+
+      /* ==============================================================================
+         2. DOM & Text Utilities
+         ============================================================================== */
+      function sanitizeClipboardHtml(html) {
+        const doc = new DOMParser().parseFromString(html, 'text/html');
+        function cleanNode(node) {
+          if (node.nodeType === Node.TEXT_NODE) return escapeHtml(node.textContent);
+          if (node.nodeType !== Node.ELEMENT_NODE) return '';
+
+          const tag = node.tagName.toLowerCase();
+          const children = Array.from(node.childNodes).map(cleanNode).join('');
+
+          if (tag === 'b' || tag === 'strong') return `<b>${children}</b>`;
+          if (tag === 'i' || tag === 'em') return `<i>${children}</i>`;
+          if (tag === 'u') return `<u>${children}</u>`;
+          if (tag === 's' || tag === 'strike' || tag === 'del') return `<s>${children}</s>`;
+          if (tag === 'sup') return `<sup>${children}</sup>`;
+          if (tag === 'sub') return `<sub>${children}</sub>`;
+          if (tag === 'p' || tag === 'div') return `<p>${children}</p>`;
+          if (['h1','h2','h3','h4','h5','h6'].includes(tag)) return `<${tag}>${children}</${tag}>`;
+          if (tag === 'br') return '<br>';
+          if (tag === 'ul' || tag === 'ol') return `<${tag}>${children}</${tag}>`;
+          if (tag === 'li') return `<li>${children}</li>`;
+          if (tag === 'table') return `<table>${children}</table>`;
+          if (tag === 'tr') return `<tr>${children}</tr>`;
+          if (tag === 'td' || tag === 'th') return `<td>${children}</td>`;
+          return children;
+        }
+        return Array.from(doc.body.childNodes).map(cleanNode).join('\n');
+      }
+
+      function stripHtmlToText(html) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = html;
+        return tmp.textContent || tmp.innerText || '';
+      }
+
+      function escapeHtml(str) {
+        if (!str) return '';
+        return str
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function htmlToBlockNodes(htmlStr) {
+        const t = document.createElement('div');
+        t.innerHTML = htmlStr;
+        const nodes = Array.from(t.childNodes).filter(n => n.nodeType === Node.ELEMENT_NODE);
+        if (nodes.length > 0) return nodes;
+        const p = document.createElement('p');
+        p.innerHTML = htmlStr;
+        return [p];
+      }
+
+      window.execRichFormat = function(cmd) {
+        document.execCommand(cmd, false, null);
+        debouncedCompute();
+      };
+
+      window.pasteFromClipboard = async function(target) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.read) {
+            const items = await navigator.clipboard.read();
+            for (let item of items) {
+              if (item.types.includes('text/html')) {
+                const blob = await item.getType('text/html');
+                const html = await blob.text();
+                const sanitized = sanitizeClipboardHtml(html);
+                if (target === 'left') {
+                  richEditorLeft.innerHTML = sanitized;
+                  textareaLeft.value = stripHtmlToText(sanitized);
+                } else {
+                  richEditorRight.innerHTML = sanitized;
+                  textareaRight.value = stripHtmlToText(sanitized);
+                }
+                updateEmptyCards();
+                computeFullDiff();
+                showToast(`Pasted formatted content (${target})`);
+                return;
+              }
+            }
+          }
+          const text = await navigator.clipboard.readText();
+          if (text) {
+            if (target === 'left') {
+              textareaLeft.value = text;
+              richEditorLeft.innerHTML = text.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+            } else {
+              textareaRight.value = text;
+              richEditorRight.innerHTML = text.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+            }
+            updateEmptyCards();
+            computeFullDiff();
+            showToast(`Pasted text (${target})`);
+          }
+        } catch(err) {
+          const editor = target === 'left' ? (state.isRichMode ? richEditorLeft : textareaLeft) : (state.isRichMode ? richEditorRight : textareaRight);
+          editor.focus();
+          showToast('Press Ctrl+V inside the box');
+        }
+      };
+
+      [richEditorLeft, richEditorRight].forEach((editor, idx) => {
+        const target = idx === 0 ? 'left' : 'right';
+        editor.addEventListener('paste', (e) => {
+          e.preventDefault();
+          const html = e.clipboardData.getData('text/html');
+          if (html) {
+            const sanitized = sanitizeClipboardHtml(html);
+            document.execCommand('insertHTML', false, sanitized);
+          } else {
+            const text = e.clipboardData.getData('text/plain');
+            document.execCommand('insertText', false, text);
+          }
+          if (target === 'left') textareaLeft.value = stripHtmlToText(editor.innerHTML);
+          else textareaRight.value = stripHtmlToText(editor.innerHTML);
+          updateEmptyCards();
+          debouncedCompute();
+        });
+      });
+
+      function updateEmptyCards() {
+        const leftEmpty = state.isRichMode ? richEditorLeft.textContent.trim() === '' : textareaLeft.value.trim() === '';
+        const rightEmpty = state.isRichMode ? richEditorRight.textContent.trim() === '' : textareaRight.value.trim() === '';
+
+        if (leftEmpty && state.isEditMode) emptyCardLeft.classList.remove('hide');
+        else emptyCardLeft.classList.add('hide');
+
+        if (rightEmpty && state.isEditMode) emptyCardRight.classList.remove('hide');
+        else emptyCardRight.classList.add('hide');
+      }
+
+      /* ==============================================================================
+         3. Text Transformation Suite (text-compare.com Feature Parity)
+         ============================================================================== */
+      const TextTransforms = {
+        lower: (text) => text.toLowerCase(),
+        upper: (text) => text.toUpperCase(),
+        title: (text) => text.replace(/\b[a-z\u00C0-\u024F]/gi, l => l.toUpperCase()),
+        'sort-asc': (text) => {
+          return text.split(/\r?\n/).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' })).join('\n');
+        },
+        'sort-desc': (text) => {
+          return text.split(/\r?\n/).sort((a, b) => b.localeCompare(a, undefined, { numeric: true, sensitivity: 'base' })).join('\n');
+        },
+        'unwrap-spaces': (text) => {
+          return text.replace(/(\r\n|\n|\r)+/g, ' ').replace(/[ \t]{2,}/g, ' ').trim();
+        },
+        'remove-excess-spaces': (text) => {
+          return text.split(/\r?\n/).map(l => l.replace(/[ \t]+/g, ' ').trim()).join('\n');
+        },
+        'remove-blank-lines': (text) => {
+          return text.split(/\r?\n/).filter(l => l.trim().length > 0).join('\n');
+        },
+        'remove-duplicates': (text) => {
+          return Array.from(new Set(text.split(/\r?\n/))).join('\n');
+        }
+      };
+
+      window.applyTextTransform = function(action, target) {
+        const fn = TextTransforms[action];
+        if (!fn) return;
+
+        function applyToSide(side) {
+          const textarea = side === 'left' ? textareaLeft : textareaRight;
+          const richEditor = side === 'left' ? richEditorLeft : richEditorRight;
+          
+          const raw = textarea.value;
+          const transformed = fn(raw);
+          textarea.value = transformed;
+          richEditor.innerHTML = transformed.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+        }
+
+        if (target === 'both' || target === 'left') applyToSide('left');
+        if (target === 'both' || target === 'right') applyToSide('right');
+
+        updateEmptyCards();
+        computeFullDiff();
+        showToast(`Applied ${action} (${target})`);
+        document.querySelectorAll('.dropdown-content').forEach(d => d.classList.remove('show'));
+      };
+
+      /* ==============================================================================
+         4. Diffing Algorithm with Memory Guard & Fast Large Sequence Alignment
+         ============================================================================== */
+      function normalizeLine(line, filters) {
+        let str = line;
+        if (filters.normalizeEndings) str = str.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+        if (filters.regexIgnore) {
+          try {
+            const re = new RegExp(filters.regexIgnore, filters.ignoreCase ? 'gi' : 'g');
+            str = str.replace(re, '');
+          } catch(e) {}
+        }
+        if (filters.ignoreCase) str = str.toLowerCase();
+        if (filters.ignoreTrim) str = str.trim();
+        if (filters.ignoreAllWhitespace) str = str.replace(/\s+/g, '');
+        return str;
+      }
+
+      function computeLCS(arr1, arr2, compareFn) {
+        const m = arr1.length, n = arr2.length;
+        const dp = [];
+        for (let i = 0; i <= m; i++) dp[i] = new Int32Array(n + 1);
+
+        for (let i = 0; i < m; i++) {
+          for (let j = 0; j < n; j++) {
+            if (compareFn(arr1[i], arr2[j])) dp[i + 1][j + 1] = dp[i][j] + 1;
+            else dp[i + 1][j + 1] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+          }
+        }
+        return dp;
+      }
+
+      function fastDiffLargeSequences(arr1, arr2, compareFn) {
+        const map2 = new Map();
+        for (let j = 0; j < arr2.length; j++) {
+          const key = arr2[j].norm || arr2[j];
+          if (!map2.has(key)) map2.set(key, []);
+          map2.get(key).push(j);
+        }
+
+        const result = [];
+        let curJ = 0;
+
+        for (let i = 0; i < arr1.length; i++) {
+          const key = arr1[i].norm || arr1[i];
+          const indices = map2.get(key);
+          let matchJ = -1;
+          if (indices) {
+            for (let idx of indices) {
+              if (idx >= curJ) { matchJ = idx; break; }
+            }
+          }
+
+          if (matchJ !== -1) {
+            while (curJ < matchJ) {
+              result.push({ type: 'insert', val2: arr2[curJ] });
+              curJ++;
+            }
+            result.push({ type: 'equal', val1: arr1[i], val2: arr2[curJ] });
+            curJ++;
+          } else {
+            result.push({ type: 'delete', val1: arr1[i] });
+          }
+        }
+
+        while (curJ < arr2.length) {
+          result.push({ type: 'insert', val2: arr2[curJ] });
+          curJ++;
+        }
+
+        return result;
+      }
+
+      function diffSequences(arr1, arr2, compareFn) {
+        let prefixLen = 0;
+        while (prefixLen < arr1.length && prefixLen < arr2.length && compareFn(arr1[prefixLen], arr2[prefixLen])) {
+          prefixLen++;
+        }
+
+        let suffixLen = 0;
+        while (suffixLen < (arr1.length - prefixLen) && suffixLen < (arr2.length - prefixLen) && 
+               compareFn(arr1[arr1.length - 1 - suffixLen], arr2[arr2.length - 1 - suffixLen])) {
+          suffixLen++;
+        }
+
+        const mid1 = arr1.slice(prefixLen, arr1.length - suffixLen);
+        const mid2 = arr2.slice(prefixLen, arr2.length - suffixLen);
+
+        let midResult = [];
+
+        if (mid1.length * mid2.length > 20000000) {
+          midResult = fastDiffLargeSequences(mid1, mid2, compareFn);
+        } else {
+          const dp = computeLCS(mid1, mid2, compareFn);
+          let i = mid1.length, j = mid2.length;
+
+          while (i > 0 || j > 0) {
+            if (i > 0 && j > 0 && compareFn(mid1[i - 1], mid2[j - 1])) {
+              midResult.push({ type: 'equal', val1: mid1[i - 1], val2: mid2[j - 1] });
+              i--; j--;
+            } else if (j > 0 && (i === 0 || dp[i][j - 1] >= dp[i - 1][j])) {
+              midResult.push({ type: 'insert', val2: mid2[j - 1] });
+              j--;
+            } else if (i > 0 && (j === 0 || dp[i][j - 1] < dp[i - 1][j])) {
+              midResult.push({ type: 'delete', val1: mid1[i - 1] });
+              i--;
+            }
+          }
+          midResult.reverse();
+        }
+
+        const result = [];
+        for (let p = 0; p < prefixLen; p++) {
+          result.push({ type: 'equal', val1: arr1[p], val2: arr2[p] });
+        }
+        for (let m = 0; m < midResult.length; m++) {
+          result.push(midResult[m]);
+        }
+        for (let s = arr1.length - suffixLen; s < arr1.length; s++) {
+          const s2 = arr2.length - (arr1.length - s);
+          result.push({ type: 'equal', val1: arr1[s], val2: arr2[s2] });
+        }
+
+        return result;
+      }
+
+      function tokenizeWords(str) {
+        return str.match(/[\p{L}\p{N}_]+|[^\p{L}\p{N}\s]|[\s]+/gu) || [];
+      }
+
+      function compareTokens(a, b, filters) {
+        let s1 = a, s2 = b;
+        if (filters.regexIgnore) {
+          try {
+            const re = new RegExp(filters.regexIgnore, filters.ignoreCase ? 'gi' : 'g');
+            s1 = s1.replace(re, '');
+            s2 = s2.replace(re, '');
+          } catch(e) {}
+        }
+        if (filters.ignoreCase) { s1 = s1.toLowerCase(); s2 = s2.toLowerCase(); }
+        if (filters.ignoreTrim) { s1 = s1.trim(); s2 = s2.trim(); }
+        if (filters.ignoreAllWhitespace) { s1 = s1.replace(/\s+/g, ''); s2 = s2.replace(/\s+/g, ''); }
+        return s1 === s2;
+      }
+
+      function diffLineWords(line1, line2, filters) {
+        const words1 = tokenizeWords(line1);
+        const words2 = tokenizeWords(line2);
+        const diffs = diffSequences(words1, words2, (a, b) => compareTokens(a, b, filters));
+
+        let html1 = '', html2 = '';
+        diffs.forEach(d => {
+          if (d.type === 'equal') {
+            html1 += escapeHtml(d.val1);
+            html2 += escapeHtml(d.val2);
+          } else if (d.type === 'delete') {
+            html1 += `<span class="diff-char-del">${escapeHtml(d.val1)}</span>`;
+          } else if (d.type === 'insert') {
+            html2 += `<span class="diff-char-ins">${escapeHtml(d.val2)}</span>`;
+          }
+        });
+        return { html1, html2 };
+      }
+
+      function diffLineChars(line1, line2, filters) {
+        const chars1 = Array.from(line1);
+        const chars2 = Array.from(line2);
+        const diffs = diffSequences(chars1, chars2, (a, b) => compareTokens(a, b, filters));
+
+        let html1 = '', html2 = '';
+        diffs.forEach(d => {
+          if (d.type === 'equal') {
+            html1 += escapeHtml(d.val1);
+            html2 += escapeHtml(d.val2);
+          } else if (d.type === 'delete') {
+            html1 += `<span class="diff-char-del">${escapeHtml(d.val1)}</span>`;
+          } else if (d.type === 'insert') {
+            html2 += `<span class="diff-char-ins">${escapeHtml(d.val2)}</span>`;
+          }
+        });
+        return { html1, html2 };
+      }
+
+      function extractCleanLines(editor, isRich) {
+        let rawLines = [];
+        let htmlLines = [];
+
+        if (isRich) {
+          const temp = document.createElement('div');
+          temp.innerHTML = editor.innerHTML;
+          const blockNodes = temp.querySelectorAll('p, div, h1, h2, h3, h4, h5, h6, li, tr');
+
+          if (blockNodes.length > 0) {
+            blockNodes.forEach(node => {
+              const text = node.textContent || '';
+              rawLines.push(text);
+              htmlLines.push(node.outerHTML || node.innerHTML || escapeHtml(text));
+            });
+          } else {
+            rawLines = temp.textContent.split(/\r?\n/);
+            htmlLines = rawLines.map(escapeHtml);
+          }
+        } else {
+          rawLines = editor.value.split(/\r?\n/);
+          htmlLines = rawLines.map(escapeHtml);
+        }
+
+        return { rawLines, htmlLines };
+      }
+
+      function computeFullDiff() {
+        const leftData = extractCleanLines(state.isRichMode ? richEditorLeft : textareaLeft, state.isRichMode);
+        const rightData = extractCleanLines(state.isRichMode ? richEditorRight : textareaRight, state.isRichMode);
+
+        let rawLines1 = leftData.rawLines;
+        let htmlLines1 = leftData.htmlLines;
+        let rawLines2 = rightData.rawLines;
+        let htmlLines2 = rightData.htmlLines;
+
+        // Symmetric Blank Lines Filter
+        if (state.filters.ignoreBlankLines) {
+          const filteredLeft = [];
+          const filteredRight = [];
+          
+          for (let i = 0; i < rawLines1.length; i++) {
+            if (rawLines1[i].trim() !== '') {
+              filteredLeft.push({ raw: rawLines1[i], html: htmlLines1[i], originalLine: i + 1 });
+            }
+          }
+          for (let i = 0; i < rawLines2.length; i++) {
+            if (rawLines2[i].trim() !== '') {
+              filteredRight.push({ raw: rawLines2[i], html: htmlLines2[i], originalLine: i + 1 });
+            }
+          }
+          rawLines1 = filteredLeft.map(x => x.raw);
+          htmlLines1 = filteredLeft.map(x => x.html);
+          rawLines2 = filteredRight.map(x => x.raw);
+          htmlLines2 = filteredRight.map(x => x.html);
+        }
+
+        document.getElementById('leftLineCount').textContent = `(${rawLines1.length} lines)`;
+        document.getElementById('rightLineCount').textContent = `(${rawLines2.length} lines)`;
+
+        const norm1 = rawLines1.map(l => normalizeLine(l, state.filters));
+        const norm2 = rawLines2.map(l => normalizeLine(l, state.filters));
+
+        const rawLineDiffs = diffSequences(
+          rawLines1.map((l, idx) => ({ raw: l, cleanHtml: htmlLines1[idx], norm: norm1[idx], index: idx + 1 })),
+          rawLines2.map((l, idx) => ({ raw: l, cleanHtml: htmlLines2[idx], norm: norm2[idx], index: idx + 1 })),
+          (a, b) => a.norm === b.norm
+        );
+
+        const splitRows = [];
+        let leftLineNum = 1, rightLineNum = 1;
+        let diffChunks = [];
+        let stats = { add: 0, del: 0, mod: 0, equal: 0 };
+
+        let idx = 0;
+        while (idx < rawLineDiffs.length) {
+          const item = rawLineDiffs[idx];
+
+          if (item.type === 'equal') {
+            let styleBadge = '';
+            if (state.filters.formatDiffs && item.val1.cleanHtml !== item.val2.cleanHtml) {
+              styleBadge = `<span class="style-badge" title="Formatting changed">Format</span>`;
+            }
+
+            splitRows.push({
+              type: 'equal',
+              leftNum: leftLineNum++,
+              rightNum: rightLineNum++,
+              leftRaw: item.val1.raw,
+              rightRaw: item.val2.raw,
+              leftCleanHtml: item.val1.cleanHtml,
+              rightCleanHtml: item.val2.cleanHtml,
+              leftHtml: item.val1.cleanHtml,
+              rightHtml: item.val2.cleanHtml + styleBadge
+            });
+            stats.equal++;
+            idx++;
+          } else {
+            const delBlock = [];
+            const insBlock = [];
+
+            while (idx < rawLineDiffs.length && rawLineDiffs[idx].type !== 'equal') {
+              if (rawLineDiffs[idx].type === 'delete') delBlock.push(rawLineDiffs[idx].val1);
+              else if (rawLineDiffs[idx].type === 'insert') insBlock.push(rawLineDiffs[idx].val2);
+              idx++;
+            }
+
+            const chunkStartRowIndex = splitRows.length;
+            const maxLen = Math.max(delBlock.length, insBlock.length);
+
+            for (let k = 0; k < maxLen; k++) {
+              const d = delBlock[k];
+              const ins = insBlock[k];
+
+              if (d && ins) {
+                stats.mod++;
+                let intra;
+                if (state.granularity === 'word') intra = diffLineWords(d.raw, ins.raw, state.filters);
+                else if (state.granularity === 'char') intra = diffLineChars(d.raw, ins.raw, state.filters);
+                else intra = { html1: d.cleanHtml, html2: ins.cleanHtml };
+
+                splitRows.push({
+                  type: 'modify',
+                  leftNum: leftLineNum++,
+                  rightNum: rightLineNum++,
+                  leftRaw: d.raw,
+                  rightRaw: ins.raw,
+                  leftCleanHtml: d.cleanHtml,
+                  rightCleanHtml: ins.cleanHtml,
+                  leftHtml: intra.html1,
+                  rightHtml: intra.html2
+                });
+              } else if (d && !ins) {
+                stats.del++;
+                splitRows.push({
+                  type: 'delete',
+                  leftNum: leftLineNum++,
+                  rightNum: null,
+                  leftRaw: d.raw,
+                  rightRaw: '',
+                  leftCleanHtml: d.cleanHtml,
+                  rightCleanHtml: '',
+                  leftHtml: `<span class="diff-char-del">${d.cleanHtml}</span>`,
+                  rightHtml: ''
+                });
+              } else if (!d && ins) {
+                stats.add++;
+                splitRows.push({
+                  type: 'insert',
+                  leftNum: null,
+                  rightNum: rightLineNum++,
+                  leftRaw: '',
+                  rightRaw: ins.raw,
+                  leftCleanHtml: '',
+                  rightCleanHtml: ins.cleanHtml,
+                  leftHtml: '',
+                  rightHtml: `<span class="diff-char-ins">${ins.cleanHtml}</span>`
+                });
+              }
+            }
+
+            diffChunks.push({
+              id: diffChunks.length,
+              startRow: chunkStartRowIndex,
+              rowCount: maxLen,
+              delLines: delBlock.map(x => x.raw),
+              delHtmls: delBlock.map(x => x.cleanHtml),
+              insLines: insBlock.map(x => x.raw),
+              insHtmls: insBlock.map(x => x.cleanHtml)
+            });
+          }
+        }
+
+        state.diffRows = splitRows;
+        state.diffChunks = diffChunks;
+
+        updateStatsUI(stats, rawLines1.length, rawLines2.length);
+        renderDiffUI(Math.max(rawLines1.length, rawLines2.length, 1));
+        renderMinimap(splitRows);
+      }
+
+      function updateStatsUI(stats, totalLeft, totalRight) {
+        document.getElementById('badgeAdd').textContent = `+${stats.add}`;
+        document.getElementById('badgeDel').textContent = `-${stats.del}`;
+        document.getElementById('badgeMod').textContent = `~${stats.mod}`;
+
+        const totalDiffs = stats.add + stats.del + stats.mod;
+        let matchPct = 100;
+
+        if (totalLeft + totalRight === 0) {
+          matchPct = 100;
+        } else if (totalDiffs > 0) {
+          matchPct = Math.max(0, Math.min(100, Math.round(((stats.equal * 2) / (totalLeft + totalRight)) * 100)));
+        }
+
+        document.getElementById('badgeMatch').textContent = `${matchPct}% Match`;
+
+        const counter = document.getElementById('diffCounterLabel');
+        if (state.diffChunks.length === 0) {
+          counter.textContent = '0 of 0 Differences';
+          state.currentDiffIndex = -1;
+        } else {
+          if (state.currentDiffIndex < 0) state.currentDiffIndex = 0;
+          counter.textContent = `${state.currentDiffIndex + 1} of ${state.diffChunks.length} Differences`;
+        }
+      }
+
+      /* ==============================================================================
+         5. Rendering Engine with Dynamic Gutter Width Scaling
+         ============================================================================== */
+      function renderDiffUI(totalLinesCount) {
+        if (state.isEditMode) {
+          panesContainer.style.display = 'flex';
+          diffViewSplit.style.display = 'none';
+          diffViewUnified.style.display = 'none';
+
+          if (state.isRichMode) {
+            richEditorLeft.style.display = 'block';
+            richEditorRight.style.display = 'block';
+            textareaLeft.style.display = 'none';
+            textareaRight.style.display = 'none';
+          } else {
+            textareaLeft.style.display = 'block';
+            textareaRight.style.display = 'block';
+            richEditorLeft.style.display = 'none';
+            richEditorRight.style.display = 'none';
+          }
+          updateEmptyCards();
+          return;
+        }
+
+        panesContainer.style.display = 'none';
+
+        // Calculate dynamic gutter width for 5-digit / 6-digit line scaling
+        const maxLines = totalLinesCount || 1;
+        const numDigits = String(maxLines).length;
+        const gutterWidth = Math.max(46, numDigits * 9 + 14);
+
+        if (state.viewMode === 'split') {
+          diffViewSplit.style.display = 'block';
+          diffViewUnified.style.display = 'none';
+
+          let html = `
+            <table class="diff-table diff-split-table">
+              <colgroup>
+                <col style="width:${gutterWidth}px;">
+                <col style="width:26px;">
+                <col style="width:calc(50% - ${(gutterWidth + 29)}px);">
+                <col style="width:6px;">
+                <col style="width:26px;">
+                <col style="width:${gutterWidth}px;">
+                <col style="width:calc(50% - ${(gutterWidth + 29)}px);">
+              </colgroup>
+              <tbody>
+          `;
+
+          state.diffRows.forEach((row, rIdx) => {
+            const rowClassLeft = row.type === 'delete' ? 'row-del' : (row.type === 'modify' ? 'row-mod-left' : (row.type === 'insert' ? 'row-empty' : ''));
+            const rowClassRight = row.type === 'insert' ? 'row-add' : (row.type === 'modify' ? 'row-mod-right' : (row.type === 'delete' ? 'row-empty' : ''));
+
+            const mergeLeftBtn = (row.type !== 'equal' && row.leftNum !== null) ? 
+              `<button class="btn-merge" title="Copy Left to Right" onclick="mergeRowToRight(${rIdx})">→</button>` : '';
+            const mergeRightBtn = (row.type !== 'equal' && row.rightNum !== null) ? 
+              `<button class="btn-merge" title="Copy Right to Left" onclick="mergeRowToLeft(${rIdx})">←</button>` : '';
+
+            html += `
+              <tr class="diff-row" data-row-idx="${rIdx}">
+                <td class="diff-line-num ${rowClassLeft}" style="min-width:${gutterWidth}px;">${row.leftNum !== null ? row.leftNum : ''}</td>
+                <td class="diff-gutter-action ${rowClassLeft}">${mergeLeftBtn}</td>
+                <td class="diff-line-code diff-code-left ${rowClassLeft}">${row.leftHtml || (row.type === 'insert' ? '&nbsp;' : '')}</td>
+                
+                <td class="diff-divider-cell"></td>
+                
+                <td class="diff-gutter-action ${rowClassRight}">${mergeRightBtn}</td>
+                <td class="diff-line-num ${rowClassRight}" style="min-width:${gutterWidth}px;">${row.rightNum !== null ? row.rightNum : ''}</td>
+                <td class="diff-line-code diff-code-right ${rowClassRight}">${row.rightHtml || (row.type === 'delete' ? '&nbsp;' : '')}</td>
+              </tr>
+            `;
+          });
+
+          html += `</tbody></table>`;
+          diffViewSplit.innerHTML = html;
+        } else {
+          diffViewSplit.style.display = 'none';
+          diffViewUnified.style.display = 'block';
+
+          let html = `
+            <table class="diff-table">
+              <colgroup>
+                <col style="width:${gutterWidth}px;">
+                <col style="width:${gutterWidth}px;">
+                <col style="width:24px;">
+                <col>
+              </colgroup>
+              <tbody>
+          `;
+
+          state.diffRows.forEach((row, rIdx) => {
+            if (row.type === 'equal') {
+              html += `
+                <tr class="diff-row" data-row-idx="${rIdx}">
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.leftNum}</td>
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.rightNum}</td>
+                  <td class="diff-gutter-action" style="color:var(--text-muted);">&nbsp;</td>
+                  <td class="diff-line-code">${row.leftHtml}</td>
+                </tr>
+              `;
+            } else if (row.type === 'delete') {
+              html += `
+                <tr class="diff-row row-del" data-row-idx="${rIdx}">
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.leftNum}</td>
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">&nbsp;</td>
+                  <td class="diff-gutter-action" style="color:var(--diff-del-text); font-weight:bold;">-</td>
+                  <td class="diff-line-code">${row.leftHtml}</td>
+                </tr>
+              `;
+            } else if (row.type === 'insert') {
+              html += `
+                <tr class="diff-row row-add" data-row-idx="${rIdx}">
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">&nbsp;</td>
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.rightNum}</td>
+                  <td class="diff-gutter-action" style="color:var(--diff-add-text); font-weight:bold;">+</td>
+                  <td class="diff-line-code">${row.rightHtml}</td>
+                </tr>
+              `;
+            } else if (row.type === 'modify') {
+              html += `
+                <tr class="diff-row row-del" data-row-idx="${rIdx}">
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.leftNum}</td>
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">&nbsp;</td>
+                  <td class="diff-gutter-action" style="color:var(--diff-del-text); font-weight:bold;">-</td>
+                  <td class="diff-line-code">${row.leftHtml}</td>
+                </tr>
+                <tr class="diff-row row-add" data-row-idx="${rIdx}">
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">&nbsp;</td>
+                  <td class="diff-line-num" style="min-width:${gutterWidth}px;">${row.rightNum}</td>
+                  <td class="diff-gutter-action" style="color:var(--diff-add-text); font-weight:bold;">+</td>
+                  <td class="diff-line-code">${row.rightHtml}</td>
+                </tr>
+              `;
+            }
+          });
+          html += '</tbody></table>';
+          diffViewUnified.innerHTML = html;
+        }
+
+        highlightActiveDiff();
+        setupContainerScroll(state.viewMode === 'split' ? diffViewSplit : diffViewUnified);
+      }
+
+      function renderMinimap(rows) {
+        const existingTicks = minimapRail.querySelectorAll('.minimap-tick');
+        existingTicks.forEach(t => t.remove());
+
+        if (!rows || rows.length === 0) return;
+        const total = rows.length;
+
+        rows.forEach((r, idx) => {
+          if (r.type !== 'equal') {
+            const tick = document.createElement('div');
+            tick.className = `minimap-tick tick-${r.type === 'insert' ? 'add' : (r.type === 'delete' ? 'del' : 'mod')}`;
+            tick.style.top = `${(idx / total) * 100}%`;
+            minimapRail.appendChild(tick);
+          }
+        });
+      }
+
+      function setupContainerScroll(scrollEl) {
+        if (!scrollEl) return;
+        scrollEl.onscroll = () => updateMinimapSlider(scrollEl);
+        updateMinimapSlider(scrollEl);
+      }
+
+      function updateMinimapSlider(scrollEl) {
+        if (!scrollEl || scrollEl.scrollHeight === 0) return;
+        const pctTop = (scrollEl.scrollTop / scrollEl.scrollHeight) * 100;
+        const pctHeight = (scrollEl.clientHeight / scrollEl.scrollHeight) * 100;
+        minimapSlider.style.top = `${pctTop}%`;
+        minimapSlider.style.height = `${Math.max(pctHeight, 5)}%`;
+      }
+
+      minimapRail.addEventListener('click', (e) => {
+        const rect = minimapRail.getBoundingClientRect();
+        const pct = (e.clientY - rect.top) / rect.height;
+        const targetScrollEl = state.viewMode === 'split' ? diffViewSplit : diffViewUnified;
+        if (targetScrollEl) {
+          targetScrollEl.scrollTop = pct * targetScrollEl.scrollHeight - (targetScrollEl.clientHeight / 2);
+        }
+      });
+
+      /* ==============================================================================
+         6. Navigation & TreeWalker DOM Text Search (Zero Tag Corruption)
+         ============================================================================== */
+      function jumpToDiff(index) {
+        if (!state.diffChunks || state.diffChunks.length === 0) return;
+        if (index < 0) index = 0;
+        if (index >= state.diffChunks.length) index = state.diffChunks.length - 1;
+
+        state.currentDiffIndex = index;
+        document.getElementById('diffCounterLabel').textContent = `${state.currentDiffIndex + 1} of ${state.diffChunks.length} Differences`;
+
+        highlightActiveDiff();
+        const chunk = state.diffChunks[index];
+        const targetRow = document.querySelector(`[data-row-idx="${chunk.startRow}"]`);
+        if (targetRow) targetRow.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      function highlightActiveDiff() {
+        document.querySelectorAll('.current-active-diff').forEach(el => el.classList.remove('current-active-diff'));
+        if (state.currentDiffIndex < 0 || !state.diffChunks[state.currentDiffIndex]) return;
+
+        const chunk = state.diffChunks[state.currentDiffIndex];
+        for (let i = 0; i < chunk.rowCount; i++) {
+          const rowElements = document.querySelectorAll(`[data-row-idx="${chunk.startRow + i}"]`);
+          rowElements.forEach(el => el.classList.add('current-active-diff'));
+        }
+      }
+
+      document.getElementById('btnNextDiff').onclick = () => jumpToDiff(state.currentDiffIndex + 1);
+      document.getElementById('btnPrevDiff').onclick = () => jumpToDiff(state.currentDiffIndex - 1);
+      document.getElementById('btnFirstDiff').onclick = () => jumpToDiff(0);
+      document.getElementById('btnLastDiff').onclick = () => jumpToDiff(state.diffChunks.length - 1);
+
+      // Search Panel
+      const searchPanel = document.getElementById('searchPanel');
+      const searchQuery = document.getElementById('searchQuery');
+      const searchMatchCount = document.getElementById('searchMatchCount');
+      let searchMatches = [];
+      let currentMatchIdx = 0;
+
+      function clearSearchHighlights() {
+        document.querySelectorAll('mark.search-highlight').forEach(m => {
+          const parent = m.parentNode;
+          if (parent) {
+            parent.replaceChild(document.createTextNode(m.textContent), m);
+            parent.normalize();
+          }
+        });
+      }
+
+      function highlightTextInNode(rootEl, query) {
+        if (!query) return;
+        const regex = new RegExp(`(${escapeRegex(query)})`, 'gi');
+        const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, null, false);
+        const textNodes = [];
+        let node;
+        while ((node = walker.nextNode())) {
+          if (node.nodeValue && node.nodeValue.toLowerCase().includes(query.toLowerCase())) {
+            textNodes.push(node);
+          }
+        }
+
+        textNodes.forEach(textNode => {
+          const parent = textNode.parentNode;
+          if (!parent || parent.nodeName === 'MARK') return;
+          const text = textNode.nodeValue;
+          const parts = text.split(regex);
+          if (parts.length <= 1) return;
+
+          const frag = document.createDocumentFragment();
+          parts.forEach(part => {
+            if (part.toLowerCase() === query.toLowerCase()) {
+              const mark = document.createElement('mark');
+              mark.className = 'search-highlight';
+              mark.textContent = part;
+              frag.appendChild(mark);
+            } else if (part.length > 0) {
+              frag.appendChild(document.createTextNode(part));
+            }
+          });
+          parent.replaceChild(frag, textNode);
+        });
+      }
+
+      function performSearch() {
+        clearSearchHighlights();
+
+        const query = searchQuery.value.trim();
+        searchMatches = [];
+        currentMatchIdx = 0;
+
+        if (!query) {
+          searchMatchCount.textContent = '0/0';
+          return;
+        }
+
+        const lines = document.querySelectorAll('.diff-line-code');
+        const qLower = query.toLowerCase();
+
+        lines.forEach((lineEl) => {
+          if (lineEl.textContent.toLowerCase().includes(qLower)) {
+            searchMatches.push(lineEl);
+            highlightTextInNode(lineEl, query);
+          }
+        });
+
+        searchMatchCount.textContent = `${searchMatches.length > 0 ? 1 : 0}/${searchMatches.length}`;
+        if (searchMatches.length > 0) {
+          searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+
+      function escapeRegex(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      }
+
+      searchQuery.addEventListener('input', performSearch);
+      searchQuery.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          if (e.shiftKey) document.getElementById('btnSearchPrev').click();
+          else document.getElementById('btnSearchNext').click();
+        }
+      });
+
+      document.getElementById('btnSearchNext').onclick = () => {
+        if (searchMatches.length === 0) return;
+        currentMatchIdx = (currentMatchIdx + 1) % searchMatches.length;
+        searchMatchCount.textContent = `${currentMatchIdx + 1}/${searchMatches.length}`;
+        searchMatches[currentMatchIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      };
+
+      document.getElementById('btnSearchPrev').onclick = () => {
+        if (searchMatches.length === 0) return;
+        currentMatchIdx = (currentMatchIdx - 1 + searchMatches.length) % searchMatches.length;
+        searchMatchCount.textContent = `${currentMatchIdx + 1}/${searchMatches.length}`;
+        searchMatches[currentMatchIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      };
+
+      document.getElementById('btnCloseSearch').onclick = () => {
+        searchPanel.classList.remove('show');
+        clearSearchHighlights();
+      };
+
+      /* ==============================================================================
+         7. Atomic Single-Row & Multi-Line Chunk Merging (Rich Block Safe)
+         ============================================================================== */
+      window.mergeRowToRight = function(rowIdx) {
+        const row = state.diffRows[rowIdx];
+        if (!row) return;
+
+        if (state.isRichMode) {
+          const temp = document.createElement('div');
+          temp.innerHTML = richEditorRight.innerHTML;
+          const pNodes = temp.querySelectorAll('p, div, h1, h2, h3, h4, h5, h6, li, tr');
+          const pArr = Array.from(pNodes);
+
+          if (row.type === 'delete') {
+            let insertIdx = 0;
+            for (let k = rowIdx - 1; k >= 0; k--) {
+              if (state.diffRows[k].rightNum !== null) {
+                insertIdx = state.diffRows[k].rightNum;
+                break;
+              }
+            }
+            const nodesToInsert = htmlToBlockNodes(row.leftCleanHtml);
+            if (insertIdx === 0 && pArr.length > 0) {
+              nodesToInsert.forEach(n => temp.insertBefore(n, pArr[0]));
+            } else if (insertIdx < pArr.length) {
+              nodesToInsert.forEach(n => temp.insertBefore(n, pArr[insertIdx]));
+            } else {
+              nodesToInsert.forEach(n => temp.appendChild(n));
+            }
+          } else if (row.type === 'modify') {
+            if (row.rightNum !== null && row.rightNum <= pArr.length) {
+              const targetNode = pArr[row.rightNum - 1];
+              const replacementNodes = htmlToBlockNodes(row.leftCleanHtml);
+              if (replacementNodes.length > 0) {
+                targetNode.parentNode.replaceChild(replacementNodes[0], targetNode);
+              }
+            }
+          }
+          richEditorRight.innerHTML = temp.innerHTML;
+          textareaRight.value = stripHtmlToText(temp.innerHTML);
+        } else {
+          const rightLines = textareaRight.value.split(/\r?\n/);
+          if (row.type === 'delete') {
+            let insertIndex = 0;
+            for (let k = rowIdx - 1; k >= 0; k--) {
+              if (state.diffRows[k].rightNum !== null) {
+                insertIndex = state.diffRows[k].rightNum;
+                break;
+              }
+            }
+            rightLines.splice(insertIndex, 0, row.leftRaw);
+          } else if (row.type === 'modify') {
+            if (row.rightNum !== null && row.rightNum <= rightLines.length) {
+              rightLines[row.rightNum - 1] = row.leftRaw;
+            }
+          }
+          textareaRight.value = rightLines.join('\n');
+          richEditorRight.innerHTML = textareaRight.value.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+        }
+        computeFullDiff();
+        showToast('Merged row to right');
+      };
+
+      window.mergeRowToLeft = function(rowIdx) {
+        const row = state.diffRows[rowIdx];
+        if (!row) return;
+
+        if (state.isRichMode) {
+          const temp = document.createElement('div');
+          temp.innerHTML = richEditorLeft.innerHTML;
+          const pNodes = temp.querySelectorAll('p, div, h1, h2, h3, h4, h5, h6, li, tr');
+          const pArr = Array.from(pNodes);
+
+          if (row.type === 'insert') {
+            let insertIdx = 0;
+            for (let k = rowIdx - 1; k >= 0; k--) {
+              if (state.diffRows[k].leftNum !== null) {
+                insertIdx = state.diffRows[k].leftNum;
+                break;
+              }
+            }
+            const nodesToInsert = htmlToBlockNodes(row.rightCleanHtml);
+            if (insertIdx === 0 && pArr.length > 0) {
+              nodesToInsert.forEach(n => temp.insertBefore(n, pArr[0]));
+            } else if (insertIdx < pArr.length) {
+              nodesToInsert.forEach(n => temp.insertBefore(n, pArr[insertIdx]));
+            } else {
+              nodesToInsert.forEach(n => temp.appendChild(n));
+            }
+          } else if (row.type === 'modify') {
+            if (row.leftNum !== null && row.leftNum <= pArr.length) {
+              const targetNode = pArr[row.leftNum - 1];
+              const replacementNodes = htmlToBlockNodes(row.rightCleanHtml);
+              if (replacementNodes.length > 0) {
+                targetNode.parentNode.replaceChild(replacementNodes[0], targetNode);
+              }
+            }
+          }
+          richEditorLeft.innerHTML = temp.innerHTML;
+          textareaLeft.value = stripHtmlToText(temp.innerHTML);
+        } else {
+          const leftLines = textareaLeft.value.split(/\r?\n/);
+          if (row.type === 'insert') {
+            let insertIndex = 0;
+            for (let k = rowIdx - 1; k >= 0; k--) {
+              if (state.diffRows[k].leftNum !== null) {
+                insertIndex = state.diffRows[k].leftNum;
+                break;
+              }
+            }
+            leftLines.splice(insertIndex, 0, row.rightRaw);
+          } else if (row.type === 'modify') {
+            if (row.leftNum !== null && row.leftNum <= leftLines.length) {
+              leftLines[row.leftNum - 1] = row.rightRaw;
+            }
+          }
+          textareaLeft.value = leftLines.join('\n');
+          richEditorLeft.innerHTML = textareaLeft.value.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+        }
+        computeFullDiff();
+        showToast('Merged row to left');
+      };
+
+      // Atomic Block Chunk Merging with Rich Element Preservation
+      window.mergeCurrentChunk = function(direction) {
+        if (state.currentDiffIndex < 0 || !state.diffChunks[state.currentDiffIndex]) {
+          showToast('No active diff chunk selected');
+          return;
+        }
+        const chunk = state.diffChunks[state.currentDiffIndex];
+
+        if (direction === 'right') {
+          if (state.isRichMode) {
+            const temp = document.createElement('div');
+            temp.innerHTML = richEditorRight.innerHTML;
+            const pNodes = temp.querySelectorAll('p, div, h1, h2, h3, h4, h5, h6, li, tr');
+            const pArr = Array.from(pNodes);
+
+            let firstRightIdx = -1;
+            for (let i = 0; i < chunk.rowCount; i++) {
+              const r = state.diffRows[chunk.startRow + i];
+              if (r && r.rightNum !== null) {
+                firstRightIdx = r.rightNum - 1;
+                break;
+              }
+            }
+
+            let startIdx = 0;
+            if (firstRightIdx !== -1) {
+              startIdx = firstRightIdx;
+            } else {
+              for (let k = chunk.startRow - 1; k >= 0; k--) {
+                if (state.diffRows[k].rightNum !== null) {
+                  startIdx = state.diffRows[k].rightNum;
+                  break;
+                }
+              }
+            }
+
+            const delCount = chunk.insLines.length;
+            const newNodes = [];
+            chunk.delHtmls.forEach(h => {
+              newNodes.push(...htmlToBlockNodes(h));
+            });
+
+            pArr.splice(startIdx, delCount, ...newNodes);
+            temp.innerHTML = '';
+            pArr.forEach(p => temp.appendChild(p));
+            richEditorRight.innerHTML = temp.innerHTML;
+            textareaRight.value = stripHtmlToText(temp.innerHTML);
+          } else {
+            const rightLines = textareaRight.value.split(/\r?\n/);
+            let firstRightIdx = -1;
+            for (let i = 0; i < chunk.rowCount; i++) {
+              const r = state.diffRows[chunk.startRow + i];
+              if (r && r.rightNum !== null) {
+                firstRightIdx = r.rightNum - 1;
+                break;
+              }
+            }
+
+            let startIdx = 0;
+            if (firstRightIdx !== -1) {
+              startIdx = firstRightIdx;
+            } else {
+              for (let k = chunk.startRow - 1; k >= 0; k--) {
+                if (state.diffRows[k].rightNum !== null) {
+                  startIdx = state.diffRows[k].rightNum;
+                  break;
+                }
+              }
+            }
+
+            const delCount = chunk.insLines.length;
+            rightLines.splice(startIdx, delCount, ...chunk.delLines);
+            textareaRight.value = rightLines.join('\n');
+            richEditorRight.innerHTML = textareaRight.value.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+          }
+        } else {
+          if (state.isRichMode) {
+            const temp = document.createElement('div');
+            temp.innerHTML = richEditorLeft.innerHTML;
+            const pNodes = temp.querySelectorAll('p, div, h1, h2, h3, h4, h5, h6, li, tr');
+            const pArr = Array.from(pNodes);
+
+            let firstLeftIdx = -1;
+            for (let i = 0; i < chunk.rowCount; i++) {
+              const r = state.diffRows[chunk.startRow + i];
+              if (r && r.leftNum !== null) {
+                firstLeftIdx = r.leftNum - 1;
+                break;
+              }
+            }
+
+            let startIdx = 0;
+            if (firstLeftIdx !== -1) {
+              startIdx = firstLeftIdx;
+            } else {
+              for (let k = chunk.startRow - 1; k >= 0; k--) {
+                if (state.diffRows[k].leftNum !== null) {
+                  startIdx = state.diffRows[k].leftNum;
+                  break;
+                }
+              }
+            }
+
+            const delCount = chunk.delLines.length;
+            const newNodes = [];
+            chunk.insHtmls.forEach(h => {
+              newNodes.push(...htmlToBlockNodes(h));
+            });
+
+            pArr.splice(startIdx, delCount, ...newNodes);
+            temp.innerHTML = '';
+            pArr.forEach(p => temp.appendChild(p));
+            richEditorLeft.innerHTML = temp.innerHTML;
+            textareaLeft.value = stripHtmlToText(temp.innerHTML);
+          } else {
+            const leftLines = textareaLeft.value.split(/\r?\n/);
+            let firstLeftIdx = -1;
+            for (let i = 0; i < chunk.rowCount; i++) {
+              const r = state.diffRows[chunk.startRow + i];
+              if (r && r.leftNum !== null) {
+                firstLeftIdx = r.leftNum - 1;
+                break;
+              }
+            }
+
+            let startIdx = 0;
+            if (firstLeftIdx !== -1) {
+              startIdx = firstLeftIdx;
+            } else {
+              for (let k = chunk.startRow - 1; k >= 0; k--) {
+                if (state.diffRows[k].leftNum !== null) {
+                  startIdx = state.diffRows[k].leftNum;
+                  break;
+                }
+              }
+            }
+
+            const delCount = chunk.delLines.length;
+            leftLines.splice(startIdx, delCount, ...chunk.insLines);
+            textareaLeft.value = leftLines.join('\n');
+            richEditorLeft.innerHTML = textareaLeft.value.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+          }
+        }
+
+        computeFullDiff();
+        showToast(`Merged diff chunk (${direction})`);
+      };
+
+      window.mergeAll = function(direction) {
+        if (state.diffRows.length === 0) return;
+        if (!confirm(`Merge entire document from ${direction === 'right' ? 'Left to Right' : 'Right to Left'}?`)) return;
+
+        if (direction === 'right') {
+          if (state.isRichMode) {
+            richEditorRight.innerHTML = richEditorLeft.innerHTML;
+            textareaRight.value = textareaLeft.value;
+          } else {
+            textareaRight.value = textareaLeft.value;
+            richEditorRight.innerHTML = richEditorLeft.innerHTML;
+          }
+        } else {
+          if (state.isRichMode) {
+            richEditorLeft.innerHTML = richEditorRight.innerHTML;
+            textareaLeft.value = textareaRight.value;
+          } else {
+            textareaLeft.value = textareaRight.value;
+            richEditorLeft.innerHTML = richEditorRight.innerHTML;
+          }
+        }
+        computeFullDiff();
+        showToast(`Merged all changes (${direction})`);
+        document.querySelectorAll('.dropdown-content').forEach(d => d.classList.remove('show'));
+      };
+
+      /* ==============================================================================
+         8. Formatters (CSV/TSV Aligner, SQL, XML, Tolerant JSON/JSONC)
+         ============================================================================== */
+      function sortObjectKeys(obj) {
+        if (typeof obj !== 'object' || obj === null) return obj;
+        if (Array.isArray(obj)) return obj.map(sortObjectKeys);
+        return Object.keys(obj).sort().reduce((acc, key) => {
+          acc[key] = sortObjectKeys(obj[key]);
+          return acc;
+        }, {});
+      }
+
+      function parseTolerantJson(str) {
+        let cleaned = str
+          .replace(/\/\*[\s\S]*?\*\//g, '')
+          .replace(/(^|[^:])\/\/[^\r\n]*/g, '$1')
+          .replace(/,\s*([\}\]])/g, '$1');
+        return JSON.parse(cleaned);
+      }
+
+      function formatCsv(text) {
+        const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+        if (lines.length === 0) return text;
+
+        let delimiter = ',';
+        if (lines[0].includes('\t')) delimiter = '\t';
+        else if (lines[0].includes(';') && !lines[0].includes(',')) delimiter = ';';
+
+        const rows = lines.map(line => {
+          const cells = [];
+          let cur = '', inQuote = false;
+          for (let i = 0; i < line.length; i++) {
+            const c = line[i];
+            if (c === '"') {
+              inQuote = !inQuote;
+              cur += c;
+            } else if (c === delimiter && !inQuote) {
+              cells.push(cur.trim());
+              cur = '';
+            } else {
+              cur += c;
+            }
+          }
+          cells.push(cur.trim());
+          return cells;
+        });
+
+        const maxCols = Math.max(...rows.map(r => r.length));
+        const colWidths = new Array(maxCols).fill(0);
+
+        rows.forEach(r => {
+          r.forEach((c, idx) => {
+            if (c.length > colWidths[idx]) colWidths[idx] = c.length;
+          });
+        });
+
+        return rows.map(r => {
+          return r.map((c, idx) => c.padEnd(colWidths[idx], ' ')).join(delimiter === '\t' ? '\t' : (delimiter + ' '));
+        }).join('\n');
+      }
+
+      function formatSql(text) {
+        const keywords = ['SELECT', 'FROM', 'WHERE', 'AND', 'OR', 'JOIN', 'LEFT JOIN', 'RIGHT JOIN', 'INNER JOIN', 'OUTER JOIN', 'GROUP BY', 'ORDER BY', 'HAVING', 'LIMIT', 'INSERT INTO', 'VALUES', 'UPDATE', 'SET', 'DELETE FROM', 'UNION', 'CREATE TABLE'];
+        
+        const strings = [];
+        let masked = text.replace(/('([^'\\]|\\.)*'|"([^"\\]|\\.)*")/g, (m) => {
+          strings.push(m);
+          return `___STR_${strings.length - 1}___`;
+        });
+
+        keywords.forEach(kw => {
+          const re = new RegExp('\\b' + kw + '\\b', 'gi');
+          masked = masked.replace(re, '\n' + kw.toUpperCase());
+        });
+
+        let formatted = masked.trim().split(/\r?\n/).map(l => l.trim()).filter(Boolean).join('\n  ');
+        
+        strings.forEach((str, idx) => {
+          formatted = formatted.replace(`___STR_${idx}___`, str);
+        });
+        return formatted;
+      }
+
+      function formatXml(text) {
+        let formatted = '', pad = 0;
+        const reg = /(>)(<)(\/*)/g;
+        const xml = text.replace(reg, '$1\r\n$2$3');
+        xml.split(/\r?\n/).forEach(node => {
+          let indent = 0;
+          if (node.match(/.+<\/\w[^>]*>$/)) indent = 0;
+          else if (node.match(/^<\/\w/)) { if (pad !== 0) pad -= 1; }
+          else if (node.match(/^<\w[^>]*[^\/]>.*$/)) indent = 1;
+          formatted += '  '.repeat(pad) + node.trim() + '\r\n';
+          pad += indent;
+        });
+        return formatted.trim();
+      }
+
+      window.formatContent = function(target, type) {
+        const textarea = target === 'left' ? textareaLeft : textareaRight;
+        const richEditor = target === 'left' ? richEditorLeft : richEditorRight;
+        let val = textarea.value;
+
+        try {
+          if (type === 'csv') {
+            val = formatCsv(val);
+            showToast('Aligned CSV / TSV Columns');
+          } else if (type === 'json') {
+            val = JSON.stringify(parseTolerantJson(val), null, 2);
+            showToast('Formatted JSON (2 spaces)');
+          } else if (type === 'json-sort') {
+            val = JSON.stringify(sortObjectKeys(parseTolerantJson(val)), null, 2);
+            showToast('Formatted JSON (Sorted Keys)');
+          } else if (type === 'json-min') {
+            val = JSON.stringify(parseTolerantJson(val));
+            showToast('Minified JSON');
+          } else if (type === 'xml') {
+            val = formatXml(val);
+            showToast('Prettified XML / HTML');
+          } else if (type === 'sql') {
+            val = formatSql(val);
+            showToast('Prettified SQL');
+          }
+          textarea.value = val;
+          richEditor.innerHTML = val.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+          computeFullDiff();
+        } catch(e) {
+          showToast(`Format error: ${e.message}`);
+        }
+        document.querySelectorAll('.dropdown-content').forEach(d => d.classList.remove('show'));
+      };
+
+      /* ==============================================================================
+         9. Export Suite with Git-Compliant Hunk Generation & Theme-Aware Reports
+         ============================================================================== */
+      function generateUnifiedPatch() {
+        let patch = `--- a/${state.fileNameLeft}\n+++ b/${state.fileNameRight}\n`;
+        if (state.diffRows.length === 0) return patch;
+
+        let inHunk = false;
+        let hunkRows = [];
+        let hunkOldStart = 1, hunkNewStart = 1;
+        let curOldLine = 1, curNewLine = 1;
+
+        function flushHunk() {
+          if (hunkRows.length === 0) return;
+          let delCount = 0, addCount = 0, eqCount = 0;
+          hunkRows.forEach(r => {
+            if (r.type === 'delete') delCount++;
+            else if (r.type === 'insert') addCount++;
+            else if (r.type === 'modify') { delCount++; addCount++; }
+            else eqCount++;
+          });
+
+          const oldCount = delCount + eqCount;
+          const newCount = addCount + eqCount;
+
+          patch += `@@ -${hunkOldStart},${oldCount} +${hunkNewStart},${newCount} @@\n`;
+          hunkRows.forEach(r => {
+            if (r.type === 'equal') patch += ` ${r.leftRaw}\n`;
+            else if (r.type === 'delete') patch += `-${r.leftRaw}\n`;
+            else if (r.type === 'insert') patch += `+${r.rightRaw}\n`;
+            else if (r.type === 'modify') patch += `-${r.leftRaw}\n+${r.rightRaw}\n`;
+          });
+          hunkRows = [];
+        }
+
+        state.diffRows.forEach((r, idx) => {
+          if (r.type !== 'equal') {
+            if (!inHunk) {
+              inHunk = true;
+              hunkOldStart = r.leftNum || curOldLine;
+              hunkNewStart = r.rightNum || curNewLine;
+              for (let k = Math.max(0, idx - 3); k < idx; k++) {
+                if (state.diffRows[k].type === 'equal') {
+                  hunkRows.push(state.diffRows[k]);
+                }
+              }
+              if (hunkRows.length > 0) {
+                hunkOldStart = hunkRows[0].leftNum;
+                hunkNewStart = hunkRows[0].rightNum;
+              }
+            }
+            hunkRows.push(r);
+          } else {
+            if (inHunk) {
+              hunkRows.push(r);
+              let trailingEquals = 0;
+              for (let k = hunkRows.length - 1; k >= 0; k--) {
+                if (hunkRows[k].type === 'equal') trailingEquals++;
+                else break;
+              }
+              if (trailingEquals >= 3) {
+                flushHunk();
+                inHunk = false;
+              }
+            }
+          }
+          if (r.leftNum !== null) curOldLine = r.leftNum + 1;
+          if (r.rightNum !== null) curNewLine = r.rightNum + 1;
+        });
+
+        if (inHunk) flushHunk();
+        return patch;
+      }
+
+      function createHtml5Document(title, bodyContent) {
+        return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>${escapeHtml(title)}</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #24292f; background: #ffffff; }
+    h1, h2, h3, h4, h5, h6 { margin-top: 1.4em; margin-bottom: 0.6em; color: #0969da; }
+    p { margin-bottom: 0.8em; }
+    table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+    td, th { border: 1px solid #d0d7de; padding: 6px 12px; }
+    th { background: #f6f8fa; font-weight: 600; }
+    b, strong { font-weight: 700; }
+    i, em { font-style: italic; }
+    u { text-decoration: underline; }
+    s { text-decoration: line-through; }
+  </style>
+</head>
+<body>
+${bodyContent}
+</body>
+</html>`;
+      }
+
+      function downloadBlob(content, filename, type) {
+        const blob = new Blob([content], { type: type || 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      document.getElementById('btnExportPatch').onclick = () => {
+        downloadBlob(generateUnifiedPatch(), 'changes.diff', 'text/x-diff');
+        showToast('Exported git-compliant changes.diff patch');
+      };
+
+      document.getElementById('btnExportMergedLeft').onclick = () => {
+        if (state.isRichMode) {
+          const docHtml = createHtml5Document(state.fileNameLeft, richEditorLeft.innerHTML);
+          downloadBlob(docHtml, `${state.fileNameLeft.replace(/\.[^/.]+$/, '')}.html`, 'text/html');
+        } else {
+          downloadBlob(textareaLeft.value, state.fileNameLeft, 'text/plain');
+        }
+        showToast(`Saved Left Document`);
+      };
+
+      document.getElementById('btnExportMergedRight').onclick = () => {
+        if (state.isRichMode) {
+          const docHtml = createHtml5Document(state.fileNameRight, richEditorRight.innerHTML);
+          downloadBlob(docHtml, `${state.fileNameRight.replace(/\.[^/.]+$/, '')}.html`, 'text/html');
+        } else {
+          downloadBlob(textareaRight.value, state.fileNameRight, 'text/plain');
+        }
+        showToast(`Saved Right Document`);
+      };
+
+      document.getElementById('btnCopyDiffSummary').onclick = () => {
+        const badgeAdd = document.getElementById('badgeAdd').textContent;
+        const badgeDel = document.getElementById('badgeDel').textContent;
+        const badgeMod = document.getElementById('badgeMod').textContent;
+        const badgeMatch = document.getElementById('badgeMatch').textContent;
+        const summary = `Diff Summary:\n${badgeAdd} | ${badgeDel} | ${badgeMod} | ${badgeMatch}\nDeveloped by Jayanth with Antigravity\nGenerated: ${new Date().toLocaleString()}`;
+        navigator.clipboard.writeText(summary).then(() => showToast('Summary copied'));
+      };
+
+      document.getElementById('btnExportHtml').onclick = () => {
+        const reportTitle = `Diff Report: ${state.fileNameLeft} vs ${state.fileNameRight}`;
+        const tableHtml = state.viewMode === 'split' ? diffViewSplit.innerHTML : diffViewUnified.innerHTML;
+
+        const reportHtml = `<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>${escapeHtml(reportTitle)}</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #121720;
+      --text: #d0d7de;
+      --text-bright: #f0f6fc;
+      --border: rgba(255,255,255,0.08);
+      --gutter-bg: #121720;
+      --gutter-text: #646f7c;
+      --add-bg: rgba(46, 160, 67, 0.15);
+      --add-text: #7ee787;
+      --del-bg: rgba(248, 81, 73, 0.15);
+      --del-text: #ff7b72;
+      --mod-bg: rgba(210, 153, 34, 0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --surface: #f8fafc;
+        --text: #24292f;
+        --text-bright: #0969da;
+        --border: #dbe0e6;
+        --gutter-bg: #f4f6f8;
+        --gutter-text: #8c959f;
+        --add-bg: #e6ffec;
+        --add-text: #1a7f37;
+        --del-bg: #ffebe9;
+        --del-text: #cf222e;
+        --mod-bg: #fff8c5;
+      }
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+    h1 { font-size: 1.2rem; color: var(--text-bright); margin-bottom: 6px; }
+    .meta { font-size: 0.8rem; color: var(--gutter-text); margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .diff-table { width: 100%; border-collapse: collapse; font-size: 13px; table-layout: fixed; font-family: monospace; }
+    .diff-row { min-height: 24px; }
+    .diff-line-num { text-align: right; padding: 0 8px; color: var(--gutter-text); background: var(--gutter-bg); border-right: 1px solid var(--border); user-select: none; }
+    .diff-gutter-action { width: 22px; text-align: center; background: var(--gutter-bg); border-right: 1px solid var(--border); }
+    .diff-line-code { padding: 2px 10px; white-space: pre-wrap; word-break: break-word; overflow: hidden; }
+    .diff-divider-cell { width: 6px; background: var(--border); }
+    .row-add { background: var(--add-bg); color: var(--add-text); }
+    .row-del { background: var(--del-bg); color: var(--del-text); }
+    .row-mod-left, .row-mod-right { background: var(--mod-bg); }
+    .diff-char-ins { background: rgba(46, 160, 67, 0.4); font-weight: 600; border-radius: 2px; }
+    .diff-char-del { background: rgba(248, 81, 73, 0.4); font-weight: 600; text-decoration: line-through; border-radius: 2px; }
+    .style-badge { display:inline-block; font-size:10px; font-weight:bold; color:#d2a8ff; background:rgba(130,80,223,0.2); border:1px solid #8250df; border-radius:2px; padding:0 3px; margin-left:4px; }
+  </style>
+</head>
+<body>
+  <h1>${escapeHtml(reportTitle)}</h1>
+  <div class="meta">Local Differ &bull; Developed by Jayanth with Antigravity &bull; ${new Date().toLocaleString()} &bull; ${document.getElementById('badgeMatch').textContent}</div>
+  <table class="diff-table">${tableHtml}</table>
+</body>
+</html>`;
+        downloadBlob(reportHtml, 'diff-report.html', 'text/html');
+        showToast('Exported HTML report');
+      };
+
+      /* ==============================================================================
+         10. File Loading with Multi-Encoding UTF-16LE/UTF-8 BOM Detection
+         ============================================================================== */
+      window.triggerFileInput = function(target) {
+        document.getElementById(target === 'left' ? 'fileInputLeft' : 'fileInputRight').click();
+      };
+
+      window.handleFileSelect = function(e, target) {
+        const file = e.target.files[0];
+        if (!file) return;
+        readFileIntoPane(file, target);
+      };
+
+      async function readFileIntoPane(file, target) {
+        const ext = file.name.split('.').pop().toLowerCase();
+        const reader = new FileReader();
+
+        try {
+          if (ext === 'docx') {
+            reader.onload = async function(evt) {
+              const html = await parseDocxFile(evt.target.result);
+              loadContentIntoTarget(target, html, file.name, true);
+            };
+            reader.readAsArrayBuffer(file);
+          } else if (ext === 'pptx') {
+            reader.onload = async function(evt) {
+              const html = await parsePptxFile(evt.target.result);
+              loadContentIntoTarget(target, html, file.name, true);
+            };
+            reader.readAsArrayBuffer(file);
+          } else if (ext === 'pdf') {
+            reader.onload = async function(evt) {
+              const html = await parsePdfFile(evt.target.result);
+              loadContentIntoTarget(target, html, file.name, true);
+            };
+            reader.readAsArrayBuffer(file);
+          } else {
+            reader.onload = function(evt) {
+              const buf = evt.target.result;
+              const uint8 = new Uint8Array(buf);
+              let text = '';
+
+              if (uint8.length >= 2 && uint8[0] === 0xFF && uint8[1] === 0xFE) {
+                text = new TextDecoder('utf-16le').decode(uint8.subarray(2));
+              } else if (uint8.length >= 2 && uint8[0] === 0xFE && uint8[1] === 0xFF) {
+                text = new TextDecoder('utf-16be').decode(uint8.subarray(2));
+              } else if (uint8.length >= 3 && uint8[0] === 0xEF && uint8[1] === 0xBB && uint8[2] === 0xBF) {
+                text = new TextDecoder('utf-8').decode(uint8.subarray(3));
+              } else {
+                let nullCountEven = 0, nullCountOdd = 0;
+                const sampleLen = Math.min(uint8.length, 1024);
+                for (let i = 0; i < sampleLen; i++) {
+                  if (uint8[i] === 0) {
+                    if (i % 2 === 1) nullCountOdd++;
+                    else nullCountEven++;
+                  }
+                }
+                if (nullCountOdd > sampleLen / 4 && nullCountEven === 0) {
+                  text = new TextDecoder('utf-16le').decode(uint8);
+                } else {
+                  text = new TextDecoder('utf-8').decode(uint8);
+                }
+              }
+              loadContentIntoTarget(target, text, file.name, false);
+            };
+            reader.readAsArrayBuffer(file);
+          }
+        } catch(err) {
+          showToast(`Error loading ${file.name}: ${err.message}`);
+        }
+      }
+
+      function loadContentIntoTarget(target, content, fileName, isRich) {
+        if (target === 'left') {
+          state.fileNameLeft = fileName;
+          document.getElementById('leftPaneLabel').textContent = fileName;
+          if (isRich || state.isRichMode) {
+            richEditorLeft.innerHTML = content;
+            textareaLeft.value = stripHtmlToText(content);
+          } else {
+            textareaLeft.value = content;
+            richEditorLeft.innerHTML = content.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+          }
+        } else {
+          state.fileNameRight = fileName;
+          document.getElementById('rightPaneLabel').textContent = fileName;
+          if (isRich || state.isRichMode) {
+            richEditorRight.innerHTML = content;
+            textareaRight.value = stripHtmlToText(content);
+          } else {
+            textareaRight.value = content;
+            richEditorRight.innerHTML = content.split(/\r?\n/).map(l => `<p>${escapeHtml(l)}</p>`).join('');
+          }
+        }
+        updateEmptyCards();
+        computeFullDiff();
+        showToast(`Loaded ${fileName}`);
+      }
+
+      ['paneLeft', 'paneRight'].forEach(paneId => {
+        const pane = document.getElementById(paneId);
+        const target = paneId === 'paneLeft' ? 'left' : 'right';
+
+        pane.addEventListener('dragover', (e) => { e.preventDefault(); pane.classList.add('drag-over'); });
+        pane.addEventListener('dragleave', (e) => { e.preventDefault(); pane.classList.remove('drag-over'); });
+        pane.addEventListener('drop', (e) => {
+          e.preventDefault();
+          pane.classList.remove('drag-over');
+          if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+            readFileIntoPane(e.dataTransfer.files[0], target);
+          }
+        });
+      });
+
+      /* ==============================================================================
+         11. Switching & Action Buttons
+         ============================================================================== */
+      function switchTexts() {
+        const tmpHtml = richEditorLeft.innerHTML;
+        richEditorLeft.innerHTML = richEditorRight.innerHTML;
+        richEditorRight.innerHTML = tmpHtml;
+
+        const tmpText = textareaLeft.value;
+        textareaLeft.value = textareaRight.value;
+        textareaRight.value = tmpText;
+
+        const tmpName = state.fileNameLeft;
+        state.fileNameLeft = state.fileNameRight;
+        state.fileNameRight = tmpName;
+
+        document.getElementById('leftPaneLabel').textContent = state.fileNameLeft;
+        document.getElementById('rightPaneLabel').textContent = state.fileNameRight;
+
+        updateEmptyCards();
+        computeFullDiff();
+        showToast('Switched Left and Right texts');
+      }
+
+      document.getElementById('btnSwitchTexts').onclick = switchTexts;
+
+      document.getElementById('btnClear').onclick = () => {
+        if (confirm('Clear both sides?')) {
+          textareaLeft.value = '';
+          textareaRight.value = '';
+          richEditorLeft.innerHTML = '';
+          richEditorRight.innerHTML = '';
+          updateEmptyCards();
+          computeFullDiff();
+          showToast('Cleared all texts');
+        }
+      };
+
+      window.copyPaneText = function(target) {
+        const val = target === 'left' ? 
+          (state.isRichMode ? richEditorLeft.innerText : textareaLeft.value) : 
+          (state.isRichMode ? richEditorRight.innerText : textareaRight.value);
+        navigator.clipboard.writeText(val).then(() => showToast(`Copied ${target}`));
+      };
+
+      window.clearPane = function(target) {
+        if (target === 'left') {
+          textareaLeft.value = '';
+          richEditorLeft.innerHTML = '';
+        } else {
+          textareaRight.value = '';
+          richEditorRight.innerHTML = '';
+        }
+        updateEmptyCards();
+        computeFullDiff();
+      };
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      /* ==============================================================================
+         12. View Mode Switchers & Resizer
+         ============================================================================== */
+      const btnViewSplit = document.getElementById('btnViewSplit');
+      const btnViewUnified = document.getElementById('btnViewUnified');
+      const btnToggleEditMode = document.getElementById('btnToggleEditMode');
+      const btnToggleDocType = document.getElementById('btnToggleDocType');
+
+      btnViewSplit.onclick = () => {
+        state.viewMode = 'split';
+        btnViewSplit.classList.add('active');
+        btnViewUnified.classList.remove('active');
+        renderDiffUI();
+      };
+
+      btnViewUnified.onclick = () => {
+        state.viewMode = 'unified';
+        btnViewUnified.classList.add('active');
+        btnViewSplit.classList.remove('active');
+        renderDiffUI();
+      };
+
+      btnToggleEditMode.onclick = () => {
+        state.isEditMode = !state.isEditMode;
+        if (state.isEditMode) {
+          btnToggleEditMode.classList.add('active');
+          document.getElementById('editModeLabel').textContent = 'Diff View';
+          if (state.isRichMode) mainWorkspace.classList.add('rich-mode-active');
+        } else {
+          btnToggleEditMode.classList.remove('active');
+          document.getElementById('editModeLabel').textContent = 'Edit Mode';
+          mainWorkspace.classList.remove('rich-mode-active');
+          computeFullDiff();
+        }
+        renderDiffUI();
+      };
+
+      btnToggleDocType.onclick = () => {
+        state.isRichMode = !state.isRichMode;
+        if (state.isRichMode) {
+          btnToggleDocType.classList.add('active');
+          document.getElementById('docTypeLabel').textContent = 'Rich Format';
+          mainWorkspace.classList.add('rich-diff-active');
+          if (state.isEditMode) mainWorkspace.classList.add('rich-mode-active');
+          showToast('Rich Document Mode');
+        } else {
+          btnToggleDocType.classList.remove('active');
+          document.getElementById('docTypeLabel').textContent = 'Plain Code';
+          mainWorkspace.classList.remove('rich-diff-active', 'rich-mode-active');
+          showToast('Plain Code Mode');
+        }
+        computeFullDiff();
+      };
+
+      // Resizer Drag
+      let isResizing = false;
+      paneResizer.addEventListener('mousedown', () => {
+        isResizing = true;
+        paneResizer.classList.add('resizing');
+        document.body.style.cursor = 'col-resize';
+      });
+
+      document.addEventListener('mousemove', (e) => {
+        if (!isResizing) return;
+        const containerRect = panesContainer.getBoundingClientRect();
+        const offset = e.clientX - containerRect.left;
+        const pct = (offset / containerRect.width) * 100;
+        if (pct > 15 && pct < 85) {
+          paneLeft.style.flex = `0 0 ${pct}%`;
+          paneRight.style.flex = `0 0 ${100 - pct}%`;
+        }
+      });
+
+      document.addEventListener('mouseup', () => {
+        if (isResizing) {
+          isResizing = false;
+          paneResizer.classList.remove('resizing');
+          document.body.style.cursor = 'default';
+        }
+      });
+
+      // Dropdowns
+      function toggleDropdown(btnId, menuId) {
+        document.getElementById(btnId).addEventListener('click', (e) => {
+          e.stopPropagation();
+          document.querySelectorAll('.dropdown-content').forEach(d => {
+            if (d.id !== menuId) d.classList.remove('show');
+          });
+          document.getElementById(menuId).classList.toggle('show');
+        });
+      }
+
+      toggleDropdown('btnEditTextsMenu', 'editTextsDropdown');
+      toggleDropdown('btnExportMenu', 'exportDropdown');
+      toggleDropdown('btnFormatLeft', 'formatDropdownLeft');
+      toggleDropdown('btnFormatRight', 'formatDropdownRight');
+
+      document.addEventListener('click', () => {
+        document.querySelectorAll('.dropdown-content').forEach(d => d.classList.remove('show'));
+      });
+
+      // Filters
+      const filterChips = [
+        { id: 'chkIgnoreCase', key: 'ignoreCase', lblId: 'lblIgnoreCase' },
+        { id: 'chkIgnoreTrim', key: 'ignoreTrim', lblId: 'lblIgnoreTrim' },
+        { id: 'chkIgnoreAllWhitespace', key: 'ignoreAllWhitespace', lblId: 'lblIgnoreAllWhitespace' },
+        { id: 'chkIgnoreBlankLines', key: 'ignoreBlankLines', lblId: 'lblIgnoreBlankLines' },
+        { id: 'chkFormatDiffs', key: 'formatDiffs', lblId: 'lblFormatDiffs' }
+      ];
+
+      filterChips.forEach(({ id, key, lblId }) => {
+        const el = document.getElementById(id);
+        const lbl = document.getElementById(lblId);
+        el.addEventListener('change', (e) => {
+          state.filters[key] = e.target.checked;
+          if (e.target.checked) lbl.classList.add('active');
+          else lbl.classList.remove('active');
+          computeFullDiff();
+        });
+      });
+
+      document.getElementById('chkWordWrap').addEventListener('change', (e) => {
+        state.wordWrap = e.target.checked;
+        const lbl = document.getElementById('lblWordWrap');
+        if (state.wordWrap) {
+          lbl.classList.add('active');
+          mainWorkspace.classList.add('wrap-lines');
+        } else {
+          lbl.classList.remove('active');
+          mainWorkspace.classList.remove('wrap-lines');
+        }
+      });
+
+      document.getElementById('selGranularity').addEventListener('change', (e) => {
+        state.granularity = e.target.value;
+        computeFullDiff();
+      });
+
+      const txtRegexIgnore = document.getElementById('txtRegexIgnore');
+      const regexBox = document.getElementById('regexBox');
+
+      txtRegexIgnore.addEventListener('input', (e) => {
+        state.filters.regexIgnore = e.target.value;
+        if (e.target.value) {
+          try {
+            new RegExp(e.target.value);
+            regexBox.classList.remove('invalid');
+          } catch(err) {
+            regexBox.classList.add('invalid');
+          }
+        } else {
+          regexBox.classList.remove('invalid');
+        }
+        computeFullDiff();
+      });
+
+      let debounceTimer = null;
+      function debouncedCompute() {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(computeFullDiff, 120);
+      }
+
+      textareaLeft.addEventListener('input', debouncedCompute);
+      textareaRight.addEventListener('input', debouncedCompute);
+      richEditorLeft.addEventListener('input', () => {
+        textareaLeft.value = stripHtmlToText(richEditorLeft.innerHTML);
+        debouncedCompute();
+      });
+      richEditorRight.addEventListener('input', () => {
+        textareaRight.value = stripHtmlToText(richEditorRight.innerHTML);
+        debouncedCompute();
+      });
+
+      // Themes
+      const themes = ['dark', 'light'];
+      document.getElementById('btnThemeToggle').onclick = () => {
+        const curIdx = themes.indexOf(state.theme);
+        const nextTheme = themes[(curIdx + 1) % themes.length];
+        state.theme = nextTheme;
+        document.documentElement.setAttribute('data-theme', nextTheme);
+        localStorage.setItem('differ_theme', nextTheme);
+      };
+
+      // Modals
+      window.openHelpModal = () => document.getElementById('modalHelp').classList.add('show');
+      window.closeHelpModal = () => document.getElementById('modalHelp').classList.remove('show');
+      window.openPrivacyModal = () => document.getElementById('modalPrivacy').classList.add('show');
+      window.closePrivacyModal = () => document.getElementById('modalPrivacy').classList.remove('show');
+      document.getElementById('btnHelp').onclick = openHelpModal;
+
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') {
+          e.preventDefault();
+          searchPanel.classList.add('show');
+          searchQuery.focus();
+          searchQuery.select();
+        } else if ((e.altKey && e.key.toLowerCase() === 'n') || (e.key === 'F7' && !e.shiftKey)) {
+          e.preventDefault();
+          jumpToDiff(state.currentDiffIndex + 1);
+        } else if ((e.altKey && e.key.toLowerCase() === 'p') || (e.key === 'F7' && e.shiftKey)) {
+          e.preventDefault();
+          jumpToDiff(state.currentDiffIndex - 1);
+        } else if (e.altKey && e.key === 'ArrowRight') {
+          e.preventDefault();
+          mergeCurrentChunk('right');
+        } else if (e.altKey && e.key === 'ArrowLeft') {
+          e.preventDefault();
+          mergeCurrentChunk('left');
+        } else if (e.altKey && e.key.toLowerCase() === 's') {
+          e.preventDefault();
+          switchTexts();
+        } else if (e.altKey && e.key.toLowerCase() === 'v') {
+          e.preventDefault();
+          if (state.viewMode === 'split') btnViewUnified.click();
+          else btnViewSplit.click();
+        } else if (e.key === '?' && !['INPUT', 'TEXTAREA'].includes(e.target.tagName)) {
+          e.preventDefault();
+          openHelpModal();
+        } else if (e.key === 'Escape') {
+          closeHelpModal();
+          closePrivacyModal();
+          searchPanel.classList.remove('show');
+          clearSearchHighlights();
+        }
+      });
+
+      // Init
+      btnToggleDocType.classList.add('active');
+      mainWorkspace.classList.add('rich-diff-active');
+      computeFullDiff();
+
+    })();
+  </script>
+</body>
+</html>

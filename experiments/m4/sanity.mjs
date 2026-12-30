@@ -1,0 +1,7 @@
+// Same look across UIs? Does the adapter leave canvas pixels unchanged, and what does it cost? (pixels used for this check only)
+import {open} from './env.mjs';import {writeFileSync,readFileSync} from 'node:fs';import {launch} from '../m1/cdp.mjs';
+await Promise.all(['html','custom','canvas'].map(async u=>{const e=await open('form',1,'shot',u);try{writeFileSync(process.argv[2]+`/${u}.png`,Buffer.from((await e.observe()).image,'base64'))}finally{await e.close()}
+ const a=await open('form',1,'ax',u);try{console.log(u,'AX:',(await a.observe()).text.split('\n').slice(0,40).join(' ; ').slice(0,420))}finally{await a.close()}}));
+const S={};await Promise.all([0,1].map(async on=>{const c=await launch('about:blank');try{if(on)await c.send('Page.addScriptToEvaluateOnNewDocument',{source:readFileSync('adapter.js','utf8')});const l=new Promise(r=>c.on(m=>m.method==='Page.loadEventFired'&&r()));await c.send('Page.navigate',{url:new URL('app.html?ui=canvas&task=form&v=1',import.meta.url).href});await l;
+ S[on]=(await c.send('Runtime.evaluate',{expression:"cv.toDataURL()"})).result.value;const t=(await c.send('Runtime.evaluate',{expression:"(()=>{const t=performance.now();for(let i=0;i<500;i++)render();return (performance.now()-t)/500})()"})).result.value;console.log(on?'with':'without','adapter ms/redraw',t.toFixed(3))}finally{await c.close()}}));
+console.log('canvas pixels identical with adapter:',S[0]===S[1]);

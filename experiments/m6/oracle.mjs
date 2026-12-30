@@ -1,0 +1,17 @@
+// Scripted proof that each task is solvable by clicks and typing, plus what AB sees. No model.
+import {open} from './env.mjs';import {TASKS} from './tasks.mjs';import {writeFileSync} from 'node:fs';
+const nz=s=>s.replace(/\uFE0F/g,'').replace(/\s+/g,' ').trim();
+const T=`(()=>{const o=[],w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){if(!n.data.trim()||/^(SCRIPT|STYLE)$/.test(n.parentElement.tagName))continue;const r=document.createRange();r.selectNodeContents(n);const b=r.getBoundingClientRect();if(!b.width||b.bottom<2||b.top>698)continue;const e=document.elementFromPoint(b.x+2,b.y+b.height/2);if(!e||!(e===n.parentElement||e.contains(n.parentElement)||n.parentElement.contains(e)))continue;o.push([n.data.trim().replace(/\\s+/g,' '),b.x,b.y,b.height])}return o})()`;
+
+const S=(await import('node:fs')).mkdtempSync((await import('node:os')).tmpdir()+'/ab-replay-')+'/';
+const at=(s,fx=.5,fy=.5)=>`(()=>{const e=${s},b=e.getBoundingClientRect();return[b.x+b.width*${fx},b.y+b.height*${fy}]})()`,q=s=>`document.querySelector(${JSON.stringify(s)})`;
+const btn=id=>({c:at(q('#'+id))}),cell=(r,c)=>({c:at(q('#pixelCanvas'),(c-.5)/32,(r-.5)/32)}),add=t=>[{c:at(q('#taskInput'))},{t},{c:at(q('#add-btn'),.3)}];
+const PIX="JSON.stringify({f:layers[activeLayerIdx].data.map(r=>r.map(v=>v||0))})";
+async function verify(e,o,k){const tr=(await e.ev(T)).filter(t=>t[0].length<200),tx=o.live.filter(l=>l.kind==='text').map(l=>nz(l.text)+'@'+Math.round(l.x)),bad=[];
+  for(const t of tr)if(!tx.some(x=>{const i=x.lastIndexOf('@');return x.slice(0,i)===nz(t[0])&&Math.abs(+x.slice(i+1)-t[1])<=3}))bad.push(t[0].slice(0,40));
+  const vis=new Set(await e.ev("(()=>{const w=document.createTreeWalker(document.body,4),o=[];let n;while(n=w.nextNode())if(n.parentElement.checkVisibility?.())o.push(...n.data.split('\\n'));document.querySelectorAll('input').forEach(i=>o.push(i.value,i.placeholder));return o})()").then(a=>a.map(nz)));
+  const ghost=tx.map(x=>x.slice(0,x.lastIndexOf('@'))).filter(x=>x&&!vis.has(x)&&![...vis].some(v=>v.includes(x)));return {n:tr.length,bad,ghost,ok:o.lossless}}
+const P={todo_complete:[...add('Research'),{c:at(q('.task-text'))}],todo_delete:[...add('Alpha'),...add('Beta'),{c:at(q('.delete-btn'))}],calc_mul:['btn3','btn7','btn-multiply','btn1','btn2','btn-equals'].map(btn),calc_div:['btn1','btn4','btn4','btn-divide','btn1','btn2','btn-equals'].map(btn),pixel_cells:[cell(3,3),cell(3,6),cell(6,3)],pixel_fill:[{c:at(q('[data-tool=fill]'))},cell(9,9)]};
+let steps=0,texts=0,stale=0;await Promise.all(Object.keys(P).map(async(k,i)=>{await new Promise(r=>setTimeout(r,i*150));const e=await open(TASKS[k].url,'ab');try{let c=0,re=0;const see=async()=>{const o=await e.observe(),v=await verify(e,o,k);steps++;texts+=v.n;c+=o.text.length;re=o.retries;if(v.bad.length||v.ghost.length||!v.ok){stale++;console.log('  !',k,'missing',v.bad.slice(0,4),'ghost',v.ghost.slice(0,4),'lossless',v.ok)}return o};
+ const o=await see();let last;for(const a of P[k]){if(a.c)await e.click(...await e.ev(a.c));else await e.type(a.t);if(k==='todo_delete'&&a===P[k].at(-1))await new Promise(r=>setTimeout(r,600));last=await see()}
+ console.log(k,'solved',!!(await e.ev(TASKS[k].score)),'| first',o.text.length,'all',c,'chars | last:',last.text.slice(0,160).replace(/\n/g,' / '),'| retries',re,[...new Set(e.warn)].join())}catch(x){console.log(k,'ERR',x.message)}finally{await e.close()}}));console.log('looks',steps,'texts checked',texts,'looks with a problem',stale);process.exit()
