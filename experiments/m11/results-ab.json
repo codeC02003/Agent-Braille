@@ -1,0 +1,721 @@
+[
+ {
+  "task": "salary_alex",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10027,
+  "outTok": 194,
+  "obsMs": 206.58841800000027,
+  "obsBytes": 1107,
+  "log": [
+   "{\"click\":[481,293]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Alex\"\n40=\"Alex\"\nmove 31 -29,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹3,000\"\n59=\"₹ 3000\"\n52=\"Auto-rate: ₹3,000.00 ÷ (30 × 8 hrs) = ₹12.50/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.0006180700000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 7.046436916
+ },
+ {
+  "task": "salary_sam",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10019,
+  "outTok": 280,
+  "obsMs": 209.76245900000004,
+  "obsBytes": 1105,
+  "log": [
+   " \n\n{\"click\":[481,293]}",
+   ": the name field is focused, so I type the name.\n\n{\"type\":\"Sam\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Sam\"\n40=\"Sam\"\nmove 31 -31,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹4,500\"\n59=\"₹ 4500\"\n52=\"Auto-rate: ₹4,500.00 ÷ (30 × 8 hrs) = ₹18.75/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.00067201,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 7.584746458
+ },
+ {
+  "task": "graph_sq",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 9261,
+  "outTok": 634,
+  "obsMs": 318.3479999999995,
+  "obsBytes": 1631,
+  "log": [
+   "{\"click\":[314,245]}",
+   "{\"click\":[169,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"x^2+2\" 121,373\nfocus none"
+  ],
+  "cost": 0.0009467000000000001,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 8.062444167
+ },
+ {
+  "task": "graph_sin",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 9112,
+  "outTok": 379,
+  "obsMs": 293.44137499999965,
+  "obsBytes": 1632,
+  "log": [
+   "\n<invoke:::{\"click\":[314,245]}",
+   "\n{\"click\":[169,373]}",
+   "{\"type\":\"sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"sin(x)\" 126,373\nfocus none"
+  ],
+  "cost": 0.00077097,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 9.129363666000001
+ },
+ {
+  "task": "graph_sq",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 9252,
+  "outTok": 534,
+  "obsMs": 240.67108300000018,
+  "obsBytes": 1631,
+  "log": [
+   "{\"click\":[314,245]}",
+   "{\"click\":[169,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"x^2+2\" 121,373\nfocus none"
+  ],
+  "cost": 0.0005956500000000001,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 6.71144025
+ },
+ {
+  "task": "salary_alex",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10227,
+  "outTok": 232,
+  "obsMs": 222.24137500000143,
+  "obsBytes": 1107,
+  "log": [
+   "{\"click\":[481,293]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Alex\"\n40=\"Alex\"\nmove 31 -29,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹3,000\"\n59=\"₹ 3000\"\n52=\"Auto-rate: ₹3,000.00 ÷ (30 × 8 hrs) = ₹12.50/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.0003916900000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 5.919645665999999
+ },
+ {
+  "task": "game_mine",
+  "mode": "ab",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 14932,
+  "outTok": 435,
+  "obsMs": 1446.9102919999973,
+  "obsBytes": 3289,
+  "log": [
+   "_placeholder\n{\"click\":[790,33]}",
+   "{\"type\":\"Minesweeper\"}",
+   "\n{\"click\":[97,656]}",
+   "{\"click\":[500,486]}",
+   "{\"click\":[500,353]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,32-35,37-40,42-44\n50=\"Minesweeper\"\n25=\"1 game\"\n27=\"Minesweeper\"\n28=\"Read the numbers. Never guess.\"\nmove 25 -7,+0\nmove 27 +18,+0\nmove 28 +7,+0\n4 [] 899,764 511x511 000",
+   "gone 46,50\nmove 30 +0,+4\nmove 27 +6,-2\nmove 28 +6,-4\nmove 4 -4,-2\n55 \"Minesweeper\" 694,33\n63 [IK] 55,44\n64 \"Minesweeper\" 124,44\n65 \"Click · Right-click\" 774,43\n79 [Beginner] 402,115 b4b4b4\n83 [Intermediate] 508,115\n87 [Expert] 606,115\n148 \"Minesweeper\" 370,209\n149 \"Uncover every safe square without hitting a mine.\" 460,236\n150 \"�.\" 324,272\n151 \"Left-click\" 369,272\n152 \"a square to reveal it.\" 455,272\n153 \"�.\" 324,299\n154 \"A number tells you how many mines touch that square.\" 497,299\n155 \"�.\" 324,327\n156 \"Right-click\" 367,327\n157 \"(or long-press) to flag a square you think is\" 534,327\n158 \"a mine.\" 353,346\n159 \"�.\" 324,374\n160 \"Middle-click a number with all its mines flagged to clear\" 500,374\n161 \"around it fast.\" 373,393\n162 [Click] 342,434\n164 [Right-click flag] 433,434\n166 [Got it — play] 500,486\n124 \"Left-click reveals · right-click or long-press flags ·\" 485,527\n125 \"middle-click a number to chord\" 486,546\n127 [←] 432,563\n129 [↑] 455,563\n131 [↓] 478,563\n133 [→ move,] 501,563\n136 [Enter reveal,] 580,563\n126 \"Keyboard:\" 383,564\n139 [F flag,] 451,582\n142 [C chord] 508,582\n70 [↻ Play again] 500,649\n[] 36x36 fff: 66@853,44 67@899,44\n[] 58x34 000: 91@396,177 109@605,177\n106 [] 500,177 33x33 9b5cff\nfocus none\ngrid 56 9 columns x 9 rows, first cell centre 375.9 228.9, step 31.1 31.1, cell 31x31: A=000000 | rows 1-9: (A)*9\ngrid 57 9 columns x 9 rows, first cell centre 375.9 214.4, step 31.1 31.1, cell 31x2: A=ffffff | rows 1-9: (A)*9\ngrid 58 9 columns x 9 rows, first cell centre 361.4 228.9, step 31.1 31.1, cell 2x31: A=ffffff | rows 1-9: (A)*9",
+   "gone 148-162,164,166",
+   "gone 22\n18=\"Strategy �\"\n176 \"�\" 496,230\n177 \"�\" 372,261\n178 \"�\" 403,261\n179 \"�\" 434,261\n182 \"�\" 496,261\n183 \"�\" 434,292\n184 \"�\" 465,292\n185 \"�\" 496,292\n186 \"�\" 589,292\n187 \"�\" 620,292\n188 \"�\" 372,323\n189 \"�\" 403,323\n190 \"�\" 589,323\n196 \"�\" 434,354\n197 \"�\" 527,354\n23 \"Skill\" 531,355\n198 \"�\" 558,354\n199 \"�\" 589,354\n206 \"�\" 434,385\n207 \"�\" 527,385\n218 \"�\" 434,416\n219 \"�\" 527,416\n230 \"�\" 434,447\n231 \"�\" 527,447\n232 \"�\" 558,447\n233 \"�\" 589,447\n240 \"�\" 434,478\n241 \"�\" 589,478\ngone grid 57\ngone grid 58\ngrid 56 now: A=000000 B=ffffff | rows 1: (A)*4(B)*5 | rows 2: BBBA(B)*5 | rows 3: (B)*9 | rows 4: (B)*8A | rows 5: A(B)*7A | rows 6,7: AA(B)*4AAA | rows 8,9: AA(B)*6A"
+  ],
+  "cost": 0.00094151,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 6,
+   "skipped": 0,
+   "pictures": 149
+  },
+  "sec": 14.689884167
+ },
+ {
+  "task": "graph_sin",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 10394,
+  "outTok": 1114,
+  "obsMs": 334.049500000001,
+  "obsBytes": 1636,
+  "log": [
+   "{\"click\":[314,245]}",
+   "{\"click\":[169,373]}",
+   "{\"type\":\"\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\by = sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"y = sin(x)\" 143,373\nfocus none"
+  ],
+  "cost": 0.0010181,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 9.057829334000003
+ },
+ {
+  "task": "salary_sam",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 12266,
+  "outTok": 206,
+  "obsMs": 266.1045000000013,
+  "obsBytes": 1105,
+  "log": [
+   "{\"click\":[481,293]}",
+   "{\"type\":\"Sam\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Sam\"\n40=\"Sam\"\nmove 31 -31,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹4,500\"\n59=\"₹ 4500\"\n52=\"Auto-rate: ₹4,500.00 ÷ (30 × 8 hrs) = ₹18.75/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.00041123,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 7.551577416999999
+ },
+ {
+  "task": "game_ttt",
+  "mode": "ab",
+  "ok": false,
+  "actions": 6,
+  "badReplies": 1,
+  "inTok": 16989,
+  "outTok": 729,
+  "obsMs": 1601.627209000002,
+  "obsBytes": 2318,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Tic-Tac-Toe\"}",
+   "Clicking the \"Tic-Tac-Toe\" game tile at 27 (its title is at about 79,656 before the shift; it has moved to about 92,656).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+   "{\"click\":[92,656]}",
+   "{\"click\":[500,477]}",
+   "{\"click\":[500,433]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,37-40,42-44\n50=\"Tic-Tac-Toe\"\n25=\"2 games\"\n27=\"Tic-Tac-Toe\"\n32=\"Nine Boards\"\n28=\"Beat the AI that never loses.\"\n33=\"Tic-tac-toe with nine boards.\"\n34=\"Your move picks theirs.\"\nmove 25 -3,+0\nmove 27 +13,+0\nmove 32 +25,+0\nmove 28 -11,+0\nmove 33 -17,+0\nmove 34 +46,+0\n4 [] 899,764 510x511 000",
+   "move 4 +11,+8",
+   "gone 35,46,50\nmove 30 +0,+3\nmove 27 +6,-3\nmove 28 +6,-4\nmove 4 -32,-22\n55 \"Tic-Tac-Toe\" 697,33\n60 [IK] 55,44\n61 \"Tic-Tac-Toe\" 119,44\n62 \"vs AI / 2P\" 796,43\n69 \"Tic-Tac-Toe\" 398,110\n70 [vs AI] 587,111\n72 [2P] 641,111\n74 \"Your move — you're X.\" 512,144\n95 \"Tic-Tac-Toe\" 362,218\n96 \"Get three in a row before the computer does.\" 447,246\n97 \"�.\" 324,281\n98 \"Click any empty square to place your\" 443,281\n99 \"X\" 566,281\n100 \".\" 576,281\n101 \"�.\" 324,309\n102 \"Three in a row — across, down, or diagonal — wins.\" 485,309\n103 \"�.\" 324,336\n104 \"On\" 340,336\n105 \"vs AI\" 368,336\n106 \"the computer plays perfectly, so a draw is a\" 516,336\n107 \"great result.\" 368,356\n108 \"�.\" 324,383\n109 \"Switch to\" 359,383\n110 \"2P\" 400,383\n111 \"to play a friend on the same screen.\" 516,383\n112 [Click a square] 371,425\n114 [Got it — play] 500,477\n76 \"YOU\" 389,514\n79 \"DRAWS\" 501,514\n82 \"AI\" 607,514\n77 \"0\" 386,531\n80 \"0\" 496,531\n83 \"0\" 606,531\n84 [New round] 419,580\n86 [Reset scores] 583,580\n67 [↻ Play again] 500,649\n[] 36x36 fff: 63@853,44 64@899,44\nfocus none",
+   "gone 95-112,114\n116 [] 500,433 107x107 fff",
+   "gone 116\n74=\"Your move.\"\nmove 74 -9,+0\n118 \"O\" 479,214\n120 \"X\" 482,429"
+  ],
+  "cost": 0.0010488399999999999,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 7,
+   "skipped": 0,
+   "pictures": 159
+  },
+  "sec": 17.703841542000003
+ },
+ {
+  "task": "graph_sq",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 9512,
+  "outTok": 651,
+  "obsMs": 228.55854199999703,
+  "obsBytes": 1631,
+  "log": [
+   "{\"click\":[314,245]}",
+   "{\"click\":[169,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"x^2+2\" 121,373\nfocus none"
+  ],
+  "cost": 0.00066777,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 7.466220207999998
+ },
+ {
+  "task": "salary_alex",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10262,
+  "outTok": 242,
+  "obsMs": 230.52712699999392,
+  "obsBytes": 1107,
+  "log": [
+   "{\"click\":[481,293]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Alex\"\n40=\"Alex\"\nmove 31 -29,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹3,000\"\n59=\"₹ 3000\"\n52=\"Auto-rate: ₹3,000.00 ÷ (30 × 8 hrs) = ₹12.50/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.0003987500000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 6.1269450830000025
+ },
+ {
+  "task": "salary_sam",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 9824,
+  "outTok": 159,
+  "obsMs": 201.65058299999873,
+  "obsBytes": 1105,
+  "log": [
+   "{\"click\":[481,293]}",
+   "{\"type\":\"Sam\"}",
+   "{\"click\":[799,293]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "8 \"COMPANY\" 276,23\n14 \"YEAR\" 622,23\n6 \"Salary Slips\" 125,35\n11 \"MONTH\" 465,25\n4 [₹] 44,45\n17 [Sample] 819,45\n19 [Backup] 929,45\n7 \"Personal · Offline · 3 per A4\" 152,56\n9 [My Company] 329,55\n12 [December] 509,55\n15 [2026] 651,55\n21 [Restore] 72,116\n23 [Print / Save as PDF] 222,116\n28 \"EMPLOYEES\" 94,205\n29 \"1 person\" 251,206\n37 \"DETAILS\" 361,205\n38 \"Auto-saved on this device\" 891,206\n39 \"NAME\" 352,257\n42 \"MONTHLY SALARY\" 710,257\n31 \"Employee #1\" 114,270\n32 \"Net: ₹0\" 89,292\n40 [e.g. Ravi Kumar] 481,293\n59 [₹] 799,293\n33 \"+ Add employee\" 165,344\n43 \"WORKING DAYS\" 383,337\n46 \"DAYS WORKED\" 699,337\n44 [30] 481,373\n47 [30] 799,373\n49 \"OVERTIME (HOURS)\" 397,417\n53 \"ADVANCE\" 683,417\n50 [0] 481,453\n61 [₹ 0] 799,453\n52 \"Rate is calculated automatically from the salary.\" 458,493\n54 \"REMARKS (OPTIONAL)\" 405,525\n55 [Any note for this slip] 640,572\n57 \"PREVIEW · THIS IS EXACTLY WHAT WILL PRINT\" 265,687\n58 \"1 PAGE\" 879,687",
+   "focus 40",
+   "31=\"Sam\"\n40=\"Sam\"\nmove 31 -31,+0",
+   "67 [] 932,298 11x11 f1f1f1\nfocus 59",
+   "32=\"Net: ₹4,500\"\n59=\"₹ 4500\"\n52=\"Auto-rate: ₹4,500.00 ÷ (30 × 8 hrs) = ₹18.75/hr\"\nmove 32 +12,+0\nmove 52 -3,+0"
+  ],
+  "cost": 0.00033216,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 9
+  },
+  "sec": 5.765550875000001
+ },
+ {
+  "task": "graph_sin",
+  "mode": "ab",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 9395,
+  "outTok": 682,
+  "obsMs": 266.56620799999655,
+  "obsBytes": 1632,
+  "log": [
+   "{\"click\":[314,245]}",
+   "{\"click\":[169,373]}",
+   "{\"type\":\"sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "3 \"Graphing Calculator Online\" 483,52\n4 \"Graphing functions online instantly with our free interactive graphing calcul...\" 492,105\n5 \"find intersections, and analyze curves. 100% client-side and free.\" 493,129\n7 \"Functions\" 102,246\n8 [+ Add Function] 314,245\n71 \"8\" 687,252\n29 \"y = a*sin(b*x)\" 160,293\n30 \"×\" 366,292\n70 \"6\" 687,306\n34 \"y = x^2/4\" 139,333\n35 \"×\" 366,332\n69 \"4\" 687,359\n11 \"a\" 73,391\n12 \"1.00\" 355,391\n68 \"2\" 687,413\n15 \"b\" 73,450\n16 \"1.00\" 355,450\n54 \"-10\" 423,483\n55 \"-8\" 473,483\n56 \"-6\" 527,483\n57 \"-4\" 580,483\n58 \"-2\" 634,483\n59 \"2\" 739,483\n60 \"4\" 793,483\n61 \"6\" 846,483\n62 \"8\" 900,483\n63 \"10\" 956,483\n67 \"-2\" 688,519\n20 [Reset View] 119,535\n22 [Export PNG] 222,535\n24 [Copy Link] 325,535\n66 \"-4\" 688,573\n37 [Root: (-9.4248, 0.0000)] 502,628\n39 [Root: (-6.2832, 0.0000) -6] 666,628\n41 [Root: (-3.1416, 0.0000)] 827,628\n43 [Root: (-0.0000, 0.0000)] 502,664\n45 [Root: (3.1416, 0.0000)] 661,664\n47 [Root: (6.2832, 0.0000)] 817,664\n64 \"-8\" 688,680\n49 [Root: (9.4248, 0.0000)] 499,698\n51 [Y-intercept: (0.0000, 0.0000)] 676,698\n[] 16x16: 27@87,293 000 32@87,333 000 18@236,474 7367f0\n[] 300x8 7367f0: 13@222,415 17@222,474\n14 [] 236,415 16x14 7367f0",
+   "move 11-18 +0,+40\nmove 20,22,24 +0,+41\n75 \"y = x^2 - 4x + 3\" 169,373\n76 \"×\" 366,373\n73 [] 87,373 16x16 000\n8 color 5b4bd6",
+   "move 11-18,20,22,24 +0,+67\n77 [sin] 95,414\n79 [cos] 131,414\n81 [tan] 168,414\n83 [^2] 201,414\n85 [^3] 233,414\n87 [π] 262,414\n89 [()] 288,414\n95 \"Collapse\" 346,427\n91 [*] 88,439\n93 [/] 110,439\n8 color 7367f0\nfocus 75",
+   "gone 75,77,79,81,83,85,87,89,91,93,95\nmove 11,13-15,17,18,20,22,24 +0,-67\nmove 12 +0,-8\nmove 16 +0,-126\n96 \"sin(x)\" 126,373\nfocus none"
+  ],
+  "cost": 0.0006859000000000001,
+  "flags": {
+   "skipped-op:16": 1
+  },
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 28
+  },
+  "sec": 7.263484583999998
+ },
+ {
+  "task": "game_mine",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 18830,
+  "outTok": 437,
+  "obsMs": 1373.1836269999985,
+  "obsBytes": 3868,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Minesweeper\"}",
+   "{\"click\":[97,656]}",
+   "{\"click\":[378,232]}",
+   "{\"click\":[500,486]}",
+   "{\"click\":[376,229]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,32-35,37-40,42-44\n50=\"Minesweeper\"\n25=\"1 game\"\n27=\"Minesweeper\"\n28=\"Read the numbers. Never guess.\"\nmove 25 -7,+0\nmove 27 +18,+0\nmove 28 +7,+0\n4 [] 910,772 500x500 000",
+   "gone 46,50\nmove 30 +0,+4\nmove 27 +6,-2\nmove 28 +6,-4\nmove 4 -15,-10\n55 \"Minesweeper\" 694,33\n63 [IK] 55,45\n64 \"Minesweeper\" 124,45\n65 \"Click · Right-click\" 772,44\n79 [Beginner] 403,121 b4b4b4\n83 [Intermediate] 506,121\n87 [Expert] 602,121\n124 \"Left-click reveals · right-click or long-press\" 489,524\n125 \"flags · middle-click a number to chord\" 491,542\n126 \"Keyboard:\" 385,559\n127 [←] 432,559\n129 [↑] 455,559\n131 [↓] 477,559\n133 [→ move,] 500,559\n136 [Enter reveal,] 577,559\n139 [F flag,] 452,577\n142 [C chord] 506,577\n70 [↻ Play again] 499,649\n[] 36x36 fff: 66@851,45 67@897,45\n91 [] 398,182 56x34 000\n106 [] 500,182 32x33 9b5cff\n109 [] 601,182 57x34 000\nfocus none\ngrid 56 9 columns x 9 rows, first cell centre 378.2 232.4, step 30.34 30.36, cell 30x30: A=000000 | rows 1-9: (A)*9\ngrid 57 9 columns x 9 rows, first cell centre 378.2 218.4, step 30.34 30.36, cell 30x2: A=ffffff | rows 1-9: (A)*9\ngrid 58 9 columns x 9 rows, first cell centre 364.2 232.4, step 30.34 30.36, cell 2x30: A=ffffff | rows 1-9: (A)*9",
+   "124=\"Left-click reveals · right-click or long-press flags ·\"\n125=\"middle-click a number to chord\"\nmove 63,64 +0,-1\nmove 65-67 +2,-1\nmove 79 -1,-6\nmove 83 +2,-6\nmove 87 +4,-6\nmove 91 -2,-5\nmove 106 +0,-5\nmove 109 +4,-5\nmove 124 -4,+3\nmove 125 -5,+4\nmove 126 -2,+5\nmove 127,129 +0,+4\nmove 131,133 +1,+4\nmove 136 +3,+4\nmove 139 -1,+5\nmove 142 +2,+5\nmove 70 +1,+0\n151 \"Minesweeper\" 370,209\n152 \"Uncover every safe square without hitting a mine.\" 460,236\n153 \"�.\" 324,272\n154 \"Left-click\" 369,272\n155 \"a square to reveal it.\" 455,272\n156 \"�.\" 324,299\n157 \"A number tells you how many mines touch that square.\" 497,299\n158 \"�.\" 324,327\n159 \"Right-click\" 367,327\n160 \"(or long-press) to flag a square you think is\" 534,327\n161 \"a mine.\" 353,346\n162 \"�.\" 324,374\n163 \"Middle-click a number with all its mines flagged to clear\" 500,374\n164 \"around it fast.\" 373,393\n165 [Click] 342,434\n167 [Right-click flag] 433,434\n169 [Got it — play] 500,486\ngone grid 56\ngone grid 57\ngone grid 58\ngrid 145 9 columns x 9 rows, first cell centre 375.9 228.9, step 31.1 31.1, cell 31x31: A=000000 | rows 1-9: (A)*9\ngrid 146 9 columns x 9 rows, first cell centre 375.9 214.4, step 31.1 31.1, cell 31x2: A=ffffff | rows 1-9: (A)*9\ngrid 147 9 columns x 9 rows, first cell centre 361.4 228.9, step 31.1 31.1, cell 2x31: A=ffffff | rows 1-9: (A)*9",
+   "gone 151-165,167,169",
+   "18=\"Strategy �\"\n171 \"�\" 434,230\n184 \"�\" 434,261\n197 \"�\" 403,292\n198 \"�\" 434,292\n211 \"�\" 403,323\n241 \"�\" 372,385\n242 \"�\" 403,385\ngone grid 146\ngone grid 147\ncell 145 r1 c1 ffffff\ncell 145 r1 c2 ffffff\ncell 145 r1 c3 ffffff\ncell 145 r2 c1 ffffff\ncell 145 r2 c2 ffffff\ncell 145 r2 c3 ffffff\ncell 145 r3 c1 ffffff\ncell 145 r3 c2 ffffff\ncell 145 r3 c3 ffffff\ncell 145 r4 c1 ffffff\ncell 145 r4 c2 ffffff\ncell 145 r5 c1 ffffff\ncell 145 r5 c2 ffffff\ncell 145 r6 c1 ffffff\ncell 145 r6 c2 ffffff"
+  ],
+  "cost": 0.0009223899999999999,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 6,
+   "skipped": 0,
+   "pictures": 154
+  },
+  "sec": 15.505248334000001
+ },
+ {
+  "task": "game_ttt",
+  "mode": "ab",
+  "ok": false,
+  "actions": 10,
+  "badReplies": 0,
+  "inTok": 30294,
+  "outTok": 909,
+  "obsMs": 1351.6846259999966,
+  "obsBytes": 2614,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Tic-Tac-Toe\"}",
+   "{\"click\":[92,656]}",
+   "{\"look\":[500,350]}",
+   "{\"look\":[500,300]}",
+   "{\"look\":[398,113]}",
+   "{\"look\":[897,762]}",
+   "{\"click\":[897,762]}",
+   "{\"click\":[500,477]}",
+   "{\"click\":[500,433]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,37-40,42-44\n50=\"Tic-Tac-Toe\"\n25=\"2 games\"\n27=\"Tic-Tac-Toe\"\n32=\"Nine Boards\"\n28=\"Beat the AI that never loses.\"\n33=\"Tic-tac-toe with nine boards.\"\n34=\"Your move picks theirs.\"\nmove 25 -3,+0\nmove 27 +13,+0\nmove 32 +25,+0\nmove 28 -11,+0\nmove 33 -17,+0\nmove 34 +46,+0\n4 [] 910,772 500x500 000",
+   "gone 35,46,50\nmove 30 +0,+3\nmove 27 +6,-3\nmove 28 +6,-4\nmove 4 -13,-10\n55 \"Tic-Tac-Toe\" 697,33\n60 [IK] 55,44\n61 \"Tic-Tac-Toe\" 119,44\n62 \"vs AI / 2P\" 796,43\n69 \"Tic-Tac-Toe\" 398,113\n70 [vs AI] 585,113\n72 [2P] 638,113\n74 \"Your move — you're X.\" 512,146\n76 \"YOU\" 389,513\n79 \"DRAWS\" 500,513\n82 \"AI\" 605,513\n77 \"0\" 386,529\n80 \"0\" 495,529\n83 \"0\" 604,529\n84 [New round] 418,578\n86 [Reset scores] 581,578\n67 [↻ Play again] 500,649\n[] 36x36 fff: 63@853,44 64@899,44\nfocus none",
+   "18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354",
+   "18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354",
+   "69 \"Tic-Tac-Toe\" 398,113",
+   "4 [] 897,762 514x513 000",
+   "move 69 +0,-3\nmove 70 +2,-2\nmove 72 +3,-2\nmove 74 +0,-2\nmove 76 +0,+1\nmove 79 +1,+1\nmove 82 +2,+1\nmove 77 +0,+2\nmove 80,84 +1,+2\nmove 83,86 +2,+2\n95 \"Tic-Tac-Toe\" 362,218\n96 \"Get three in a row before the computer does.\" 447,246\n97 \"�.\" 324,281\n98 \"Click any empty square to place your\" 443,281\n99 \"X\" 566,281\n100 \".\" 576,281\n101 \"�.\" 324,309\n102 \"Three in a row — across, down, or diagonal — wins.\" 485,309\n103 \"�.\" 324,336\n104 \"On\" 340,336\n105 \"vs AI\" 368,336\n106 \"the computer plays perfectly, so a draw is a\" 516,336\n107 \"great result.\" 368,356\n108 \"�.\" 324,383\n109 \"Switch to\" 359,383\n110 \"2P\" 400,383\n111 \"to play a friend on the same screen.\" 516,383\n112 [Click a square] 371,425\n114 [Got it — play] 500,477",
+   "gone 95-112,114\n116 [] 500,433 107x107 fff",
+   "gone 116\n74=\"Your move.\"\nmove 74 -9,+0\n118 \"O\" 479,214\n120 \"X\" 482,429"
+  ],
+  "cost": 0.00124962,
+  "asks": 4,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 7,
+   "skipped": 0,
+   "pictures": 162
+  },
+  "sec": 18.397914708
+ },
+ {
+  "task": "game_ttt",
+  "mode": "ab",
+  "ok": false,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 13881,
+  "outTok": 384,
+  "obsMs": 1191.8469170000062,
+  "obsBytes": 2304,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Tic-Tac-Toe\"}",
+   "{\"click\":[92,656]}",
+   "{\"click\":[500,477]}",
+   "{\"click\":[500,433]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,37-40,42-44\n50=\"Tic-Tac-Toe\"\n25=\"2 games\"\n27=\"Tic-Tac-Toe\"\n32=\"Nine Boards\"\n28=\"Beat the AI that never loses.\"\n33=\"Tic-tac-toe with nine boards.\"\n34=\"Your move picks theirs.\"\nmove 25 -3,+0\nmove 27 +13,+0\nmove 32 +25,+0\nmove 28 -11,+0\nmove 33 -17,+0\nmove 34 +46,+0\n4 [] 910,772 500x500 000",
+   "gone 35,46,50\nmove 30 +0,+3\nmove 27 +6,-3\nmove 28 +6,-4\nmove 4 -12,-8\n55 \"Tic-Tac-Toe\" 697,33\n60 [IK] 55,44\n61 \"Tic-Tac-Toe\" 119,44\n62 \"vs AI / 2P\" 796,43\n69 \"Tic-Tac-Toe\" 398,110\n70 [vs AI] 587,111\n72 [2P] 641,111\n74 \"Your move — you're X.\" 512,144\n95 \"Tic-Tac-Toe\" 362,218\n96 \"Get three in a row before the computer does.\" 447,246\n97 \"�.\" 324,281\n98 \"Click any empty square to place your\" 443,281\n99 \"X\" 566,281\n100 \".\" 576,281\n101 \"�.\" 324,309\n102 \"Three in a row — across, down, or diagonal — wins.\" 485,309\n103 \"�.\" 324,336\n104 \"On\" 340,336\n105 \"vs AI\" 368,336\n106 \"the computer plays perfectly, so a draw is a\" 516,336\n107 \"great result.\" 368,356\n108 \"�.\" 324,383\n109 \"Switch to\" 359,383\n110 \"2P\" 400,383\n111 \"to play a friend on the same screen.\" 516,383\n112 [Click a square] 371,425\n114 [Got it — play] 500,477\n76 \"YOU\" 389,514\n79 \"DRAWS\" 501,514\n82 \"AI\" 607,514\n77 \"0\" 386,531\n80 \"0\" 496,531\n83 \"0\" 606,531\n84 [New round] 419,580\n86 [Reset scores] 583,580\n67 [↻ Play again] 500,649\n[] 36x36 fff: 63@853,44 64@899,44\nfocus none",
+   "gone 95-112,114\n116 [] 500,433 107x107 fff",
+   "gone 116\n74=\"Your move.\"\nmove 74 -9,+0\n118 \"O\" 479,214\n120 \"X\" 482,429"
+  ],
+  "cost": 0.00065052,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 6,
+   "skipped": 0,
+   "pictures": 152
+  },
+  "sec": 13.081972875000003
+ },
+ {
+  "task": "game_mine",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 19378,
+  "outTok": 602,
+  "obsMs": 1326.4677919999995,
+  "obsBytes": 3892,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Minesweeper\"}",
+   "{\"click\":[97,656]}",
+   "{\"click\":[499,354]}",
+   "{\"click\":[500,486]}",
+   "{\"click\":[500,353]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1,
+   "skipped-op:73": 1
+  },
+  "obs": [
+   "46 \"IK\" 83,32\n47 \"YK\" 110,32\n48 \"GAMES\" 146,32\n49 \"PLAY NOW\" 233,35\n50 [Search games…] 790,33\n52 [/] 939,33\n5 \"50 games.\" 157,161\n7 \"One page.\" 151,227\n8 \"Every game runs in your browser and starts the moment you\" 250,280\n9 \"click. Nothing to download, nothing to install.\" 195,304\n10 [All] 64,354 000\n12 [Arcade] 134,354\n14 [Puzzle] 216,354\n16 [Action] 297,354\n18 [Strategy] 383,354\n20 [Word] 466,354\n22 [Skill] 536,354\n24 \"ALL GAMES\" 75,449\n25 \"50 games\" 154,449\n27 \"Snake\" 79,656\n32 \"Pong\" 301,656\n37 \"Breakout\" 557,656\n42 \"Vector Run\" 798,656\n28 \"Eat, grow, and never bite your\" 138,676\n33 \"The original. Beat the machine or\" 381,676\n38 \"Chip away the wall. Catch the\" 605,676\n43 \"Waves of ships. Hold the line.\" 839,676\n29 \"own tail.\" 74,693\n34 \"a friend.\" 308,693\n39 \"power-ups.\" 550,693\n[] 216x162 000: 30@149,553 35@383,553 40@617,553 44@851,553",
+   "focus 50",
+   "gone 29,32-35,37-40,42-44\n50=\"Minesweeper\"\n25=\"1 game\"\n27=\"Minesweeper\"\n28=\"Read the numbers. Never guess.\"\nmove 25 -7,+0\nmove 27 +18,+0\nmove 28 +7,+0\n4 [] 910,772 500x500 000",
+   "gone 46,50\nmove 30 +0,+4\nmove 27 +6,-2\nmove 28 +6,-4\nmove 4 -15,-11\n55 \"Minesweeper\" 694,33\n63 [IK] 55,45\n64 \"Minesweeper\" 124,45\n65 \"Click · Right-click\" 773,44\n79 [Beginner] 403,121 b4b4b4\n83 [Intermediate] 507,121\n87 [Expert] 603,121\n124 \"Left-click reveals · right-click or long-press\" 490,523\n125 \"flags · middle-click a number to chord\" 491,542\n126 \"Keyboard:\" 385,559\n127 [←] 433,559\n129 [↑] 455,559\n131 [↓] 478,559\n133 [→ move,] 501,559\n136 [Enter reveal,] 577,559\n139 [F flag,] 452,577\n142 [C chord] 507,577\n70 [↻ Play again] 499,649\n[] 36x36 fff: 66@852,45 67@898,45\n[] 56x33 000: 91@398,181 109@602,181\n106 [] 500,182 32x32 9b5cff\nfocus none\ngrid 56 9 columns x 9 rows, first cell centre 378.5 232, step 30.38 30.39, cell 30x30: A=000000 | rows 1-9: (A)*9\ngrid 57 9 columns x 9 rows, first cell centre 378.5 218, step 30.38 30.39, cell 30x2: A=ffffff | rows 1-9: (A)*9\ngrid 58 9 columns x 9 rows, first cell centre 364.5 232, step 30.38 30.39, cell 2x30: A=ffffff | rows 1-9: (A)*9",
+   "124=\"Left-click reveals · right-click or long-press flags ·\"\n125=\"middle-click a number to chord\"\nmove 63,64 +0,-1\nmove 65-67 +1,-1\nmove 79 -1,-6\nmove 83 +1,-6\nmove 87 +3,-6\nmove 91 -2,-4\nmove 106 +0,-5\nmove 109 +3,-4\nmove 124,125 -5,+4\nmove 126 -2,+5\nmove 127 -1,+4\nmove 129,131,133 +0,+4\nmove 136 +3,+4\nmove 139 -1,+5\nmove 142 +1,+5\nmove 70 +1,+0\n151 \"Minesweeper\" 370,209\n152 \"Uncover every safe square without hitting a mine.\" 460,236\n153 \"�.\" 324,272\n154 \"Left-click\" 369,272\n155 \"a square to reveal it.\" 455,272\n156 \"�.\" 324,299\n157 \"A number tells you how many mines touch that square.\" 497,299\n158 \"�.\" 324,327\n159 \"Right-click\" 367,327\n160 \"(or long-press) to flag a square you think is\" 534,327\n161 \"a mine.\" 353,346\n162 \"�.\" 324,374\n163 \"Middle-click a number with all its mines flagged to clear\" 500,374\n164 \"around it fast.\" 373,393\n165 [Click] 342,434\n167 [Right-click flag] 433,434\n169 [Got it — play] 500,486\ngone grid 56\ngone grid 57\ngone grid 58\ngrid 145 9 columns x 9 rows, first cell centre 375.9 228.9, step 31.1 31.1, cell 31x31: A=000000 | rows 1-9: (A)*9\ngrid 146 9 columns x 9 rows, first cell centre 375.9 214.4, step 31.1 31.1, cell 31x2: A=ffffff | rows 1-9: (A)*9\ngrid 147 9 columns x 9 rows, first cell centre 361.4 228.9, step 31.1 31.1, cell 2x31: A=ffffff | rows 1-9: (A)*9",
+   "gone 151-165,167,169",
+   "gone 22\n18=\"Strategy �\"\n191 \"�\" 403,261\n192 \"�\" 434,261\n193 \"�\" 465,261\n194 \"�\" 496,261\n205 \"�\" 403,292\n206 \"�\" 496,292\n217 \"�\" 403,323\n218 \"�\" 496,323\n219 \"�\" 527,323\n222 \"�\" 589,323\n223 \"�\" 620,323\n227 \"�\" 527,354\n23 \"Skill\" 531,355\n228 \"�\" 558,354\n229 \"�\" 589,354\n232 \"�\" 403,385\n235 \"�\" 403,416\n238 \"�\" 403,447\n239 \"�\" 434,447\n240 \"�\" 465,447\n241 \"�\" 496,447\n250 \"�\" 496,478\ngone grid 146\ngone grid 147\ngrid 145 now: A=000000 B=ffffff | rows 1: (A)*9 | rows 2,3: A(B)*4(A)*4 | rows 4: A(B)*5ABB | rows 5-8: A(B)*8 | rows 9: (A)*4(B)*5"
+  ],
+  "cost": 0.00104058,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 6,
+   "skipped": 0,
+   "pictures": 154
+  },
+  "sec": 15.715360416999996
+ }
+]

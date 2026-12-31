@@ -157,3 +157,89 @@ Raw data `m9/results.json`, app versions `m9/apps/SOURCES.txt`. Sandbox ON, netw
 Conclusion (planner and implementer agree): a text-only agent can operate unfamiliar simple web apps without screenshots, DOM or accessibility tree,
 matching screenshots on success in the final test. No general token or speed advantage was shown.
 Next question proposed by the planner: can AB send only what the task needs, keeping success while cutting tokens on dense screens?
+
+## M10: event-driven capture and selective attention (scripted checks; the model test follows below)
+Code in `m10/`. M9 and earlier are unchanged. The checks in this section used no model.
+
+Event-driven capture
+- One full capture at the start. After that a trace runs continuously and Chrome's own paint events bring only the repainted layers. Moves and scrolls come from layer positions, without a new picture.
+- Every picture now carries its layer id (`m10/layerids.mjs`), so layers are no longer matched by paint order. That guess was behind the "unsure layer match" warnings in M9, and in chess it caused most of the desktop to be sent again after a move.
+- Paint counters reveal an update lost between two traces and trigger one full recapture.
+- Scripted replay of all 18 tasks from M5, M7 and M9 (`m10/oracle.mjs`): 18/18 solved, 84 looks, 18 full captures (one per task). The cached state equalled a forced full capture in 84 of 84 comparisons. A second replay, compared only at the end, matched 18 of 18.
+- Hard cases (`m10/stress.mjs`): moving layer, popup, nested and page scroll, fixed bar, canvas, animation, idle page, deliberately lost update. 19 checks, all passed.
+- Median capture time for later looks, same pages and clicks (`m10/speed.mjs`, 17 looks): 117 ms before, 49 ms now. The fixed 300 ms settling wait before each look remains, so the effect on total task time should be small.
+
+Selective attention
+- Decoration is dropped, items are ranked against the words of the goal, and less relevant labels are listed by name without a position. The agent can ask for anything hidden with a `look` action.
+- Characters sent over the 18 replays: 49,357 without attention, 23,765 with it (52% fewer). Against the M8/M9 version on six of the tasks: 24,258 before, 9,934 now (59% fewer).
+- Before each scripted click, the replay checks whether the target had been listed. The only miss is the to-do delete button, which is not painted offline (see M6).
+- The check found four faults in earlier drafts, all fixed: two tabs merged into one label, decorative character art and colour swatches crowding out buttons, and an empty canvas board not listed.
+
+Limits: characters are not tokens, and a scripted replay does not show that a model succeeds with less information. The attention rules were tuned on these 18 tasks, so this is not evidence of generalization. Matching is by words, so a goal phrased differently from the labels gets less help.
+
+## M10 model test: the six M9 tasks again (seen apps)
+Claude Haiku, 36 runs (3 per task and mode), $0.028. Code frozen before the runs (`m10/frozen.sha256`), no success or token targets were set beforehand. Raw data `m10/results.json`.
+
+| | solved | mean input tokens | median input tokens | output tokens | actions | seconds | cost |
+|---|---|---|---|---|---|---|---|
+| Agent Braille, M10 | 18/18 | 11,200 | 8,606 | 463 | 3.2 | 7.5 | $0.013 |
+| Screenshot, same session | 18/18 | 11,812 | 8,200 | 133 | 2.6 | 5.3 | $0.015 |
+| Agent Braille in M9 | 18/18 | 15,645 | 15,134 | 616 | 2.8 | 8.4 | $0.021 |
+
+- Against M9, Agent Braille used 28% fewer input tokens. No run had a layer warning (5 of 18 in M9).
+- Against screenshots it is about level: 5% lower on the mean, 5% higher on the median. The lower mean comes from one task, proj_task (15,317 against 29,824). chess_e4 was 11% lower; the two text tasks and proj_one were about 5% higher; chess_nf3 was more than twice as high because of one run.
+- That chess_nf3 run took 9 actions and 41,603 tokens: the model misread a row and clicked the wrong square twice, and asked for the full listing twice. The other two took 2 actions and about 7,400 tokens.
+- Faults found, not fixed: (1) clicking the "Add a project" field gave "no change", because its focus was not reported; two of three proj_one runs then spent extra steps. (2) The model copied the example `{"look":"words"}` literally, so the instruction is unclear. (3) `look` with "all" is expensive.
+- Still slower than screenshots, and still more output tokens.
+- Not evidence of generalization: these apps were seen and the attention rules were tuned on them.
+- Total spent across all recorded runs: $0.432 of the $0.50 cap.
+
+## M11: three fixes, then three new unseen apps (token target met, success and time targets MISSED)
+Fixes made on the earlier apps only, then frozen before the new apps were downloaded (`m11/frozen.sha256`):
+- Focus: Chrome draws the text cursor as a thin layer of its own, so its position shows which field accepts typing. Correct in 84 of 84 looks in the replay of the 18 older tasks. If only small unlisted changes happen, the message says so.
+- The `look` instruction no longer contains a word that can be copied literally.
+- `look` takes a label or a point (everything within 100 px) and returns at most 25 items. "All" is gone.
+- Earlier checks repeated with this version: 18/18 replays solved, 84/84 captures equal, 19/19 hard cases.
+
+Targets, set by the planner before the runs: at least 17/18 solved and within one of screenshots, at least 15% fewer mean input tokens than screenshots, at most 30% more time.
+Claude Haiku, 18 Agent Braille runs (3 per task), $0.013. Raw data `m11/results-ab.json`, app versions `m11/apps/SOURCES.txt`. Sandbox ON, network blocked.
+The 18 screenshot runs followed in a separate session shortly afterwards; see the comparison below.
+
+| task | solved | mean input tokens | actions |
+|---|---|---|---|
+| graph_sq | 3/3 | 9,342 | 3 |
+| graph_sin | 3/3 | 9,634 | 3 |
+| salary_alex | 3/3 | 10,172 | 4 |
+| salary_sam | 3/3 | 10,703 | 4 |
+| game_mine | 3/3 | 17,713 | 5 to 6 |
+| game_ttt | 0/3 | 20,388 | 5 to 10 |
+| Total | 15/18 | 12,992 (median 10,245) | 4.4 |
+
+- Mean time 10.2 s, median 7.8 s.
+- The failure is systematic. The Tic-Tac-Toe grid is drawn with gradient lines, which Agent Braille does not sense, and its empty squares are not painted. The only square it reported was the one highlighted under the mouse, the bottom middle one. The model took that for the centre in all three runs, and reported the task as done. The scripted check had shown beforehand that the grid was invisible; the frozen version was run anyway.
+- The games page is animated all the time. Paint counters asked for a full recapture on almost every look there (5 or 6 per scripted run, against 1 on the other two apps), so event-driven capture gave little benefit on that page.
+- No focus faults and no copied example were seen. `look` was used in one run, 4 times.
+- Setup, same in every mode: typed "\n" acts as Enter. Each game opens with a help dialog that has to be closed.
+
+Comparison with screenshots (`m11/results-shot.json`, 18 runs, $0.024)
+
+| | solved | mean input tokens | median input tokens | output tokens | actions | mean seconds | median seconds | cost |
+|---|---|---|---|---|---|---|---|---|
+| Agent Braille | 15/18 | 12,992 | 10,245 | 489 | 4.4 | 10.2 | 7.8 | $0.013 |
+| Screenshot | 18/18 | 21,927 | 18,172 | 136 | 4.4 | 7.4 | 6.3 | $0.024 |
+
+| task | Agent Braille: solved, tokens | Screenshot: solved, tokens |
+|---|---|---|
+| graph_sq | 3/3, 9,342 | 3/3, 12,930 |
+| graph_sin | 3/3, 9,634 | 3/3, 13,010 |
+| salary_alex | 3/3, 10,172 | 3/3, 20,314 |
+| salary_sam | 3/3, 10,703 | 3/3, 20,295 |
+| game_mine | 3/3, 17,713 | 3/3, 32,373 |
+| game_ttt | 0/3, 20,388 | 3/3, 32,642 |
+
+- Success: 15/18, target 17 and within one of screenshots. MISSED (three behind).
+- Input tokens: 41% fewer, target 15%. Met, and lower on all six tasks. Leaving out the failed task it is 42%.
+- Time: 37% more on the mean, target at most 30%. MISSED (23% more on the median). Agent Braille wrote 3.6 times as many output tokens.
+- These tasks took 3 to 6 actions in almost every run. Each new screenshot adds its full cost to the conversation, while Agent Braille adds only changes, which fits the larger saving here than on the 2-action tasks of M9 and M10.
+- Limits: one small model, three runs per task, small offline apps, and the two methods ran in separate sessions.
+- Total spent across all recorded runs: $0.469 of the $0.50 cap.

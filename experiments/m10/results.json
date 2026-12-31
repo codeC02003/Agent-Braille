@@ -1,0 +1,1268 @@
+[
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8136,
+  "outTok": 68,
+  "obsMs": 130.97283400000038,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[81,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00056563,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.598860834
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8058,
+  "outTok": 35,
+  "obsMs": 108.05541599999992,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0005417,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.207943375
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 5446,
+  "outTok": 278,
+  "obsMs": 209.50445900000068,
+  "obsBytes": 1447,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Alpha\" 201,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288"
+  ],
+  "cost": 0.00062644,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 3
+  },
+  "sec": 6.729962541
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8670,
+  "outTok": 402,
+  "obsMs": 495.7585419999998,
+  "obsBytes": 3270,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[230,167]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,130,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . THE SUBSCRIPTION FE\"\n123=\"31 . THE SUBSCRIPTION FE\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 119,123 +37,+0\n53 [1] 23,182\n118 \"CORPORATE AGREEMENT V1.\" 180,183\n122 \"CORPORATE AGREEMENT V1.\" 674,183\n259 [Applied upper (both)] 499,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.0009494400000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 7.3611921670000005
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32255,
+  "outTok": 126,
+  "obsMs": 228.65620799999988,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[203,268]}",
+   "{\"click\":[74,268]}",
+   "{\"click\":[500,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0015575900000000002,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 9.397295041
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8488,
+  "outTok": 232,
+  "obsMs": 487.98425099999986,
+  "obsBytes": 3318,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[230,138]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . the subscription fee is $\"\n123=\"31 . the subscription fee is $\"\n130=\"500\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 123 +1,+0\nmove 130 +36,-27\n53 [1] 23,182\n118 \"corporate agreement v1.\" 155,183\n122 \"corporate agreement v1.\" 649,183\n153 [650] 936,182\n257 [Applied lower (both)] 500,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.00072829,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 4.841434875000001
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8146,
+  "outTok": 76,
+  "obsMs": 128.84029199999986,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[74,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00057087,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.870131041
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 15197,
+  "outTok": 330,
+  "obsMs": 360.26475100000084,
+  "obsBytes": 1859,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[204,269]}",
+   "{\"click\":[79,268]}",
+   "{\"click\":[139,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Beta\" 204,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288",
+   "no change",
+   "gone 21\nmove 11,13 +0,+55\nmove 12,24 +0,+54\nmove 14,17-20 +0,+56\nmove 41 +2,-8\n60 \"Add a task, press Enter\" 139,321\n41 color 161a26",
+   "no change",
+   "gone 18-20\nmove 11,13,17 +0,+39\nmove 12,24 +0,+40\nmove 14,60 +0,+38\nmove 46,47,53-55 +0,+49\n68 \"↓\" 87,317\n64 \"Research\" 129,318\n65 [NOTE] 339,318\n69 \"YYYY-MM-DD\" 405,317\n67 \"0%\" 917,317\n61 [] 626,269 8x14 2e8b57\n62 [] 781,269 180x14 dfe3ec\n70 [] 951,318 9x9 6c7288"
+  ],
+  "cost": 0.00083674,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 8
+  },
+  "sec": 11.476684375000001
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8228,
+  "outTok": 157,
+  "obsMs": 283.8223340000004,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[322,381]}",
+   "The pawn is selected and e4 is highlighted as a legal target. The window moved, so e4 is now at about (322, 298).\n\n{\"click\":[322,298]}",
+   "The pawn has moved from e2 to e4, and the board now shows White's pawn on e4. The task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00087021,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.358083
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 7528,
+  "outTok": 563,
+  "obsMs": 514.2643330000001,
+  "obsBytes": 1778,
+  "log": [
+   "{\"click\":[323,383]}",
+   "{\"click\":[323,293]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "move 172 -45,+90\nmove 210 +0,-90\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.0007884300000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 6
+  },
+  "sec": 6.582496083
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8222,
+  "outTok": 137,
+  "obsMs": 434.6432910000003,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,415]}",
+   "{\"click\":[367,343]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00086319,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.919002666999999
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 7274,
+  "outTok": 405,
+  "obsMs": 452.651041000001,
+  "obsBytes": 1779,
+  "log": [
+   "{\"click\":[413,429]}",
+   "{\"click\":[368,339]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "move 172 -45,+90\nmove 230 -45,-90\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.00067706,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 2,
+   "skipped": 0,
+   "pictures": 7
+  },
+  "sec": 5.409273917
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8061,
+  "outTok": 35,
+  "obsMs": 95.31595799999923,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00054192,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.0097331669999985
+ },
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8159,
+  "outTok": 81,
+  "obsMs": 106.8164160000033,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[81,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00057464,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 3.3399376250000006
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 10056,
+  "outTok": 517,
+  "obsMs": 458.3569589999988,
+  "obsBytes": 2246,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"look\":\"words\"}",
+   "{\"look\":\"all\"}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "nothing found",
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Alpha\" 201,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288"
+  ],
+  "cost": 0.0007084200000000001,
+  "asks": 2,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 3
+  },
+  "sec": 7.156751916000001
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8591,
+  "outTok": 311,
+  "obsMs": 657.7907079999968,
+  "obsBytes": 3270,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[75,168]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,130,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . THE SUBSCRIPTION FE\"\n123=\"31 . THE SUBSCRIPTION FE\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 119,123 +37,+0\n53 [1] 23,182\n118 \"CORPORATE AGREEMENT V1.\" 180,183\n122 \"CORPORATE AGREEMENT V1.\" 674,183\n259 [Applied upper (both)] 499,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.00054215,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 5.755460833000001
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8742,
+  "outTok": 483,
+  "obsMs": 538.4877920000017,
+  "obsBytes": 3318,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[68,139]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . the subscription fee is $\"\n123=\"31 . the subscription fee is $\"\n130=\"500\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 123 +1,+0\nmove 130 +36,-27\n53 [1] 23,182\n118 \"corporate agreement v1.\" 155,183\n122 \"corporate agreement v1.\" 649,183\n153 [650] 936,182\n257 [Applied lower (both)] 500,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.0006572100000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 5.879574459000001
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32430,
+  "outTok": 185,
+  "obsMs": 264.5353340000056,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[500,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "The Beta project was created. To add a task, I'll open it by clicking its row.\n\n{\"click\":[204,268]}",
+   "{\"click\":[74,268]}",
+   "The Beta project is expanded and shows an \"Add a task\" field. I'll click it.\n\n{\"click\":[500,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0016000500000000002,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 8.080765583000002
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8178,
+  "outTok": 92,
+  "obsMs": 157.87487600000168,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[73,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00058223,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 3.861481708000003
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 15604,
+  "outTok": 405,
+  "obsMs": 278.7923750000009,
+  "obsBytes": 1859,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[204,269]}",
+   "{\"click\":[79,268]}",
+   "{\"click\":[139,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Beta\" 204,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288",
+   "no change",
+   "gone 21\nmove 11,13 +0,+55\nmove 12,24 +0,+54\nmove 14,17-20 +0,+56\nmove 41 +2,-8\n60 \"Add a task, press Enter\" 139,321\n41 color 161a26",
+   "no change",
+   "gone 18-20\nmove 11,13,17 +0,+39\nmove 12,24 +0,+40\nmove 14,60 +0,+38\nmove 46,47,53-55 +0,+49\n68 \"↓\" 87,317\n64 \"Research\" 129,318\n65 [NOTE] 339,318\n69 \"YYYY-MM-DD\" 405,317\n67 \"0%\" 917,317\n61 [] 626,269 8x14 2e8b57\n62 [] 781,269 180x14 dfe3ec\n70 [] 951,318 9x9 6c7288"
+  ],
+  "cost": 0.00068451,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 8
+  },
+  "sec": 10.492161124999999
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 7303,
+  "outTok": 303,
+  "obsMs": 466.83658399999695,
+  "obsBytes": 1778,
+  "log": [
+   "{\"click\":[323,383]}",
+   "{\"click\":[323,293]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "move 172 -45,+90\nmove 210 +0,-90\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.00038904,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 2,
+   "skipped": 0,
+   "pictures": 7
+  },
+  "sec": 5.643242916000003
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8302,
+  "outTok": 178,
+  "obsMs": 277.2611250000009,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[319,376]}",
+   "{\"click\":[322,298]}",
+   "The pawn has moved from e2 to e4, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00088791,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.749404750000002
+ },
+ {
+  "task": "proj_one",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8061,
+  "outTok": 35,
+  "obsMs": 92.78470899999957,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,288]}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00054192,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.115990125000001
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8452,
+  "outTok": 364,
+  "obsMs": 215.91720799999894,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[411,433]}",
+   "{\"click\":[367,342]}",
+   "The knight is now on f3, and it is Black's move, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00101718,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 6.140560750000001
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 7443,
+  "outTok": 623,
+  "obsMs": 437.6384589999943,
+  "obsBytes": 1779,
+  "log": [
+   "{\"click\":[413,429]}",
+   "{\"click\":[368,339]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "move 172 -45,+90\nmove 230 -45,-90\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.00058141,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 6
+  },
+  "sec": 6.479126209000002
+ },
+ {
+  "task": "proj_one",
+  "mode": "ab",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 9856,
+  "outTok": 386,
+  "obsMs": 204.84012599999915,
+  "obsBytes": 2246,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"look\":\"words\"}",
+   "{\"look\":\"all\"}",
+   "{\"type\":\"Alpha\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "nothing found",
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Alpha\" 201,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288"
+  ],
+  "cost": 0.0006146999999999999,
+  "asks": 2,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 3
+  },
+  "sec": 7.240706375000001
+ },
+ {
+  "task": "text_upper",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8156,
+  "outTok": 81,
+  "obsMs": 109.62950000000274,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[81,167]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00057442,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 3.8655342500000005
+ },
+ {
+  "task": "text_upper",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8553,
+  "outTok": 274,
+  "obsMs": 444.84362399999736,
+  "obsBytes": 3270,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[75,168]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,130,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . THE SUBSCRIPTION FE\"\n123=\"31 . THE SUBSCRIPTION FE\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 119,123 +37,+0\n53 [1] 23,182\n118 \"CORPORATE AGREEMENT V1.\" 180,183\n122 \"CORPORATE AGREEMENT V1.\" 674,183\n259 [Applied upper (both)] 499,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.00051548,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 5.663538083
+ },
+ {
+  "task": "text_lower",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8147,
+  "outTok": 75,
+  "obsMs": 139.42808300000252,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[72,71]}",
+   "{\"click\":[73,138]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0005703800000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 3.551003332999997
+ },
+ {
+  "task": "text_lower",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8621,
+  "outTok": 373,
+  "obsMs": 544.1450000000004,
+  "obsBytes": 3318,
+  "log": [
+   "{\"click\":[72,72]}",
+   "{\"click\":[68,139]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "205 \"Local Differ & Document Suite\" 166,20\n207 [100% Offline] 347,26\n206 \"Developed by Jayanth with Antigravity\" 169,37\n210 [Switch texts] 190,71\n219 [Clear] 777,71\n223 [Edit texts ... ▾] 72,72 1c2433\n213 [Split View] 308,72\n215 \"Unified View\" 432,72\n216 [Rich Format] 533,72\n218 \"Edit Mode\" 659,72\n225 [Export ▾] 861,72 388bfd\n3 [Ignore Case] 64,117\n5 [Ignore Trim] 158,117\n7 [Ignore Spaces] 258,117\n9 [Blank Lines] 358,117\n11 [Format Diffs] 455,117\n13 [Word Wrap] 549,117\n15 [Word Level] 662,118 0b0e14\n17 [Regex: e.g. ^\\/\\/.+] 816,118\n20 [+1] 36,152 2ea043\n22 [-0] 77,152 f85149\n24 [~4] 117,152 d29922\n26 [18% Match] 184,152\n53 [1] 23,182\n54 [→] 59,182\n119 [2] 251,182 struck\n55 [Corporate Agreement v1.] 279,182\n57 [←] 506,182\n58 [1] 542,182\n123 [3] 744,182\n59 [Corporate Agreement v1.] 772,182\n60 [2] 23,209\n61 [→] 59,209\n127 [500 per month with] 273,209 struck\n130 [30 -day n] 407,209 struck\n64 [←] 506,209\n65 [2] 542,209\n136 [650 per month with] 766,209\n139 [45 -day n] 900,209\n67 [3] 23,236\n68 [→] 59,236\n69 [2. Maximum API throughput formula: E = mc2 under] 279,236\n145 [stand …] 455,236 struck\n71 [←] 506,236\n72 [3] 542,236\n73 [2. Maximum API throughput formula: E = mc2 under] 772,236\n150 [peak …] 934,236\n74 [4] 23,277\n78 [4] 542,277\n167 [Format] 607,292\n79 [5] 23,318\n80 [→] 59,318\n81 [4. Legacy endpoint v1 deprecated] 279,318\n83 [←] 506,318\n84 [5] 542,318\n173 [&] 729,318\n176 [v2] 758,318\n85 [4. Legacy endpoint v1] 772,318\n178 [deprecated] 774,318\nalso: |◀ | ◀ Prev | 1 of 2 Differences | Next ▶ | ▶| | Chunk → | ← Chunk | 1. The subscription fee is $ | … | 3. Chemical reagent required:  | O and | 99.9% Pure Nitrogen | . | її�ї℆ Ṣrổɕ Ňḡơổľĕɕķ | 2 | 6 | ← | 5. | New: Webhook notifications ena | Developed by | Jayanth | with | Antigravity | • | Air-Gapped Privacy | Shortcuts (?)\n20 unlabelled shapes not listed, between 23,26 and 990,400",
+   "gone 53,60,67,69,74,79\n3=\"Ignore Case APPLY TO: BOTH PANES\"\nmove 223 +0,-1\n230 \"To lowercase\" 68,139\n231 \"Both\" 230,138\n233 \"Both\" 230,167\n232 \"To UPPERCASE\" 75,168\n117 \"1\" 32,180\n234 \"Capitalize / Title Case\" 94,197\n235 \"Both\" 230,196\n125 \"2\" 32,207\n126 \"1. The subscription fee is $\" 162,210\n236 \"Sort lines (A to Z)\" 82,226\n237 \"Natural\" 220,225\n143 \"3\" 32,234\n144 \"2. Maximum API throughput formula: E = mc2 under\" 243,237\n155 \"4\" 32,261\n238 \"Sort lines (Z to A)\" 82,255\n239 \"Reverse\" 220,254\n240 \"Replace line breaks with\" 101,284\n241 \"spaces\" 51,299\n242 \"Unwrap\" 222,291\n169 \"5\" 32,316\n243 \"Remove excess white\" 93,328\n245 \"Collapse\" 216,335\n244 \"space\" 47,343\n246 \"Remove empty / blank lines\" 111,372\n247 \"Remove duplicate lines\" 98,401\n248 \"TARGETED SCOPE\" 86,437\n249 \"Lowercase (Left Only)\" 94,464\n250 \"Left\" 230,463\n251 \"Lowercase (Right Only)\" 98,493\n252 \"Right\" 226,492\n253 \"Sort A-Z (Left Only)\" 88,522\n254 \"Left\" 230,521\n255 \"Sort A-Z (Right Only)\" 92,551\n256 \"Right\" 226,550",
+   "gone 55,59,61,64,65,68,71-73,78,80,81,83-85,117,125-127,136,139,143-145,150,155,167,169,173,176,178,230-256\n3=\"Ignore Case\"\n20=\"+0\"\n24=\"~1\"\n26=\"0% Match\"\n119=\"21 . the subscription fee is $\"\n123=\"31 . the subscription fee is $\"\n130=\"500\"\nmove 223 +0,+1\nmove 26 -4,+0\nmove 123 +1,+0\nmove 130 +36,-27\n53 [1] 23,182\n118 \"corporate agreement v1.\" 155,183\n122 \"corporate agreement v1.\" 649,183\n153 [650] 936,182\n257 [Applied lower (both)] 500,629\n33 [1 of 1 Differences] 206,655"
+  ],
+  "cost": 0.0005770600000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 4
+  },
+  "sec": 5.388276457999996
+ },
+ {
+  "task": "proj_task",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24786,
+  "outTok": 112,
+  "obsMs": 190.97304200000144,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[500,288]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[74,268]}",
+   "{\"click\":[500,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00129541,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 9.023292166999996
+ },
+ {
+  "task": "proj_task",
+  "mode": "ab",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 15150,
+  "outTok": 293,
+  "obsMs": 282.3683340000025,
+  "obsBytes": 1850,
+  "log": [
+   "{\"click\":[116,289]}",
+   "{\"type\":\"Beta\\n\"}",
+   "{\"click\":[79,268]}",
+   "{\"click\":[139,321]}",
+   "{\"type\":\"Research\\n\"}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:14": 1,
+   "skipped-op:16": 1
+  },
+  "obs": [
+   "3 \"Projects\" 59,62\n4 [Star on GitHub] 915,85\n6 [Filter by project or task name] 500,141\n9 \"No projects yet. Add one below to start tracking it.\" 493,218\n11 \"Add a project, press Enter\" 116,289\n12 \"COMPLETED\" 63,348\n24 \"To restore a single project, mark any task as unfinished.\" 290,348\n13 \"Completed projects will go here.\" 144,388\n14 [+ BACKUP] 66,474\n17 \"Completion and importance are averaged from a project's tasks. A project with...\" 466,524\n18 \"Click the blocks to set importance: 1 black · 2 green · 3 blue · 4 red.\" 257,542\n19 \"The arrow on the left moves a row down one place. Note adds a comment to any ...\" 291,560\n20 \"Due dates are typed in, as YYYY-MM-DD. The next column counts down to them.\" 271,578\n21 \"Everything saves as you type.\" 116,595\n22 [] 500,728 1000x65 fbfbfd",
+   "no change",
+   "gone 9,22\nmove 3 +0,-8\nmove 11,13,21 +0,+69\nmove 12,24 +0,+70\nmove 14,17-20 +0,+68\n25 \"1 PROJECT · 0 COMPLETED · 0 AT LEVEL 4 STILL OPEN ·\" 213,93\n26 \"0 LATE\" 430,93\n28 \"▼\" 41,191\n29 \"Ungrouped\" 102,188\n30 \"1 project\" 175,190\n31 \"SORT\" 813,188\n33 \"NEEDS ATTENTION\" 894,188\n34 \"PROJECT\" 116,228\n35 \"DUE DATE\" 398,228\n36 \"LEFT\" 488,228\n37 \"IMPORTANCE\" 630,228\n38 \"COMPLETION\" 725,228\n39 \"%\" 923,228\n50 \"↓\" 53,268\n41 \"▶\" 79,268\n42 [area] 138,269\n43 \"Beta\" 204,269\n44 [NOTE] 339,269\n52 \"YYYY-MM-DD\" 405,268\n49 \"0%\" 917,268\n[] 8x14: 46@626,269 2e8b57 54@648,269 -\n53 [] 637,269 6x14 -\n55 [] 698,269 12x14 -\n47 [] 792,269 157x14 000\n56 [] 951,268 9x9 6c7288",
+   "gone 21\nmove 11,13 +0,+55\nmove 12,24 +0,+54\nmove 14,17-20 +0,+56\nmove 41 +2,-8\n59 \"Add a task, press Enter\" 139,321\n41 color 161a26",
+   "no change",
+   "gone 18-20\nmove 11,13,17 +0,+39\nmove 12,24 +0,+40\nmove 14,59 +0,+38\nmove 46,47,53-55 +0,+49\n67 \"↓\" 87,317\n63 \"Research\" 129,318\n64 [NOTE] 339,318\n68 \"YYYY-MM-DD\" 405,317\n66 \"0%\" 917,317\n60 [] 626,269 8x14 2e8b57\n61 [] 781,269 180x14 dfe3ec\n69 [] 951,318 9x9 6c7288"
+  ],
+  "cost": 0.0006025000000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 6
+  },
+  "sec": 10.516271708
+ },
+ {
+  "task": "chess_e4",
+  "mode": "ab",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 7469,
+  "outTok": 515,
+  "obsMs": 326.0304590000087,
+  "obsBytes": 1778,
+  "log": [
+   "{\"click\":[323,383]}",
+   "{\"click\":[323,293]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r5 c5 64b450\ncell 1 r6 c5 64b450\ncell 1 r7 c5 64b450",
+   "move 172 -45,+90\nmove 210 +0,-90\ncell 1 r5 c5 f0d9b5\ncell 1 r6 c5 b58863\ncell 1 r7 c5 f0d9b5"
+  ],
+  "cost": 0.00053356,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 1,
+   "skipped": 0,
+   "pictures": 6
+  },
+  "sec": 6.179492542000004
+ },
+ {
+  "task": "chess_e4",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8409,
+  "outTok": 242,
+  "obsMs": 307.1047920000019,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[320,376]}",
+   "{\"click\":[322,296]}",
+   "The pawn has moved from e2 to e4, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0009331400000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.920000167000002
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "shot",
+  "ok": true,
+  "actions": 2,
+  "badReplies": 0,
+  "inTok": 8433,
+  "outTok": 311,
+  "obsMs": 239.00183300000208,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[400,415]}",
+   "{\"click\":[367,343]}",
+   "The knight has moved from g1 to f3, so the task is complete.\n\n{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0009811800000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 3,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 4.723335250000003
+ },
+ {
+  "task": "chess_nf3",
+  "mode": "ab",
+  "ok": true,
+  "actions": 9,
+  "badReplies": 0,
+  "inTok": 41603,
+  "outTok": 1644,
+  "obsMs": 737.6759579999998,
+  "obsBytes": 5058,
+  "log": [
+   "{\"click\":[413,429]}",
+   "{\"click\":[368,388]}",
+   "{\"look\":\"words\"}",
+   "{\"look\":\"all\"}",
+   "The board listing still shows the knight on g1, so the move didn't go through. I'll select the knight again.\n\n{\"click\":[413,429]}",
+   "\n{\"click\":[368,388]}",
+   "{\"look\":\"all\"}",
+   "I was clicking the wrong square: y=388 is rank 2 (the f2 pawn), while rank 3 is at y≈339. Selecting the knight again, then clicking f3 correctly.\n\n{\"click\":[413,429]}",
+   "{\"click\":[368,339]}",
+   "{\"done\":true}"
+  ],
+  "flags": {
+   "skipped-op:1": 1,
+   "skipped-op:12": 1,
+   "skipped-op:14": 1
+  },
+  "obs": [
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664\ngrid 1 8 columns x 8 rows, first cell centre 142.5 118.5, step 45 45, cell 45x45: A=f0d9b5 B=b58863 | rows 1-7 step 2: (AB)*4 | rows 2-8 step 2: (BA)*4",
+   "cell 1 r6 c6 64b450\ncell 1 r6 c8 64b450\ncell 1 r8 c7 64b450",
+   "cell 1 r5 c6 64b450\ncell 1 r6 c8 f0d9b5\ncell 1 r7 c6 64b450\ncell 1 r8 c7 b58863",
+   "nothing found",
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664",
+   "cell 1 r5 c6 b58863\ncell 1 r6 c8 64b450\ncell 1 r7 c6 b58863\ncell 1 r8 c7 64b450",
+   "cell 1 r5 c6 64b450\ncell 1 r6 c8 f0d9b5\ncell 1 r7 c6 64b450\ncell 1 r8 c7 b58863",
+   "37 [Chess] 289,56\n43 [□] 482,56\n47 [✕] 504,56\n56 [Game] 300,76\n20 [Terminal] 52,85\n234 \"8\" 123,113\n170 \"♜\" 143,113\n172 \"♞\" 188,113\n174 \"♝\" 233,113\n176 \"♛\" 278,113\n178 \"♚\" 323,113\n180 \"♝\" 368,113\n182 \"♞\" 413,113\n184 \"♜\" 458,113\n236 \"7\" 123,159\n186 \"♟\" 143,159\n188 \"♟\" 188,159\n190 \"♟\" 233,159\n192 \"♟\" 278,159\n194 \"♟\" 323,159\n196 \"♟\" 368,159\n198 \"♟\" 413,159\n200 \"♟\" 458,159\n7 [readme.txt] 52,189\n238 \"6\" 123,203\n240 \"5\" 123,249\n242 \"4\" 123,293\n244 \"3\" 123,339\n246 \"2\" 123,383\n202 \"♙\" 143,383\n204 \"♙\" 188,383\n206 \"♙\" 233,383\n208 \"♙\" 278,383\n210 \"♙\" 323,383\n212 \"♙\" 368,383\n214 \"♙\" 413,383\n216 \"♙\" 458,383\n248 \"1\" 123,429\n218 \"♖\" 143,429\n220 \"♘\" 188,429\n222 \"♗\" 233,429\n224 \"♕\" 278,429\n226 \"♔\" 323,429\n228 \"♗\" 368,429\n230 \"♘\" 413,429\n232 \"♖\" 458,429\n233 \"a\" 143,448\n235 \"b\" 188,448\n237 \"c\" 232,448\n239 \"d\" 278,448\n241 \"e\" 323,448\n243 \"f\" 368,448\n245 \"g\" 413,448\n247 \"h\" 458,448\n54 \"white to move\" 298,470\n67 [−] 135,629 underlined\n137 [+] 866,629 underlined\n86 [One] 461,642 7a8fa0\n94 [Two] 539,642 c0b898\n142 \"DEC\" 221,655\n151 \"♚\" 317,659\n143 \"30\" 227,670\n150 \"♔\" 305,671\n102 [Three] 461,671 3a9090\n110 [Four] 539,671 b88890\n119 [EXIT] 595,666\n159 [T t] 688,664\n[] 64x56 c4beb4: 13@52,48 6@52,152\n33 [] 96,56 22x18 c87848\n55 [] 515,515 10x10 000\n[] 238x16 a8a8a8: 73@265,631 126@735,631\n154 [] 405,642 22x22 c4beb4\n118 [] 595,639 22x8 b8b4ac\n[] 16x52 000: 69@134,664 139@866,664\n[] 44x44 c4beb4: 140@172,664 144@266,664 152@360,664 157@640,664 162@734,664 164@782,664 166@828,664",
+   "cell 1 r5 c6 b58863\ncell 1 r6 c8 64b450\ncell 1 r7 c6 b58863\ncell 1 r8 c7 64b450",
+   "move 172 -45,+90\nmove 230 -45,-90\ncell 1 r6 c6 f0d9b5\ncell 1 r6 c8 f0d9b5\ncell 1 r8 c7 b58863"
+  ],
+  "cost": 0.00210433,
+  "asks": 3,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 3,
+   "skipped": 0,
+   "pictures": 13
+  },
+  "sec": 16.367074540999994
+ }
+]

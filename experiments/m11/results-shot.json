@@ -1,0 +1,648 @@
+[
+ {
+  "task": "graph_sin",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 13104,
+  "outTok": 187,
+  "obsMs": 217.9393759999998,
+  "obsBytes": 0,
+  "log": [
+   "\n{\"click\":[313,245]}",
+   "\n{\"click\":[200,373]}",
+   "{\"type\":\"y = sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0011273799999999999,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.877403999999999
+ },
+ {
+  "task": "salary_alex",
+  "mode": "shot",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 18139,
+  "outTok": 55,
+  "obsMs": 152.27870900000016,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[416,272]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[798,293]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0012587800000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 6.509722208
+ },
+ {
+  "task": "salary_sam",
+  "mode": "shot",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 18134,
+  "outTok": 55,
+  "obsMs": 179.83491700000036,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[520,293]}",
+   "{\"type\":\"Sam\"}",
+   "{\"click\":[798,293]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0012585399999999998,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 6.6242325840000005
+ },
+ {
+  "task": "graph_sq",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 12917,
+  "outTok": 127,
+  "obsMs": 274.4064169999997,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[313,246]}",
+   "{\"click\":[220,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0010843,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 8.615341541
+ },
+ {
+  "task": "game_ttt",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32609,
+  "outTok": 272,
+  "obsMs": 788.1468320000008,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"tic-tac-toe\"}",
+   "{\"click\":[148,560]}",
+   "{\"click\":[500,378]}\n{\"done\":true}",
+   "{\"click\":[500,477]}",
+   "{\"click\":[500,326]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00190868,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 10.6912255
+ },
+ {
+  "task": "graph_sq",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 12961,
+  "outTok": 145,
+  "obsMs": 165.29274999999961,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[318,246]}",
+   "{\"click\":[220,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0008446500000000002,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.048943667
+ },
+ {
+  "task": "graph_sin",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 12983,
+  "outTok": 145,
+  "obsMs": 142.022667000002,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[313,245]}",
+   "{\"click\":[220,373]}",
+   "{\"type\":\"y = sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00084468,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.024840542000001
+ },
+ {
+  "task": "game_mine",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32361,
+  "outTok": 133,
+  "obsMs": 897.8288749999997,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Minesweeper\"}",
+   "{\"click\":[148,580]}",
+   "{\"click\":[500,300]}",
+   "{\"click\":[500,487]}",
+   "{\"click\":[500,353]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0018106700000000001,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 12.374845292
+ },
+ {
+  "task": "salary_alex",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24599,
+  "outTok": 67,
+  "obsMs": 207.05383300000176,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[220,292]}",
+   "{\"click\":[360,292]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[798,292]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00126268,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.979336999999999
+ },
+ {
+  "task": "salary_sam",
+  "mode": "shot",
+  "ok": true,
+  "actions": 5,
+  "badReplies": 0,
+  "inTok": 24611,
+  "outTok": 67,
+  "obsMs": 172.9447930000024,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[220,293]}",
+   "{\"click\":[400,292]}",
+   "{\"type\":\"Sam\"}",
+   "{\"click\":[798,292]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0012631800000000002,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 6,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 6.169800875000001
+ },
+ {
+  "task": "graph_sq",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 12911,
+  "outTok": 120,
+  "obsMs": 143.29575000000114,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[322,246]}",
+   "{\"click\":[220,373]}",
+   "{\"type\":\"x^2+2\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0008269,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.054975000000001
+ },
+ {
+  "task": "graph_sin",
+  "mode": "shot",
+  "ok": true,
+  "actions": 3,
+  "badReplies": 0,
+  "inTok": 12942,
+  "outTok": 171,
+  "obsMs": 198.09170799999993,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[313,245]}",
+   "{\"click\":[220,373]}",
+   "{\"type\":\"y = sin(x)\\n\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00085423,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 4,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.0814826250000005
+ },
+ {
+  "task": "salary_alex",
+  "mode": "shot",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 18205,
+  "outTok": 69,
+  "obsMs": 161.4135399999941,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[480,292]}",
+   "{\"type\":\"Alex\"}",
+   "{\"click\":[798,292]}",
+   "{\"type\":\"3000\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00102248,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.9691656669999995
+ },
+ {
+  "task": "salary_sam",
+  "mode": "shot",
+  "ok": true,
+  "actions": 4,
+  "badReplies": 0,
+  "inTok": 18139,
+  "outTok": 55,
+  "obsMs": 172.45679200000086,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[339,293]}",
+   "{\"type\":\"Sam\"}",
+   "{\"click\":[798,293]}",
+   "{\"type\":\"4500\"}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00101216,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 5,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 5.246592958000001
+ },
+ {
+  "task": "game_mine",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32278,
+  "outTok": 119,
+  "obsMs": 963.397917000002,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"minesweeper\"}",
+   "{\"click\":[148,580]}",
+   "{\"click\":[500,353]}",
+   "{\"click\":[500,487]}",
+   "{\"click\":[500,353]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.00180018,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 9.158231542000001
+ },
+ {
+  "task": "game_ttt",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32756,
+  "outTok": 293,
+  "obsMs": 771.2516260000011,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"tic-tac-toe\"}",
+   "{\"click\":[148,570]}",
+   "{\"click\":[499,327]}",
+   "{\"click\":[499,477]}",
+   "{\"click\":[499,327]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0019250200000000004,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 10.008583917
+ },
+ {
+  "task": "game_mine",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32481,
+  "outTok": 155,
+  "obsMs": 857.674124000001,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"Minesweeper\"}",
+   "{\"click\":[148,560]}",
+   "{\"click\":[423,260]}",
+   "{\"click\":[499,487]}",
+   "{\"click\":[500,350]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0018266700000000003,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 7.961549333999999
+ },
+ {
+  "task": "game_ttt",
+  "mode": "shot",
+  "ok": true,
+  "actions": 6,
+  "badReplies": 0,
+  "inTok": 32562,
+  "outTok": 205,
+  "obsMs": 710.8489169999957,
+  "obsBytes": 0,
+  "log": [
+   "{\"click\":[790,33]}",
+   "{\"type\":\"tic-tac-toe\"}",
+   "{\"click\":[148,560]}",
+   "{\"click\":[500,377]}",
+   "{\"click\":[500,477]}",
+   "{\"click\":[500,326]}",
+   "{\"done\":true}"
+  ],
+  "obs": [
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)",
+   "(image)"
+  ],
+  "cost": 0.0018617899999999999,
+  "end": "done",
+  "warn": [],
+  "stats": {
+   "looks": 7,
+   "full": 0,
+   "skipped": 0,
+   "pictures": 0
+  },
+  "sec": 12.171213209000001
+ }
+]

@@ -4,7 +4,7 @@ Agent Braille is an open research prototype that lets a text-only LLM agent use 
 
 The name is an analogy. Braille gives a reader the content of a page through a different sense, and this project tries to do the same for a language model that cannot look at an image.
 
-**Main result.** In the final test, on three web apps the system had never been run on, a small model (Claude Haiku) using Agent Braille completed 18 of 18 runs. The same model using screenshots also completed 18 of 18. Agent Braille was not cheaper or faster in that test: it used 39% more input tokens and took 8.4 seconds per task against 5.3.
+**Main result.** In the M9 test, on three web apps the system had never been run on, a small model (Claude Haiku) using Agent Braille completed 18 of 18 runs. The same model using screenshots also completed 18 of 18. Agent Braille was not cheaper or faster in that test: it used 39% more input tokens and took 8.4 seconds per task against 5.3. A later version, tested on three more new apps, used 41% fewer input tokens than screenshots but solved only 15 of 18 against 18 of 18. It failed one task every time because it could not perceive a board drawn with gradients.
 
 [Results](#results) | [Limitations](#limitations) | [Getting started](#getting-started) | [Full research log](RESULTS.md) | [Suggestions and contact](#suggestions-and-contact)
 
@@ -19,15 +19,15 @@ Chrome has to issue drawing commands for whatever it shows, labelled or not. Thi
 
 ## How it works
 
-1. **Capture.** Chrome runs headless with a temporary profile. Its tracing interface exposes the display list of each layer as a serialized Skia picture.
+1. **Capture.** Chrome runs headless with a temporary profile. Its tracing interface exposes the display list of each layer as a serialized Skia picture. After one full capture, Chrome's own paint events show which layers changed, and only those are read again.
 2. **Decode.** A Python decoder reads those pictures and recovers rectangles, colours, borders and text. Text is stored as glyph numbers, so the decoder looks them up in the fonts installed on the machine.
 3. **Track.** Each object gets a number, and a matching step keeps that number stable from one look to the next.
-4. **Signal.** The first message describes the whole screen. Later messages contain only what changed.
+4. **Signal.** The first message describes the screen. Later messages contain only what changed. If the module is given the agent's goal, it leaves out decoration, ranks items by relevance and lists the rest by name. The agent can ask for anything it was not shown.
 5. **Act.** The agent replies with a click, some typing or a scroll, using the coordinates it was given.
 
 Canvas content does not appear in the captured pictures, so a small adapter records text and rectangle calls made through the Canvas 2D API.
 
-These are real signals from the test runs. The first is a button. The other two describe a chess knight moving and a board square changing colour:
+These are real signals from the test runs, in the full format used up to M9. The first is a button. The other two describe a chess knight moving and a board square changing colour:
 
 ```text
 +3 box 20,106 88x23 0b0e14 "Ignore Case"
@@ -37,7 +37,7 @@ cell 1 r8 c7 b58863
 
 ## Results
 
-The work was done in nine steps, M1 to M9. The table covers the comparisons on apps the project did not write. Each cell shows solved runs and mean input tokens per run.
+The project ran in steps, M1 to M11. The table covers the comparisons on apps the project did not write. Each cell shows solved runs and mean input tokens per run.
 
 | Test | Agent Braille | Accessibility tree | Screenshots |
 |---|---|---|---|
@@ -45,8 +45,9 @@ The work was done in nine steps, M1 to M9. The table covers the comparisons on a
 | M7, three new unseen apps | 6/6, 22,388 | 5/6, 80,923 | 6/6, 20,852 |
 | M8, the M7 apps again, 60 runs | 29/30, 12,766 | not run | 29/30, 23,042 |
 | M9, three new unseen apps | 18/18, 15,645 | not run | 18/18, 11,235 |
+| M11, three new unseen apps | 15/18, 12,992 | not run | 18/18, 21,927 |
 
-In M5, M7 and M9 the perception code was frozen before the apps were downloaded. M8 does not show generalization, because that version was developed on the same apps. The M7 accessibility tree average is dominated by one failed run of 20 actions.
+In M5, M7, M9 and M11 the perception code was frozen before the apps were downloaded. M8 does not show generalization, because that version was developed on the same apps. The M7 accessibility tree average is dominated by one failed run of 20 actions.
 
 ### What the results support
 
@@ -55,13 +56,29 @@ In M5, M7 and M9 the perception code was frozen before the apps were downloaded.
 
 ### What they do not support
 
-- There is no general token saving. The 45% saving in M8 did not carry over to M9. The first message grows with the amount of content on screen, while a screenshot costs roughly the same each time. In M9, Agent Braille used fewer tokens on the sparse project tracker and more on the text comparison and chess apps.
-- There is no speed advantage. Agent Braille was slower in both M8 and M9, and the model wrote more output.
+- A token saving is not guaranteed. Against screenshots, Agent Braille used 45% fewer input tokens in M8, 39% more in M9 and 41% fewer in M11. It does best on tasks with several steps, because every new screenshot costs about the same again while Agent Braille sends only changes. It does worst on short tasks with crowded screens.
+- There is no speed advantage. Agent Braille was slower in M8, M9, M10 and M11, and the model wrote more output.
 - It has not been shown to be better than vision.
+
+### M10: event-driven capture and selection
+
+This version adds the paint-event capture and goal-based selection described above. The six M9 tasks were repeated with it, 36 runs in total. Agent Braille and screenshots both completed 18 of 18.
+
+| M9 tasks | Mean input tokens | Median input tokens | Seconds |
+|---|---|---|---|
+| Agent Braille, M9 version | 15,645 | 15,134 | 8.4 |
+| Agent Braille, M10 version | 11,200 | 8,606 | 7.5 |
+| Screenshots, run alongside M10 | 11,812 | 8,200 | 5.3 |
+
+That is 28% fewer tokens than the M9 version and roughly level with screenshots. The slightly lower mean comes mostly from one longer task. These apps had been seen before and the selection rules were tuned on them, so this does not show that the improvement carries over to new apps.
+
+### M11: the current version on new apps
+
+M11 fixes three faults found in M10 and was frozen before three new apps were downloaded. Agent Braille solved 15 of 18 runs, short of the target of 17, while screenshots solved all 18. It used 41% fewer input tokens overall, and fewer on each of the six tasks, but took 37% longer on average. Five of the six tasks were solved every time. The sixth, placing an X in the centre of a Tic-Tac-Toe board, failed every time: the board is drawn with gradient lines, which the module does not sense, and the model chose the wrong square and reported success.
 
 ### Steps that failed
 
-M5 failed its target. Agent Braille was nearly blind on two of the three apps because of two capture bugs, which were fixed in M6. M2 tested whether drawing data reveals what is clickable, and it added nothing beyond the mouse cursor. M8 missed one of its four targets, and M9 missed its token target.
+M5 failed its target. Agent Braille was nearly blind on two of the three apps because of two capture bugs, which were fixed in M6. M2 tested whether drawing data reveals what is clickable, and it added nothing beyond the mouse cursor. M8 missed one of its four targets, and M9 missed its token target. M11 missed its success and time targets.
 
 [RESULTS.md](RESULTS.md) has the full log, including targets, costs and setup changes.
 
@@ -71,7 +88,7 @@ M5 failed its target. Agent Braille was nearly blind on two of the three apps be
 - Only one small model was used, and most unseen-app tasks had one to three runs per method. The samples are too small for strong statistical claims.
 - Images, icons drawn as shapes, gradients, video and WebGL are not perceived. On canvas, only text and rectangles are.
 - Web fonts that are not installed on the machine cannot be decoded.
-- On animated pages, part of the screen may be missed. The module reports this: 5 of the 6 chess runs in M9 carried that warning.
+- On animated pages, part of the screen may be missed. The module reports this: 5 of the 6 chess runs in M9 carried that warning. None of the 18 runs with the M10 version did.
 - It runs only on macOS with Google Chrome.
 - Some tasks were adjusted before the model runs, for example because the test harness has no delete key. The same changes applied to every method, and the log lists them.
 
@@ -84,6 +101,8 @@ experiments/       Code, tasks and raw results for each step
   m5/ to m7/       First unseen apps, the fixes, then a second set of unseen apps
   m8/              Compact signal language and the 60-run comparison
   m9/              Final frozen test
+  m10/             Event-driven capture and selective attention
+  m11/             Three fixes and a test on three more unseen apps
 RESULTS.md         Full research log
 requirements.txt   Python dependency
 ```
@@ -107,16 +126,16 @@ The test opens a small page, reads it, clicks a button and checks that only the 
 To use the module from a script inside `agent-braille/`:
 
 ```js
-import {attach, LEGEND} from './index.mjs';
+import {attach} from './index.mjs';
 
-const page = await attach('file:///path/to/page.html');
-const {signals, sure} = await page.look();   // the whole screen
+const page = await attach('file:///path/to/page.html', {goal: 'Press the OK button'});
+const {signals, sure} = await page.look();   // what matters for the goal
 await page.click(100, 200);
 console.log((await page.look()).signals);    // only what changed
 await page.close();
 ```
 
-`LEGEND` explains the signal format and belongs in the agent's system prompt. If `sure` is false, part of the screen may be missing. Network access is blocked by default, and `attach(url, {offline: false})` allows it.
+`page.legend` explains the signal format and belongs in the agent's system prompt. Without a goal, the module sends everything on screen. If `sure` is false, part of the screen may be missing. Network access is blocked by default, and `attach(url, {offline: false})` allows it.
 
 ## Reproducing the experiments
 
@@ -133,7 +152,7 @@ Model runs need [Claude Code](https://claude.com/claude-code) installed and sign
 node m9/agent.mjs m9/rerun.json haiku proj_one:ab proj_one:shot
 ```
 
-The runner will not overwrite an existing results file. It also enforces the project's spending limit of $0.50 across all recorded runs, of which $0.404 has been used. Results will vary between runs, since model output is not deterministic.
+The runner will not overwrite an existing results file. It also enforces the project's spending limit of $0.50 across all recorded runs, of which $0.469 has been used. Results will vary between runs, since model output is not deterministic.
 
 The M1 to M4 capture code starts Chrome with its sandbox turned off. Use it only on the local test pages included here. M5 onward, and the packaged module, keep the sandbox on.
 
@@ -145,7 +164,7 @@ The idea, direction and approvals came from the repository owner. The work was t
 
 ### Can an LLM browser agent work without screenshots?
 
-Yes, in these tests. Claude Haiku completed all 18 final runs using only text signals. The apps were small and the tasks short, so this does not show that it would work on any website.
+Yes, in these tests. Claude Haiku completed all 18 runs of the M9 test on unseen apps using only text signals. The apps were small and the tasks short, so this does not show that it would work on any website.
 
 ### How is this different from using the DOM or accessibility tree?
 
@@ -153,7 +172,7 @@ Those describe how a page is structured or labelled. Agent Braille reads what Ch
 
 ### Does it reduce LLM token usage?
 
-Sometimes. It used 45% fewer input tokens than screenshots in one comparison and 39% more in another. Sparse screens favour it and dense screens do not.
+Sometimes. It used 45% fewer input tokens than screenshots in one comparison, 39% more in another and 41% fewer in the latest. Longer tasks favour it. Short tasks on crowded screens do not.
 
 ### Does it work with models other than Claude?
 
@@ -161,11 +180,11 @@ The signals are plain text, so any model that reads text can receive them. Only 
 
 ## Next question
 
-Can the module send only the parts of the screen a task needs, and so use fewer tokens on dense screens without lowering the success rate?
+Can the module perceive interfaces drawn with lines, gradients and shapes, and not only text and filled boxes? That gap caused every failure in the M11 test.
 
 ## Third-party software
 
-The nine test apps in `experiments/m5/apps`, `experiments/m7/apps` and `experiments/m9/apps` belong to their authors and are included so the tests can be repeated. All nine are offered under the MIT License. Seven include a licence file. Basic Calculator and MimoPixel state the licence only in their READMEs, which are kept with them. Each `SOURCES.txt` lists the original repositories and exact commits.
+The twelve test apps in the `apps` folders of `experiments/m5`, `m7`, `m9` and `m11` belong to their authors and are included so the tests can be repeated. All twelve are offered under the MIT License. Ten include a licence file. Basic Calculator and MimoPixel state the licence only in their READMEs, which are kept with them. Each `SOURCES.txt` lists the original repositories and exact commits.
 
 ## Suggestions and contact
 

@@ -1,7 +1,7 @@
-"""stdin JSON {lists,canvas} -> stdout {signals,...}. M8: compact signal language, grouped changes, self-checking reader."""
+"""stdin JSON {layers,canvas,goal|look|audit} -> stdout {signals,...}. M10: per-layer cache fed by paint events, optional attention."""
 import sys,json,re,pathlib;H=pathlib.Path(__file__).parent;sys.path.insert(0,str(H));
 from decode import decode
-import track,grid
+import track,grid,attend
 from collections import defaultdict
 class Tracker(track.Tracker):
     def update(s,objs):
@@ -132,11 +132,35 @@ def agree(S,new):
             if (a.get(k) if k!='t' else a['t'])!=(b[k].replace('"','”') if k=='t' else b[k]):return f'{i}.{k} {a.get(k)}!={b[k]}'
         if b['k']=='t' and 'home' not in a and (a['x'],a['y'])!=(b['x'],b['y']):return f'{i} position'
     return ''
-old={};S={};prev=None;GR={};READ={}
+old={};S={};prev=None;cprev=None;GR={};READ={};RAW={};DEC={};LAY=[];CV=[];A=None
+def objects():
+    """Raw drawing objects of all layers, decoding only layers whose picture or position changed."""
+    O=[];F=[]
+    for i,m in LAY:
+        if DEC.get(i,(0,))[0]!=m:DEC[i]=(m,*decode(RAW[i],m))
+        O+=[dict(o) for o in DEC[i][1]];F+=DEC[i][2]
+    return O,F
+def audit(Q):
+    """Compare the cache with a forced full capture; then adopt the capture."""
+    bad=[]
+    for i,m,p in Q:
+        b=pathlib.Path(p).read_bytes();full=decode(b,m)[0];mine=next((DEC[k][1] for k,_ in LAY if k==i),[])
+        f=lambda O:sorted((o['kind'],round(o['x']),round(o['y']),round(o['w']),round(o['h']),o['text'] or '',str(o['style'])) for o in O)
+        x,y=f(mine),f(full)
+        if x!=y:bad.append([i,[z for z in x if z not in y][:3],[z for z in y if z not in x][:3]])
+    return bad
 for l in sys.stdin:
-    Q=json.loads(l);O=[];F=[]
-    for f in Q['lists']:a,g=decode(pathlib.Path(f['path']).read_bytes(),f['m']);O+=a;F+=g
-    O,tg=tidy(O);O+=conv(Q.get('canvas') or []);gs,O=grid.find(O,track.col);G=[];now={}
+    Q=json.loads(l)
+    if 'goal' in Q:A=attend.Attention(Q['goal'],ids);continue
+    if 'look' in Q:print(json.dumps(dict(signals=A.look(Q['look']) if A else [])),flush=True);continue
+    if 'audit' in Q:print(json.dumps(dict(bad=audit(Q['audit']))),flush=True);continue
+    fresh=0
+    for i,m,p in Q['layers']:
+        if p:RAW[i]=pathlib.Path(p).read_bytes();DEC.pop(i,None);fresh+=1
+    LAY=[(i,m) for i,m,_ in Q['layers']];keep={i for i,_ in LAY};RAW={i:b for i,b in RAW.items() if i in keep};DEC={i:d for i,d in DEC.items() if i in keep}
+    if Q.get('canvas') is not None:CV=Q['canvas']
+    O,F=objects()
+    O,tg=tidy(O);O+=conv(CV);gs,O=grid.find(O,track.col);G=[];now={}
     for g in gs:
         k=grid.key(g)
         if k in GR:i,o=GR[k];G+=grid.diff(i,o,g)
@@ -144,11 +168,19 @@ for l in sys.stdin:
         now[k]=(i,g)
     G=[f'REMOVE #{i}' for k,(i,_) in GR.items() if k not in now]+G;GR=now;grid.parse(G,READ);ok=READ=={i:g['cells'] for i,g in GR.values()}
     G=[re.sub(r'#(?=[0-9a-f]{6}\b)','',re.sub(r'^CELL #(\d+) row (\d+) column (\d+)',r'cell \1 r\2 c\3',re.sub(r'^GRID #',r'grid ',re.sub(r'^REMOVE #','gone grid ',z)))) for z in G]
-    un=T.update(O);new={i:snap(o) for i,o in T.live.items()};L,_=say(old,new,un);why=''
+    un=T.update(O);new={i:snap(o) for i,o in T.live.items()};why='';fid=next((i for i,o in T.live.items() if o is tg),None) if tg else None
+    L,_=say(old,new,un)
     try:read(L,S);why=agree(S,new)
     except Exception as x:why=repr(x)
-    old=new;fid=next((i for i,o in T.live.items() if o is tg),None) if tg else None
+    old=new
     if fid!=prev:L.append(f'focus {fid or "none"}')
-    prev=fid
-    print(json.dumps(dict(signals=L+G,flags=sorted(set(F)),lossless=ok and not why,why=why,focus=[tg[k] for k in 'xywh'] if tg else None,grids=[dict(id=i,**{k:v for k,v in g.items() if k!='cells'}) for i,g in GR.values()],
+    car=Q.get('caret')
+    if car and not tg and not A and car[1]!=cprev:L.append(f'focus at {car[0]},{car[1]}')
+    cprev=car[1] if car and not tg else None
+    prev=fid;whole=len('\n'.join(L+G))
+    if A:n=len(L);L,w=A.update(new,T.live,fid,Q.get('at'),car);why=why or w
+    if A and n and not L and not G:L=['only small visual changes, not listed; focus is '+('unchanged' if A.f else 'unknown')]
+    print(json.dumps(dict(signals=L+G,whole=whole,decoded=fresh,flags=sorted(set(F)),lossless=ok and not why,why=why,shown=A.points() if A else None,
+        typing=car,focused=A.f if A else None,
+        grids=[dict(id=i,**{k:v for k,v in g.items() if k!='cells'}) for i,g in GR.values()],
         live=[dict(id=i,kind=o['kind'],text=o['text'],x=round(o['x'],1),y=round(o['y'],1),w=o['w'],h=o['h']) for i,o in T.live.items()])),flush=True)

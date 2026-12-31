@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salary Slips</title>
+<style>
+  /* -------------------------------------------------------------------
+     Personal salary-slip calculator — single HTML file, works offline.
+     Just double-click. Data auto-saves to this browser on this PC.
+
+     Fields: Name · Monthly Salary · Working Days (default 30) ·
+             Days Worked · Overtime Hours · Advance · Remarks
+     Overtime rate is derived automatically from the salary:
+         hourly rate = monthly ÷ (working days × 8)
+  ------------------------------------------------------------------- */
+
+  :root {
+    --bg:      #f4f4f1;
+    --panel:   #ffffff;
+    --ink:     #16181d;
+    --muted:   #6b7280;
+    --line:    #e5e5e0;
+    --line-2:  #cfcfc7;
+    --accent:  #0f766e;   /* teal */
+    --accent-2:#0d5a54;
+    --gold:    #b0873a;
+    --danger:  #b1201f;
+    --shadow:  0 1px 2px rgba(20,20,20,.04), 0 8px 24px -12px rgba(20,20,20,.10);
+    /* Scale factor for the on-screen A4 preview.
+       1 on desktop; smaller on phones so the whole page fits. */
+    --a4-zoom: 1;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font: 14.5px/1.5 "Inter", "Segoe UI", "Nirmala UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  .num { font-variant-numeric: tabular-nums; }
+  h1,h2,h3,h4 { margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+  input, button, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+
+  /* --------------------------- top bar --------------------------- */
+  .topbar {
+    background: #111318; color: #f5f5f2;
+    padding: 16px 28px;
+    display: flex; align-items: center; gap: 22px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand .logo {
+    width: 32px; height: 32px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid; place-items: center; font-weight: 700; color: #fff;
+  }
+  .brand h1 { font-size: 16px; }
+  .brand .sub { font-size: 11.5px; color: #9ca3af; letter-spacing: .02em; }
+
+  .topbar .field { display: flex; flex-direction: column; gap: 4px; }
+  .topbar .field label {
+    font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: #9ca3af;
+  }
+  .topbar input, .topbar select {
+    background: #1c1f26; color: #f5f5f2;
+    border: 1px solid #2b2f39; border-radius: 8px;
+    padding: 7px 11px; min-width: 140px;
+  }
+  .topbar input:focus, .topbar select:focus { outline: none; border-color: #4b5563; }
+  .topbar .spacer { flex: 1; }
+
+  .btn {
+    border: 0; border-radius: 8px; padding: 9px 16px;
+    font-weight: 600; letter-spacing: .01em; transition: transform .05s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-2); }
+  .btn.ghost { background: transparent; color: #f5f5f2; border: 1px solid #2b2f39; }
+  .btn.ghost:hover { border-color: #4b5563; }
+
+  /* --------------------------- workbench -------------------------- */
+  .workbench {
+    max-width: 1240px; margin: 0 auto;
+    display: grid; grid-template-columns: 260px 1fr;
+    gap: 20px; padding: 24px 28px 8px;
+  }
+  @media (max-width: 900px) { .workbench { grid-template-columns: 1fr; } }
+
+  /* ============================================================
+     Responsive tuning for tablets & phones.
+     The A4 preview is shrunk via the `zoom` CSS property so it
+     always fits within the viewport (no horizontal scroll).
+     Print output is unaffected — zoom is reset in @media print.
+  ============================================================ */
+  @media (max-width: 900px) {
+    :root { --a4-zoom: 0.72; }
+    .workbench { padding: 16px; gap: 14px; }
+    .stage { padding: 16px 0 32px; }
+    .stage-inner { padding: 0 12px; }
+    /* 16px min prevents iOS Safari from auto-zooming when a field is focused. */
+    .field-row input, .field-row textarea,
+    .topbar input, .topbar select { font-size: 16px; }
+  }
+  @media (max-width: 720px) {
+    :root { --a4-zoom: 0.60; }
+    .form-grid { grid-template-columns: 1fr; }
+    .topbar { padding: 12px 16px; gap: 12px; }
+    .topbar .field { flex: 1 1 130px; }
+    .topbar input, .topbar select { min-width: 0; width: 100%; }
+    .btn { padding: 10px 14px; }
+  }
+  @media (max-width: 560px) {
+    :root { --a4-zoom: 0.48; }
+  }
+  @media (max-width: 440px) {
+    :root { --a4-zoom: 0.40; }
+    .brand h1 { font-size: 15px; }
+    .brand .sub { display: none; }
+  }
+  @media (max-width: 360px) {
+    :root { --a4-zoom: 0.34; }
+  }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; box-shadow: var(--shadow);
+  }
+  .panel-header {
+    padding: 16px 20px; border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .panel-header h2 {
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+  }
+  .panel-body { padding: 16px 20px 20px; }
+
+  /* roster */
+  .roster { display: flex; flex-direction: column; gap: 6px; }
+  .roster-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 12px; border: 1px solid var(--line);
+    border-radius: 10px; cursor: pointer; background: #fff;
+    transition: border-color .1s ease, background .1s ease;
+  }
+  .roster-item:hover { border-color: var(--line-2); }
+  .roster-item.active { border-color: var(--accent); background: #f0faf8; }
+  .roster-item .info { flex: 1; min-width: 0; }
+  .roster-item .name {
+    font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .roster-item .net { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .roster-item .del {
+    background: transparent; border: 0; color: #b1201f; font-size: 15px;
+    opacity: 0; transition: opacity .1s ease;
+  }
+  .roster-item:hover .del { opacity: 1; }
+  .add-employee {
+    margin-top: 8px; padding: 12px; width: 100%;
+    border: 1px dashed var(--line-2); border-radius: 10px;
+    background: transparent; color: var(--muted); font-weight: 600;
+  }
+  .add-employee:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* form */
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 16px; }
+  .field-row { display: flex; flex-direction: column; gap: 6px; }
+  .field-row.full { grid-column: 1 / -1; }
+  .field-row label {
+    font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--muted); font-weight: 600;
+  }
+  .field-row .input-wrap { position: relative; display: flex; align-items: center; }
+  .field-row .prefix {
+    position: absolute; left: 12px; color: var(--muted); font-size: 13px; pointer-events: none;
+  }
+  .field-row input, .field-row textarea {
+    width: 100%; background: #fff;
+    border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px;
+  }
+  .field-row .with-prefix input { padding-left: 26px; }
+  .field-row input:focus, .field-row textarea:focus {
+    outline: none; border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(15,118,110,.12);
+  }
+  .hint { font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+  .hint.err { color: var(--danger); }
+
+  /* preview / print stage */
+  .stage { background: #ecece7; padding: 22px 0 44px; margin-top: 12px; }
+  .stage-inner {
+    max-width: 1240px; margin: 0 auto; padding: 0 28px;
+    display: flex; flex-direction: column; align-items: center; gap: 18px;
+  }
+  .stage-label {
+    width: 100%; max-width: 210mm; display: flex; justify-content: space-between;
+    align-items: baseline; color: var(--muted); font-size: 12px;
+    letter-spacing: .08em; text-transform: uppercase;
+  }
+
+  /* -------------------- A4 pages + slips (also used for print) -------------------- */
+  .a4 {
+    background: #fff;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 10mm 14mm;
+    box-shadow: 0 2px 4px rgba(0,0,0,.05), 0 20px 40px -20px rgba(0,0,0,.20);
+    display: flex; flex-direction: column;
+    color: #0d0f14;
+    margin-bottom: 18px;
+    /* Shrinks the whole A4 (visual + layout) on small screens so it fits
+       without horizontal scrolling. Reset to 1 for actual printing. */
+    zoom: var(--a4-zoom, 1);
+  }
+  .a4-header { text-align: center; padding-bottom: 4mm; }
+  .a4-header .company {
+    font-family: "Georgia", "Cambria", serif;
+    font-size: 18pt; font-weight: 600; letter-spacing: .01em;
+  }
+  .a4-header .period {
+    margin-top: 1mm; font-size: 10pt; color: #4b5563; letter-spacing: .04em;
+  }
+  .a4-header .rule { height: 1px; background: #0d0f14; margin-top: 3mm; opacity: .85; }
+
+  .slips { display: flex; flex-direction: column; gap: 4mm; margin-top: 4mm; flex: 1; }
+
+  .slip {
+    border: 1px solid #0d0f14; border-radius: 2mm;
+    padding: 5mm 6mm;
+    height: 77mm;
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "head head"
+      "body net"
+      "foot foot";
+    gap: 4mm;
+    break-inside: avoid;
+  }
+
+  .slip-head {
+    grid-area: head;
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding-bottom: 2.5mm; border-bottom: 1px solid #0d0f14;
+  }
+  .slip-head .name {
+    font-family: "Georgia", "Cambria", serif;
+    font-size: 13.5pt; font-weight: 600; letter-spacing: -0.005em;
+  }
+  .slip-head .meta { font-size: 9.2pt; color: #4b5563; text-align: right; line-height: 1.4; }
+  .slip-head .meta .k { color: #6b7280; }
+  .slip-head .meta .v { color: #0d0f14; font-weight: 600; }
+
+  .slip-body {
+    grid-area: body;
+    display: flex; flex-direction: column; gap: 2.5mm; font-size: 10pt;
+  }
+  .line {
+    display: grid; grid-template-columns: 26mm 1fr; align-items: start;
+    padding: 0.4mm 0;
+  }
+  .line .lbl { font-weight: 600; color: #0d0f14; letter-spacing: .01em; }
+  .line .val {
+    color: #0d0f14; white-space: pre-line; font-variant-numeric: tabular-nums;
+  }
+  .line .val .sub {
+    display: block; font-size: 8.5pt; color: #6b7280; margin-top: .5mm;
+  }
+  .line.deduction .val { color: #7a1f1e; }
+
+  .net-panel {
+    grid-area: net;
+    border: 1px solid #0d0f14; border-radius: 1.5mm;
+    padding: 3mm 4mm;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    background: #fbfbf8;
+  }
+  .net-panel .label {
+    font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #4b5563;
+  }
+  .net-panel .amt {
+    margin-top: 2mm;
+    /* Plain system sans, not fancy — whole-rupee display. */
+    font-family: inherit;
+    font-size: 24pt; font-weight: 700; letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .net-panel .caption { margin-top: 1.5mm; font-size: 8.5pt; color: #6b7280; }
+
+  .slip-foot {
+    grid-area: foot;
+    border-top: 1px dashed #9ca3af; padding-top: 2mm;
+    font-size: 8.8pt; color: #4b5563;
+    display: flex; justify-content: space-between;
+  }
+
+  /* ---------------- print ---------------- */
+  @media print {
+    @page { size: A4; margin: 0; }
+    html, body { margin: 0; background: #fff; }
+    :root { --a4-zoom: 1; }
+    .no-print { display: none !important; }
+    .stage { background: #fff; padding: 0; margin: 0; }
+    .stage-inner { padding: 0; gap: 0; }
+    .stage-label { display: none; }
+    .a4 {
+      box-shadow: none;
+      margin: 0;
+      zoom: 1 !important;
+      /* Lock height so the page can never overflow onto a second sheet. */
+      height: 297mm;
+      max-height: 297mm;
+      min-height: 297mm;
+      overflow: hidden;
+      page-break-inside: avoid;
+      break-inside: avoid;
+      page-break-after: auto;
+    }
+    /* Break before every page except the first; prevents a trailing blank sheet. */
+    .a4 + .a4 { page-break-before: always; break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================= TOP BAR ============================= -->
+<header class="topbar no-print">
+  <div class="brand">
+    <div class="logo">₹</div>
+    <div>
+      <h1>Salary Slips</h1>
+      <div class="sub">Personal · Offline · 3 per A4</div>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="companyName">Company</label>
+    <input id="companyName" placeholder="My Company">
+  </div>
+  <div class="field">
+    <label for="month">Month</label>
+    <select id="month"></select>
+  </div>
+  <div class="field">
+    <label for="year">Year</label>
+    <input id="year" type="number" min="2000" max="2100" style="min-width:100px">
+  </div>
+
+  <div class="spacer"></div>
+
+  <button class="btn ghost"   id="loadSampleBtn" title="Replace data with a sample">Sample</button>
+  <button class="btn ghost"   id="downloadBtn"   title="Download JSON backup">Backup</button>
+  <button class="btn ghost"   id="loadFileBtn"   title="Load a JSON backup">Restore</button>
+  <input type="file" id="loadFile" accept="application/json" style="display:none">
+  <button class="btn primary" id="printBtn">Print / Save as PDF</button>
+</header>
+
+<!-- ============================= WORKBENCH ============================= -->
+<div class="workbench no-print">
+
+  <!-- Roster panel -->
+  <section class="panel">
+    <div class="panel-header">
+      <h2>Employees</h2>
+      <span class="hint" id="empCount"></span>
+    </div>
+    <div class="panel-body">
+      <div class="roster" id="roster"></div>
+      <button class="add-employee" id="addBtn">+ Add employee</button>
+    </div>
+  </section>
+
+  <!-- Editor panel -->
+  <section class="panel">
+    <div class="panel-header">
+      <h2>Details</h2>
+      <span class="hint">Auto-saved on this device</span>
+    </div>
+    <div class="panel-body">
+      <div class="form-grid">
+        <div class="field-row">
+          <label for="f_name">Name</label>
+          <input id="f_name" type="text" placeholder="e.g. Ravi Kumar">
+        </div>
+        <div class="field-row">
+          <label for="f_salary">Monthly Salary</label>
+          <div class="input-wrap with-prefix">
+            <span class="prefix">₹</span>
+            <input id="f_salary" type="number" min="0" step="1" inputmode="decimal">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <label for="f_working">Working Days</label>
+          <input id="f_working" type="number" min="1" max="31" step="1" value="30">
+        </div>
+        <div class="field-row">
+          <label for="f_worked">Days Worked</label>
+          <input id="f_worked" type="number" min="0" max="31" step="1">
+        </div>
+
+        <div class="field-row">
+          <label for="f_ot_hrs">Overtime (hours)</label>
+          <input id="f_ot_hrs" type="number" step="0.5" value="0">
+          <div class="hint" id="otHint">Rate is calculated automatically from the salary. Use a negative value (e.g. −2) for short hours.</div>
+        </div>
+        <div class="field-row">
+          <label for="f_advance">Advance</label>
+          <div class="input-wrap with-prefix">
+            <span class="prefix">₹</span>
+            <input id="f_advance" type="number" min="0" step="1" value="0">
+          </div>
+        </div>
+
+        <div class="field-row full">
+          <label for="f_remarks">Remarks (optional)</label>
+          <textarea id="f_remarks" rows="2" placeholder="Any note for this slip"></textarea>
+        </div>
+      </div>
+      <div class="hint err" id="msg" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============================= PREVIEW / PRINT STAGE ============================= -->
+<div class="stage">
+  <div class="stage-inner">
+    <div class="stage-label no-print">
+      <span>Preview · this is exactly what will print</span>
+      <span id="pageCount"></span>
+    </div>
+    <div id="pages"></div>
+  </div>
+</div>
+
+<script>
+/* ==================================================================
+   Utilities
+================================================================== */
+const RUPEE = "\u20B9";
+const MINUS = "\u2212";
+const STORAGE_KEY = "salary_slip_calculator_v2";
+
+/* ----------------------------------------------------------------
+   Tweakables — change these two numbers to match your workplace.
+
+     OT_HOURS_PER_DAY : how many working hours make one full day.
+                        Used to convert a daily wage into an hourly one.
+     OT_MULTIPLIER    : how many times the plain hourly rate to pay
+                        for overtime. Common values:
+                          1    = plain rate (default)
+                          1.5  = time-and-a-half
+                          2    = double rate
+---------------------------------------------------------------- */
+const OT_HOURS_PER_DAY = 8;
+const OT_MULTIPLIER    = 1;
+
+function groupIndian(ip) {
+  if (ip.length <= 3) return ip;
+  const last3 = ip.slice(-3);
+  let rest = ip.slice(0, -3);
+  const groups = [];
+  while (rest.length > 2) { groups.unshift(rest.slice(-2)); rest = rest.slice(0, -2); }
+  if (rest) groups.unshift(rest);
+  return groups.join(",") + "," + last3;
+}
+function fmt(n) {
+  const value = Math.round((Number(n) || 0) * 100) / 100;
+  const neg = value < 0;
+  const abs = Math.abs(value).toFixed(2);
+  const [ip, dp] = abs.split(".");
+  const s = `${RUPEE}${groupIndian(ip)}.${dp}`;
+  return neg ? MINUS + s : s;
+}
+/* Whole-rupee formatter — used only for the big Net Salary display. */
+function fmtWhole(n) {
+  const value = Math.round(Number(n) || 0);
+  const neg = value < 0;
+  const ip = Math.abs(value).toString();
+  const s = `${RUPEE}${groupIndian(ip)}`;
+  return neg ? MINUS + s : s;
+}
+function num(v, d = 0) {
+  const x = parseFloat(v);
+  return Number.isFinite(x) ? x : d;
+}
+
+/* ==================================================================
+   State
+================================================================== */
+const state = {
+  company: "My Company",
+  month: "",
+  year: new Date().getFullYear(),
+  employees: [],
+  selected: 0,
+};
+
+function newEmployee() {
+  return { name: "", salary: 0, working: 30, worked: 30,
+           otHrs: 0, advance: 0, remarks: "" };
+}
+
+function save() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return false;
+    Object.assign(state, JSON.parse(raw));
+    if (!Array.isArray(state.employees) || state.employees.length === 0) {
+      state.employees = [newEmployee()];
+    }
+    state.selected = Math.min(state.selected || 0, state.employees.length - 1);
+    return true;
+  } catch (e) { return false; }
+}
+
+/* ==================================================================
+   Salary math — transparent lines
+================================================================== */
+function calc(e) {
+  const working = Math.max(1, parseInt(e.working) || 30);
+  const worked  = Math.max(0, parseInt(e.worked)  || 0);
+  const salary  = Math.max(0, num(e.salary));
+  const otHrs   = num(e.otHrs);           // may be negative (short hours)
+  const advance = Math.max(0, num(e.advance));
+
+  const daily   = salary / working;
+  const hourly  = (daily / OT_HOURS_PER_DAY) * OT_MULTIPLIER;
+  const earned  = worked === working ? salary : daily * worked;
+  const otAmt   = otHrs * hourly;          // sign follows otHrs
+
+  const lines = [];
+
+  if (worked === working) {
+    lines.push({ lbl: "Salary", val: fmt(earned), kind: "add" });
+  } else {
+    lines.push({
+      lbl: "Salary",
+      val: `${fmt(daily)} \u00D7 ${worked} = ${fmt(earned)}`,
+      sub: `Daily wage: ${fmt(salary)} \u00F7 ${working} = ${fmt(daily)}`,
+      kind: "add",
+    });
+  }
+
+  // Overtime: positive => addition; negative => shown as a deduction
+  // but keep the label as "Overtime" so the sign of the hours is visible.
+  if (otHrs !== 0 && salary > 0) {
+    const isNeg = otHrs < 0;
+    const multNote = OT_MULTIPLIER !== 1 ? ` \u00D7 ${OT_MULTIPLIER}` : "";
+    lines.push({
+      lbl: "Overtime",
+      val: `${otHrs} hr \u00D7 ${fmt(hourly)} = ${isNeg ? MINUS + fmt(Math.abs(otAmt)) : fmt(otAmt)}`,
+      sub: `Hourly rate: ${fmt(daily)} \u00F7 ${OT_HOURS_PER_DAY}${multNote} = ${fmt(hourly)}`,
+      kind: isNeg ? "sub" : "add",
+    });
+  }
+
+  if (advance > 0) {
+    lines.push({ lbl: "Advance", val: MINUS + fmt(advance), kind: "sub" });
+  }
+
+  const net = earned + otAmt - advance;
+  return { daily, hourly, earned, otAmt, advance, net, lines, working, worked };
+}
+
+/* ==================================================================
+   DOM helpers
+================================================================== */
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const k in attrs) {
+    if (k === "class") n.className = attrs[k];
+    else if (k === "html") n.innerHTML = attrs[k];
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), attrs[k]);
+    else n.setAttribute(k, attrs[k]);
+  }
+  for (const kid of kids) {
+    if (kid == null || kid === false) continue;
+    n.appendChild(typeof kid === "string" ? document.createTextNode(kid) : kid);
+  }
+  return n;
+}
+
+/* ==================================================================
+   Rendering — roster
+================================================================== */
+function renderRoster() {
+  const wrap = document.getElementById("roster");
+  wrap.innerHTML = "";
+  state.employees.forEach((e, i) => {
+    const r = calc(e);
+    const item = el("div",
+      { class: "roster-item" + (i === state.selected ? " active" : ""),
+        onclick: () => { state.selected = i; renderAll(); } },
+      el("div", { class: "info" },
+        el("div", { class: "name" }, e.name || `Employee #${i + 1}`),
+        el("div", { class: "net num" }, "Net: " + fmtWhole(r.net))
+      ),
+      el("button", { class: "del", title: "Delete this employee",
+        onclick: (ev) => { ev.stopPropagation(); deleteEmployee(i); } }, "\u2715")
+    );
+    wrap.appendChild(item);
+  });
+  document.getElementById("empCount").textContent =
+    state.employees.length + (state.employees.length === 1 ? " person" : " people");
+}
+
+/* ==================================================================
+   Rendering — form
+================================================================== */
+function renderForm() {
+  const e = state.employees[state.selected];
+  const set = (id, v) => document.getElementById(id).value = (v === 0 || v) ? v : "";
+  set("f_name",    e.name);
+  set("f_salary",  e.salary || "");
+  set("f_working", e.working);
+  set("f_worked",  e.worked);
+  set("f_ot_hrs",  e.otHrs);
+  set("f_advance", e.advance);
+  set("f_remarks", e.remarks);
+  updateOtHint(e);
+}
+
+function updateOtHint(e) {
+  const salary = Math.max(0, num(e.salary));
+  const working = Math.max(1, parseInt(e.working) || 30);
+  const hint = document.getElementById("otHint");
+  if (salary > 0) {
+    const hourly = (salary / working / OT_HOURS_PER_DAY) * OT_MULTIPLIER;
+    const multNote = OT_MULTIPLIER !== 1 ? ` \u00D7 ${OT_MULTIPLIER}` : "";
+    hint.textContent =
+      `Auto-rate: ${fmt(salary)} \u00F7 (${working} \u00D7 ${OT_HOURS_PER_DAY} hrs)${multNote} = ${fmt(hourly)}/hr`;
+  } else {
+    hint.textContent = "Rate is calculated automatically from the salary.";
+  }
+}
+
+/* ==================================================================
+   Rendering — slips + A4 pages
+================================================================== */
+function buildSlip(emp) {
+  const r = calc(emp);
+
+  const head = el("div", { class: "slip-head" },
+    el("div", { class: "name" }, emp.name || "(Unnamed)"),
+    el("div", { class: "meta" },
+      el("div", {},
+        el("span", { class: "k" }, "Working Days: "),
+        el("span", { class: "v num" }, String(r.working)),
+        el("span", { class: "k" }, "  \u00B7  Days Worked: "),
+        el("span", { class: "v num" }, String(r.worked))
+      ),
+      emp.salary
+        ? el("div", {},
+            el("span", { class: "k" }, "Monthly Salary: "),
+            el("span", { class: "v num" }, fmt(emp.salary)))
+        : null
+    )
+  );
+
+  const body = el("div", { class: "slip-body" });
+  r.lines.forEach(L => {
+    const row = el("div", { class: "line" + (L.kind === "sub" ? " deduction" : "") },
+      el("div", { class: "lbl" }, L.lbl),
+      el("div", { class: "val" },
+        L.val,
+        L.sub ? el("span", { class: "sub" }, L.sub) : null
+      )
+    );
+    body.appendChild(row);
+  });
+
+  const net = el("div", { class: "net-panel" },
+    el("div", { class: "label" }, "Net Salary"),
+    el("div", { class: "amt num" }, fmtWhole(r.net))
+  );
+
+  const foot = emp.remarks
+    ? el("div", { class: "slip-foot" },
+        el("div", {}, "Remarks: " + emp.remarks))
+    : null;
+
+  return el("div", { class: "slip" }, head, body, net, foot);
+}
+
+function buildPage(employees) {
+  const page = el("div", { class: "a4" },
+    el("div", { class: "a4-header" },
+      el("div", { class: "company" }, state.company || " "),
+      el("div", { class: "period" },
+        "Salary Statement \u00B7 " + [state.month, state.year].filter(Boolean).join(" ")),
+      el("div", { class: "rule" })
+    ),
+    el("div", { class: "slips" })
+  );
+  const slips = page.querySelector(".slips");
+  employees.forEach(e => slips.appendChild(buildSlip(e)));
+  return page;
+}
+
+function renderPages() {
+  const wrap = document.getElementById("pages");
+  wrap.innerHTML = "";
+  const emps = state.employees;
+  if (!emps.length) return;
+  for (let i = 0; i < emps.length; i += 3) {
+    wrap.appendChild(buildPage(emps.slice(i, i + 3)));
+  }
+  const pages = Math.ceil(emps.length / 3);
+  document.getElementById("pageCount").textContent =
+    pages + (pages === 1 ? " page" : " pages");
+}
+
+function renderAll() {
+  renderRoster();
+  renderForm();
+  renderPages();
+  save();
+}
+
+/* ==================================================================
+   Event wiring
+================================================================== */
+function updateSelectedFromForm() {
+  const e = state.employees[state.selected];
+  e.name    = document.getElementById("f_name").value.trim();
+  e.salary  = num(document.getElementById("f_salary").value);
+  e.working = Math.max(1, parseInt(document.getElementById("f_working").value) || 30);
+  e.worked  = Math.max(0, parseInt(document.getElementById("f_worked").value) || 0);
+  e.otHrs   = num(document.getElementById("f_ot_hrs").value);
+  e.advance = num(document.getElementById("f_advance").value);
+  e.remarks = document.getElementById("f_remarks").value;
+
+  const msg = document.getElementById("msg");
+  msg.textContent = "";
+  if (e.worked > e.working) {
+    msg.textContent = "Days Worked can't be more than Working Days.";
+  }
+
+  // Live updates without redrawing the form (keeps focus in the input).
+  document.querySelectorAll(".roster-item").forEach((node, idx) => {
+    node.querySelector(".name").textContent =
+      state.employees[idx].name || `Employee #${idx + 1}`;
+    node.querySelector(".net").textContent =
+      "Net: " + fmtWhole(calc(state.employees[idx]).net);
+  });
+  updateOtHint(e);
+  renderPages();
+  save();
+}
+
+function deleteEmployee(i) {
+  if (state.employees.length <= 1) {
+    if (!confirm("This is the last employee. Reset it to a blank one?")) return;
+    state.employees[0] = newEmployee();
+  } else {
+    if (!confirm("Delete " + (state.employees[i].name || "this employee") + "?")) return;
+    state.employees.splice(i, 1);
+  }
+  state.selected = Math.max(0, Math.min(state.selected, state.employees.length - 1));
+  renderAll();
+}
+
+function addEmployee() {
+  state.employees.push(newEmployee());
+  state.selected = state.employees.length - 1;
+  renderAll();
+  document.getElementById("f_name").focus();
+}
+
+function fillMonths() {
+  const months = ["January","February","March","April","May","June",
+                  "July","August","September","October","November","December"];
+  const sel = document.getElementById("month");
+  months.forEach(m => sel.appendChild(new Option(m, m)));
+  if (!state.month) state.month = months[new Date().getMonth()];
+  sel.value = state.month;
+}
+
+function reflectTopBar() {
+  document.getElementById("companyName").value = state.company;
+  document.getElementById("year").value = state.year;
+  document.getElementById("month").value = state.month;
+}
+
+function wireTopBar() {
+  document.getElementById("companyName").addEventListener("input", ev => {
+    state.company = ev.target.value; renderPages(); save();
+  });
+  document.getElementById("month").addEventListener("change", ev => {
+    state.month = ev.target.value; renderPages(); save();
+  });
+  document.getElementById("year").addEventListener("input", ev => {
+    state.year = parseInt(ev.target.value) || state.year; renderPages(); save();
+  });
+
+  document.getElementById("addBtn").addEventListener("click", addEmployee);
+  document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+  document.getElementById("loadSampleBtn").addEventListener("click", () => {
+    if (!confirm("Replace current data with the sample?")) return;
+    Object.assign(state, sampleData());
+    state.selected = 0;
+    reflectTopBar();
+    renderAll();
+  });
+
+  document.getElementById("downloadBtn").addEventListener("click", () => {
+    const name = `salary_${(state.month || "session").replace(/\s+/g,"_")}_${state.year}.json`;
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = name; document.body.appendChild(a); a.click();
+    a.remove(); URL.revokeObjectURL(url);
+  });
+
+  document.getElementById("loadFileBtn").addEventListener("click", () =>
+    document.getElementById("loadFile").click());
+  document.getElementById("loadFile").addEventListener("change", ev => {
+    const file = ev.target.files[0];
+    if (!file) return;
+    const fr = new FileReader();
+    fr.onload = () => {
+      try {
+        const data = JSON.parse(fr.result);
+        Object.assign(state, data);
+        if (!state.employees || !state.employees.length) state.employees = [newEmployee()];
+        state.selected = 0;
+        reflectTopBar();
+        renderAll();
+      } catch (e) { alert("Could not read that file: " + e.message); }
+      ev.target.value = "";
+    };
+    fr.readAsText(file);
+  });
+}
+
+function wireForm() {
+  ["f_name","f_salary","f_working","f_worked","f_ot_hrs","f_advance","f_remarks"]
+    .forEach(id => document.getElementById(id)
+      .addEventListener("input", updateSelectedFromForm));
+}
+
+function sampleData() {
+  return {
+    company: "My Company",
+    month: "May",
+    year: 2026,
+    selected: 0,
+    employees: [
+      { name:"Ravi Kumar",  salary:21000, working:30, worked:19, otHrs:19, advance:1000, remarks:"Extra evening shifts." },
+      { name:"Sita Devi",   salary:18000, working:30, worked:30, otHrs:0,  advance:0,    remarks:"" },
+      { name:"Anil Sharma", salary:24000, working:30, worked:27, otHrs:5,  advance:2000, remarks:"" },
+      { name:"Meena Rao",   salary:16500, working:30, worked:22, otHrs:0,  advance:500,  remarks:"Half-day on the 12th." },
+    ],
+  };
+}
+
+/* ==================================================================
+   Boot
+================================================================== */
+(function init() {
+  if (!load()) state.employees = [newEmployee()];
+  fillMonths();
+  reflectTopBar();
+  wireTopBar();
+  wireForm();
+  renderAll();
+})();
+</script>
+</body>
+</html>
