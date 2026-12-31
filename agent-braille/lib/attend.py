@@ -46,7 +46,7 @@ class Attention:
             if any(holds(p,b['x'],b['y']) and holds(p,b['x']+b['w'],b['y']+b['h']) for p in kept):continue # part of a drawing
             if any(z['k']=='c' and z['w']*z['h']>b['w']*b['h'] and abs(z['x']-b['x'])<=z['w']/2 and abs(z['y']-b['y'])<=z['h']/2 and b['w']<8 for z in out.values()):continue
             if not area:kept.append(b)
-            out[j]=dict(k='u',t='',x=b['x']+b['w']//2,y=b['y']+b['h']//2,c=b['c'],m='plain',w=b['w'],h=b['h'])
+            out[j]=dict(k='u',t='',x=b['x']+b['w']//2,y=b['y']+b['h']//2,c=b['c'],m='plain',w=b['w'],h=b['h'],s=b['s'])
         n=defaultdict(Counter)
         for z in out.values():
             if z['k']=='c':n[z['h']][z['c']]+=1
@@ -77,16 +77,16 @@ class Attention:
         t=s.cutoff(z['t']).replace('"',"'");m='' if z['m']=='plain' else ' '+z['m']
         if z['k']=='t':return f'{i} "{t}" {z["x"]},{z["y"]}{m}'
         if z['k']=='c':return f'{i} [{t}] {z["x"]},{z["y"]}{m}'+(f' {z["c"]}' if z['odd'] else '')
-        return f'{i} [] {z["x"]},{z["y"]} {z["w"]}x{z["h"]} {z["c"]}'
+        return f'{i} [] {z["x"]},{z["y"]} {z["w"]}x{z["h"]} {z["c"]}'+(' '+z['s'] if z.get('s') else '')
     def tell(s,ids,I):
         L=[];same=defaultdict(list)
         for i in sorted(ids,key=lambda i:(I[i]['y']//12,I[i]['x'])):
             z=I[i];s.sent[i]=dict(z)
-            if z['k']=='u':same[z['w'],z['h']].append(i)
+            if z['k']=='u':same[z['w'],z['h'],z.get('s') or ''].append(i)
             else:L.append(s.line(i,z))
-        for (w,h),v in same.items():
+        for (w,h,sh),v in same.items():
             cs={I[i]['c'] for i in v}
-            L.append(s.line(v[0],I[v[0]]) if len(v)==1 else f'[] {w}x{h}'+(f' {I[v[0]]["c"]}' if len(cs)==1 else '')+': '+' '.join(f'{i}@{I[i]["x"]},{I[i]["y"]}'+(f' {I[i]["c"]}' if len(cs)>1 else '') for i in v))
+            L.append(s.line(v[0],I[v[0]]) if len(v)==1 else f'[] {w}x{h}'+(f' {I[v[0]]["c"]}' if len(cs)==1 else '')+(' '+sh if sh else '')+': '+' '.join(f'{i}@{I[i]["x"]},{I[i]["y"]}'+(f' {I[i]["c"]}' if len(cs)>1 else '') for i in v))
         return L
     def typing(s,I,c):
         """The item that holds the text cursor: the smallest box around it, or else text on the same line."""
@@ -108,6 +108,7 @@ class Attention:
             if a['t']!=b['t'] or a['k']!=b['k']:L.append(f'{i}="'+s.cutoff(b['t']).replace('"',"'")+'"')
             if a['c']!=b['c']:st['color '+b['c']].append(i)
             if a['m']!=b['m']:st[b['m']].append(i)
+            if a.get('s')!=b.get('s') and b['k']=='u':st['shape '+(b.get('s') or 'box')].append(i)
             s.sent[i]=dict(b)
         L+=[f'move {s.ids(v)} {x:+d},{y:+d}' for (x,y),v in mv.items()]
         fresh=[i for i in I if i not in s.sent and (s.first or i not in s.known or s.known[i]!=I[i]['t'] or R[i]>=ALWAYS+2)]

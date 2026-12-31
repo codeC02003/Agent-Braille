@@ -25,7 +25,7 @@ Chrome has to issue drawing commands for whatever it shows, labelled or not. Thi
 4. **Signal.** The first message describes the screen. Later messages contain only what changed. If the module is given the agent's goal, it leaves out decoration, ranks items by relevance and lists the rest by name. The agent can ask for anything it was not shown.
 5. **Act.** The agent replies with a click, some typing or a scroll, using the coordinates it was given.
 
-Canvas content does not appear in the captured pictures, so a small adapter records text and rectangle calls made through the Canvas 2D API.
+Canvas content does not appear in the captured pictures, so a small adapter records text, rectangle and path calls made through the Canvas 2D API.
 
 These are real signals from the test runs, in the full format used up to M9. The first is a button. The other two describe a chess knight moving and a board square changing colour:
 
@@ -37,7 +37,7 @@ cell 1 r8 c7 b58863
 
 ## Results
 
-The project ran in steps, M1 to M11. The table covers the comparisons on apps the project did not write. Each cell shows solved runs and mean input tokens per run.
+The project ran in steps, M1 to M12. The table covers the comparisons on apps the project did not write. Each cell shows solved runs and mean input tokens per run.
 
 | Test | Agent Braille | Accessibility tree | Screenshots |
 |---|---|---|---|
@@ -74,9 +74,20 @@ This version adds the paint-event capture and goal-based selection described abo
 
 That is 28% fewer tokens than the M9 version and roughly level with screenshots. The slightly lower mean comes mostly from one longer task. These apps had been seen before and the selection rules were tuned on them, so this does not show that the improvement carries over to new apps.
 
-### M11: the current version on new apps
+### M11: three fixes and new apps
 
 M11 fixes three faults found in M10 and was frozen before three new apps were downloaded. Agent Braille solved 15 of 18 runs, short of the target of 17, while screenshots solved all 18. The one accessibility tree run on that Tic-Tac-Toe task succeeded, because the page labels its squares. Agent Braille used 41% fewer input tokens overall, and fewer on each of the six tasks, but took 37% longer on average. Five of the six tasks were solved every time. The sixth, placing an X in the centre of a Tic-Tac-Toe board, failed every time: the board is drawn with gradient lines, which the module does not sense, and the model chose the wrong square and reported success.
+
+### M12: lines, gradients and shapes
+
+M12 answers the failure in M11. The module now reads gradients, lines, paths and simple shapes. Where lines cross at regular steps it reports a board, with the centre of every cell and what the cell holds, even if the cells themselves are not drawn:
+
+```text
+board 99: 3 columns x 3 rows, cell centres x 394 501 607, y 221 327 433; all empty
+board 99 r1c1 "O", r2c2 "X"
+```
+
+This step was checked with scripts only, because the spending limit has been reached. All 258 checks on our own test pages passed: boards drawn in ten different ways, six look-alikes that must not be reported as boards, and named shapes. The Tic-Tac-Toe board that failed in M11 is now reported with the right cells. **No model has been run with M12, so the M11 success rate of 15/18 still stands.** The new information also makes messages longer: 3% more characters over the 18 older tasks, and up to 37% more on the M11 apps.
 
 ### Steps that failed
 
@@ -102,7 +113,8 @@ Agent Braille shares the ideas of goal-based selection and sending only changes.
 
 - The test apps are small and run offline. No live website was tested, and tasks were short.
 - Only one small model was used, and most unseen-app tasks had one to three runs per method. The samples are too small for strong statistical claims.
-- Images, icons drawn as shapes, gradients, video and WebGL are not perceived. On canvas, only text and rectangles are.
+- Images, video and WebGL are not perceived. Small drawings are reported only as "icon". On canvas, text, rectangles and paths are read.
+- M12, which reads lines, gradients and shapes, has not been tested with a model.
 - Web fonts that are not installed on the machine cannot be decoded.
 - On animated pages, part of the screen may be missed. The module reports this: 5 of the 6 chess runs in M9 carried that warning. None of the 18 runs with the M10 version did.
 - It runs only on macOS with Google Chrome.
@@ -119,6 +131,7 @@ experiments/       Code, tasks and raw results for each step
   m9/              Final frozen test
   m10/             Event-driven capture and selective attention
   m11/             Three fixes and a test on three more unseen apps
+  m12/             Lines, gradients, shapes and boards (scripted checks only)
 RESULTS.md         Full research log
 requirements.txt   Python dependency
 ```
@@ -184,7 +197,7 @@ Yes, in these tests. Claude Haiku completed all 18 runs of the M9 test on unseen
 
 ### How is this different from using the DOM or accessibility tree?
 
-Those describe how a page is structured or labelled. Agent Braille reads what Chrome draws, so it can perceive a control that has no label. For canvas pages, it records the text and rectangle calls as they are made.
+Those describe how a page is structured or labelled. Agent Braille reads what Chrome draws, so it can perceive a control that has no label. For canvas pages, it records the text, rectangle and path calls as they are made.
 
 ### Does it reduce LLM token usage?
 
@@ -196,7 +209,7 @@ The signals are plain text, so any model that reads text can receive them. Only 
 
 ## Next question
 
-Can the module perceive interfaces drawn with lines, gradients and shapes, and not only text and filled boxes? That gap caused every failure in the M11 test.
+Does a model succeed more often now that the module reports lines, shapes and boards? M12 shows with scripts that the information is there. Only a new model test on unseen apps can show whether it helps, and that needs a new budget.
 
 ## Third-party software
 

@@ -260,3 +260,32 @@ One run per task, $0.026, `m11/results-ax.json`. Code: `m11/agent-ax.mjs` and `m
 - Mean input tokens over the three finished tasks other than game_ttt: accessibility tree 26,723, screenshots 15,418, Agent Braille 9,716. The tree is sent in full at every step, so a version that sends only changes would use fewer.
 - One run per task against three for the other methods, in a separate session. Read it as a rough indication.
 - Total spent across all recorded runs: $0.495 of the $0.50 cap.
+
+## M12: lines, gradients, shapes and boards (scripted checks only, no model runs)
+Reason: all three M11 failures were a board drawn with gradient lines and unpainted cells. Code: `m12/`. Cost: $0.
+
+What was added
+- `m12/decode.py`: linear, radial and sweep gradients (average colour, cut where the colour jumps), repeated background tiles, paths, ovals, point lines, path clips. These were the instructions recorded as skipped (1, 12, 14, 16) in the M10 and M11 result files.
+- `m12/shapes.py`: names for figures (circle, oval, ring, triangle, diamond, polygon, cross, plus, line, curve). Overlapping parts up to 64 px become one "icon".
+- `m12/boards.py`: lines crossing at regular steps become a board with cell centres and cell contents. At least 2 x 2 cells; tables full of text and uneven layouts are left out; a board already told as a coloured grid is not told twice; things hidden under a later opaque area are ignored.
+- `m12/adapter.js`: canvas paths.
+
+Checks
+
+| check | result |
+|---|---|
+| `boards.mjs`: 10 ways to draw a board, 6 look-alikes, 17 figures, each with and without a goal | 258 of 258 |
+| `oracle.mjs`: 18 older tasks | 18 solved, focus right in 84 of 84 looks |
+| same, compared with a forced full capture | 83 of 84 equal |
+| `preflight.mjs`: the six M11 tasks, both modes | 12 of 12 solved by script |
+| `stress.mjs` | 19 of 19 |
+
+- The one unequal look is a blinking light on the chess desktop. The frozen M11 code shows the same (2 of 28 looks in a repeat).
+- The M11 Tic-Tac-Toe board is reported as 3 x 3 with the right centres, and moves appear as `r1c1 "O", r2c2 "X"`.
+- The two animated game tasks differ from a full capture on some looks (3 of 6 each), as they did in M11 (3 of 6 each). The parts that differ are large moving background circles.
+- Characters over the 18 older tasks: 23,840 in M11, 24,528 now (3% more). On the M11 tasks, per scripted run: graph 1,680 to 2,182 (30% more), salary 1,167 to 1,233 (6%), Minesweeper 4,488 to 4,715 (5%), Tic-Tac-Toe 3,280 to 4,499 (37%).
+- Median later look: 25 ms, against 24 ms in M11.
+
+Faults found by the checks and fixed before freezing: coloured cells told twice on the pixel editor (16,729 characters), labels from the page behind a dialog read as cell contents, a rounded box in the path list that stopped all shapes on a page from being read, and a canvas matched to the wrong layer, which put the chess board in the wrong place.
+
+Limits: `boards.mjs` uses pages written for this step, and the M11 games were already known, so this is not evidence of generalization. No model has used these signals. While a dialog covers a see-through board, the dialog's text can appear as cell contents until it closes. Images (instruction 73) and WebGL are still not read.

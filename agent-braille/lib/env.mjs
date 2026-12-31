@@ -42,8 +42,11 @@ export async function open(url,mode,setup='',{goal='',offline=true}={}){
     const s=JSON.stringify([D.map((l,i)=>[l.layerId,layers[i][1]]),cvC.length?lt.map(l=>[l.layerId,T(l),l.width,l.height]):0,caret()]),moved=s!==sig;sig=s;
     if(last&&!moved&&!raw&&!layers.some(l=>l[2])){stats.skipped++;return {...last,signals:[],decoded:0,whole:0}}
     let canvas=null;if(raw||moved){canvas=[];const free=lt.filter(l=>l.width&&l.height&&!pic.has(l.layerId)&&!(l.width===1000&&l.height>=700));
-      for(const k of cvC){if(!k.L.length)continue;let i=free.findIndex(l=>l.width===k.W&&l.height===k.H);if(i<0)i=free.findIndex(l=>Math.abs(l.width/l.height-k.W/k.H)<.02);if(i<0){warn.push(`no layer for canvas ${k.W}x${k.H}`);continue}
-        const l=free.splice(i,1)[0],m=T(l),sx=l.width/k.W*m[0],sy=l.height/k.H*m[3];for(const o of k.L)canvas.push({...o,x:m[4]+o.x*sx,y:m[5]+o.y*sy,w:o.w*sx,h:o.h*sy})}}
+      // Exact sizes are matched for all canvases first; the rest go to the free layer with the same proportions and the nearest size.
+      const own=new Map(),claim=(k,l)=>{if(l){own.set(k,l);free.splice(free.indexOf(l),1)}},K=cvC.filter(k=>k.L.length);for(const k of K)claim(k,free.find(l=>l.width===k.W&&l.height===k.H));
+      for(const k of K)if(!own.has(k))claim(k,free.filter(l=>Math.abs(l.width/l.height-k.W/k.H)<.02).sort((a,b)=>Math.abs(Math.log(a.width/k.W))-Math.abs(Math.log(b.width/k.W)))[0]);
+      for(const k of K){if(!own.has(k)){warn.push(`no layer for canvas ${k.W}x${k.H}`);continue}
+        const l=own.get(k),m=T(l),sx=l.width/k.W*m[0],sy=l.height/k.H*m[3];for(const o of k.L)canvas.push({...o,x:m[4]+o.x*sx,y:m[5]+o.y*sy,w:o.w*sx,h:o.h*sy,...(o.p&&{lw:o.lw*Math.sqrt(Math.abs(sx*sy)),p:o.p.map(q=>[q[0].map(a=>[m[4]+a[0]*sx,m[5]+a[1]*sy]),q[1],q[2]])})})}}
     const o=await ask({layers,canvas,at,caret:caret()});for(const l of layers)if(l[2])rmSync(l[2]);return last=o}
   const mouse=(type,x,y)=>c.send('Input.dispatchMouseEvent',{type,x,y,button:type==='mouseMoved'?'none':'left',clickCount:type==='mouseMoved'?0:1});
   return {ev,warn,stats,

@@ -15,9 +15,9 @@ def find(objs,col,least=24):
     """-> (grids, other objects). A grid needs >=3 rows and columns and no missing or doubled cells."""
     by=defaultdict(list)
     for o in objs:
-        if o['kind']=='rect':by[round(o['w']),round(o['h'])].append(o)
+        if o['kind']=='rect':by[round(o['w']),round(o['h']),o.get('shape')].append(o)
     G=[];used=set()
-    for (w,h),l in by.items():
+    for (w,h,_),l in by.items():
         if len(l)<least:continue
         X,Y=uniq(o['x'] for o in l),uniq(o['y'] for o in l);px,py=even(X,w),even(Y,h)
         if not px or not py or len(X)<3 or len(Y)<3 or len(l)!=len(X)*len(Y):continue

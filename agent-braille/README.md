@@ -25,14 +25,17 @@ After the first look, only layers that Chrome repaints are read again. Needs mac
 
 These results are for earlier versions. Version 0.2.0 (step M10) added event-driven capture and goal-based selection. On the M9 apps, by then seen, it also solved 18/18, with 28% fewer input tokens than before and about as many as screenshots.
 
-The current version (0.3.0, step M11) reports focus more reliably and limits the size of answers to `find`. On three new apps it solved 15/18. All three failures were one task, a board drawn with gradient lines that the module cannot sense. Screenshots solved 18/18 there, with 69% more input tokens.
+Version 0.3.0 (step M11) reports focus more reliably and limits the size of answers to `find`. On three new apps it solved 15/18. All three failures were one task, a board drawn with gradient lines that this version could not sense. Screenshots solved 18/18 there, with 69% more input tokens.
+
+The current version (0.4.0, step M12) reads gradients, lines and simple shapes, and reports boards formed by crossing lines, with the centre and content of each cell. It passes scripted checks, including the board that failed in M11. It has not been tested with a model.
 
 - Input tokens against screenshots: 45% fewer on the M8 apps, 39% more on the M9 apps, 41% fewer on the M11 apps. It does best on tasks with several steps and worst on short tasks with crowded screens.
 - It was slower than screenshots in every comparison (M8 to M11).
 
 ## Known limits
-- Does not perceive images, icons drawn as shapes, gradients, WebGL or video.
-- Canvas: text and rectangles only. Web fonts not installed on the Mac are not decoded.
+- Does not perceive images, WebGL or video. Small drawings are reported only as "icon", and a gradient as its average colour.
+- Boards need regular steps and at least 2 x 2 cells.
+- Canvas: text, rectangles and paths, but not images or `Path2D` objects. Web fonts not installed on the Mac are not decoded.
 - Goal matching is by words, so a goal phrased differently from the labels gets less help.
 - On animated pages it may miss part of the screen; `look()` then returns `sure: false`.
 - Chrome only, tested on small static apps.
