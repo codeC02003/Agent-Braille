@@ -242,4 +242,21 @@ Comparison with screenshots (`m11/results-shot.json`, 18 runs, $0.024)
 - Time: 37% more on the mean, target at most 30%. MISSED (23% more on the median). Agent Braille wrote 3.6 times as many output tokens.
 - These tasks took 3 to 6 actions in almost every run. Each new screenshot adds its full cost to the conversation, while Agent Braille adds only changes, which fits the larger saving here than on the 2-action tasks of M9 and M10.
 - Limits: one small model, three runs per task, small offline apps, and the two methods ran in separate sessions.
-- Total spent across all recorded runs: $0.469 of the $0.50 cap.
+- Total spent up to this point: $0.469 of the $0.50 cap.
+
+### Accessibility tree on the M11 tasks (added afterwards, incomplete)
+One run per task, $0.026, `m11/results-ax.json`. Code: `m11/agent-ax.mjs` and `m11/env-ax.mjs`. The M7 role filter would have hidden grid cells and number fields, so more roles were let through before any run. A spending guard stopped two runs before they finished.
+
+| task | result | input tokens | actions |
+|---|---|---|---|
+| graph_sq | solved | 28,361 | 5 |
+| graph_sin | solved | 14,959 | 3 |
+| salary_alex | solved | 36,848 | 4 |
+| game_ttt | solved | 309,008 | 7 |
+| salary_sam | stopped by the spending limit | | |
+| game_mine | stopped by the spending limit | | |
+
+- 4 of 4 finished runs succeeded, including game_ttt, which Agent Braille failed 3 of 3 times. The page labels each square ("cell 5, empty").
+- Mean input tokens over the three finished tasks other than game_ttt: accessibility tree 26,723, screenshots 15,418, Agent Braille 9,716. The tree is sent in full at every step, so a version that sends only changes would use fewer.
+- One run per task against three for the other methods, in a separate session. Read it as a rough indication.
+- Total spent across all recorded runs: $0.495 of the $0.50 cap.

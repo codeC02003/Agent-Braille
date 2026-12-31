@@ -45,9 +45,11 @@ The project ran in steps, M1 to M11. The table covers the comparisons on apps th
 | M7, three new unseen apps | 6/6, 22,388 | 5/6, 80,923 | 6/6, 20,852 |
 | M8, the M7 apps again, 60 runs | 29/30, 12,766 | not run | 29/30, 23,042 |
 | M9, three new unseen apps | 18/18, 15,645 | not run | 18/18, 11,235 |
-| M11, three new unseen apps | 15/18, 12,992 | not run | 18/18, 21,927 |
+| M11, three new unseen apps | 15/18, 12,992 | 4/4, 97,294 (partial, see below) | 18/18, 21,927 |
 
 In M5, M7, M9 and M11 the perception code was frozen before the apps were downloaded. M8 does not show generalization, because that version was developed on the same apps. The M7 accessibility tree average is dominated by one failed run of 20 actions.
+
+Accessibility trees were also tested in M3 and M4, on our own pages. They were left out of M8 to M10 to stay within the budget, so those cells say "not run". In M11 we added one run per task afterwards. Four runs finished and all four succeeded. The other two were stopped by the spending limit and are not counted as failures. The M11 average is dominated by one run of 309,008 tokens, on a page that lists 50 games.
 
 ### What the results support
 
@@ -74,13 +76,27 @@ That is 28% fewer tokens than the M9 version and roughly level with screenshots.
 
 ### M11: the current version on new apps
 
-M11 fixes three faults found in M10 and was frozen before three new apps were downloaded. Agent Braille solved 15 of 18 runs, short of the target of 17, while screenshots solved all 18. It used 41% fewer input tokens overall, and fewer on each of the six tasks, but took 37% longer on average. Five of the six tasks were solved every time. The sixth, placing an X in the centre of a Tic-Tac-Toe board, failed every time: the board is drawn with gradient lines, which the module does not sense, and the model chose the wrong square and reported success.
+M11 fixes three faults found in M10 and was frozen before three new apps were downloaded. Agent Braille solved 15 of 18 runs, short of the target of 17, while screenshots solved all 18. The one accessibility tree run on that Tic-Tac-Toe task succeeded, because the page labels its squares. Agent Braille used 41% fewer input tokens overall, and fewer on each of the six tasks, but took 37% longer on average. Five of the six tasks were solved every time. The sixth, placing an X in the centre of a Tic-Tac-Toe board, failed every time: the board is drawn with gradient lines, which the module does not sense, and the model chose the wrong square and reported success.
 
 ### Steps that failed
 
 M5 failed its target. Agent Braille was nearly blind on two of the three apps because of two capture bugs, which were fixed in M6. M2 tested whether drawing data reveals what is clickable, and it added nothing beyond the mouse cursor. M8 missed one of its four targets, and M9 missed its token target. M11 missed its success and time targets.
 
 [RESULTS.md](RESULTS.md) has the full log, including targets, costs and setup changes.
+
+## Related work
+
+Published results come from other tasks and models, so they cannot be compared with the numbers above. They are listed here for context.
+
+- [WebArena](https://arxiv.org/abs/2307.13854) (Zhou et al., 2023) introduced realistic websites for testing language agents. Its best GPT-4 agent completed 14.41% of tasks, against 78.24% for people.
+- [VisualWebArena](https://arxiv.org/abs/2401.13649) (Koh et al., 2024) covers web tasks that need visual information, and reports limits of text-only agents on them.
+- [OSWorld](https://arxiv.org/abs/2404.07972) (Xie et al., 2024) tests agents on 369 tasks in real desktop environments.
+- [AgentOccam](https://arxiv.org/abs/2410.13825) (Yang et al., 2024) improves a web agent by refining only what it observes and which actions it can take.
+- [FocusAgent](https://arxiv.org/abs/2510.03204) (Kerboua et al., 2025) uses a small language model to pick the lines of an accessibility tree that matter for the goal, and reports cutting observations by more than half with similar performance.
+- [Prune4Web](https://arxiv.org/abs/2511.21398) (Zhang et al., 2025) has a language model write scoring programs that filter the DOM.
+- [Read More, Think More](https://arxiv.org/abs/2604.01535) (Enomoto et al., 2026) finds that compact observations suit less capable models while full HTML suits stronger ones, and that sending differences saves tokens.
+
+Agent Braille shares the ideas of goal-based selection and sending only changes. It differs in its source, which is Chrome's drawing instructions rather than the DOM, accessibility tree or pixels. This is a short list, not a full literature review.
 
 ## Limitations
 
@@ -152,7 +168,7 @@ Model runs need [Claude Code](https://claude.com/claude-code) installed and sign
 node m9/agent.mjs m9/rerun.json haiku proj_one:ab proj_one:shot
 ```
 
-The runner will not overwrite an existing results file. It also enforces the project's spending limit of $0.50 across all recorded runs, of which $0.469 has been used. Results will vary between runs, since model output is not deterministic.
+The runner will not overwrite an existing results file. It also enforces the project's spending limit of $0.50 across all recorded runs, of which $0.495 has been used, so the scripts will now refuse to start new model runs. To run your own, raise the limit in the `CAP` line of the script. This changes its checksum. Results will vary between runs, since model output is not deterministic.
 
 The M1 to M4 capture code starts Chrome with its sandbox turned off. Use it only on the local test pages included here. M5 onward, and the packaged module, keep the sandbox on.
 
